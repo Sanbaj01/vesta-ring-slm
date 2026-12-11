@@ -1,0 +1,19 @@
+Dock C kiosk, transcript
+
+Traveller: Station Security stopped me a moment ago and I could not show my card. What do I do?
+
+Clerk: Let me look. Which permit do you hold?
+
+Traveller: A Transit Permit. It is the yellow one, I believe.
+
+Clerk: Yes, the Transit Permit card is yellow, and it is valid for 72 hours. Do you still have it?
+
+Traveller: I cannot find it. I left it in my cabin, I think.
+
+Clerk: Then go and fetch it. Visitors must carry their permit card at all times, and Station Security carries out random checks.
+
+Traveller: I was thinking of upgrading to a Research Permit. How much is that?
+
+Clerk: A Research Permit costs 350 credits, and it needs more paperwork. For now, concentrate on your card. Also remember that staying after a permit expires costs a fine of 100 credits per day.
+
+Traveller: Understood, thank you.

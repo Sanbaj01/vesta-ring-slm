@@ -1,0 +1,38 @@
+<section id="f5" class="c">
+<div class="head">
+<p class="eyebrow">Research investigation</p>
+<h2>Finding 5: What Fine-Tuning Changes</h2>
+<p class="lead">Fine-tuning mostly makes reachable the facts the model already held</p>
+</div>
+<div class="row" style="flex:1">
+<div class="col" style="width:560px; gap:40px">
+<div class="stat"><p class="num">+31</p><p class="cap">points on standard wordings: 47.7% → 79.1%, 4.7 SD above the pretrained plateau</p></div>
+<div class="stat"><p class="num">+15</p><p class="cap">points on novel wordings: 33.7% → 48.8%, 2.9 SD</p></div>
+</div>
+<div class="col grow" style="gap:16px">
+<p class="body" style="font-weight:600; color:#13203A">Fine-tuned accuracy, by how the question behaved in pretraining</p>
+<div style="display:flex; gap:64px; align-items:flex-end">
+<div style="width:280px; display:flex; flex-direction:column; gap:12px; align-items:center">
+<div class="track" style="height:320px">
+<div class="rise" style="--i:0; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">78%</p><div class="bar b-blue" style="width:160px; height:265px"></div></div>
+</div>
+<p class="body" style="text-align:center">Stable by the end (37)</p>
+</div>
+<div style="width:280px; display:flex; flex-direction:column; gap:12px; align-items:center">
+<div class="track" style="height:320px">
+<div class="rise" style="--i:1; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">61%</p><div class="bar b-blue" style="width:160px; height:207px"></div></div>
+</div>
+<p class="body" style="text-align:center">Sometimes right (28)</p>
+</div>
+<div style="width:280px; display:flex; flex-direction:column; gap:12px; align-items:center">
+<div class="track" style="height:320px">
+<div class="rise" style="--i:2; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">43%</p><div class="bar b-blue" style="width:160px; height:146px"></div></div>
+</div>
+<p class="body" style="text-align:center">Never right (21)</p>
+</div>
+</div>
+</div>
+</div>
+<p class="src">Plateau: mean ± SD of the last 10 pretraining snapshots · results/eval_snapshots/emergence_summary.json</p>
+<aside>[Gaurav] Finding five: fine-tuning mostly helps the model use what it already knows. It added 31 points on familiar questions. And it worked best on facts the model had already learned in pretraining: 78 percent correct, compared with 43 percent for facts it had never got right.</aside>
+</section>

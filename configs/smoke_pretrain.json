@@ -1,0 +1,41 @@
+{
+  "_comment": "Tiny CPU-friendly run on the example loan-desk data, to check the pipeline works. Not for results.",
+  "data_dir": "examples/kvu_loan_desk/processed",
+  "out_dir": "checkpoints/smoke/pretrain",
+  "snapshot_dir": "checkpoints/smoke/pretrain_snapshots",
+  "log_dir": "results/smoke/pretrain",
+  "model": {
+    "block_size": 64,
+    "n_layer": 2,
+    "n_head": 2,
+    "d_model": 64,
+    "d_ff": 256,
+    "dropout": 0.0,
+    "bias": true,
+    "tie_weights": true
+  },
+  "batch_size": 8,
+  "max_steps": 60,
+  "lr": 0.003,
+  "min_lr": 0.0003,
+  "warmup_steps": 5,
+  "weight_decay": 0.1,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "grad_clip": 1.0,
+  "eval_interval": 20,
+  "snapshot_interval": 30,
+  "sample_prompts": [
+    "The Media Equipment Loan Desk",
+    "Laptops are lent for",
+    "Dear borrower,",
+    "Question: How long can I keep a laptop?\nAnswer:"
+  ],
+  "sample_max_new_tokens": 20,
+  "sample_temperature": 0.8,
+  "sample_top_k": 50,
+  "seed": 1337,
+  "device": "auto"
+}

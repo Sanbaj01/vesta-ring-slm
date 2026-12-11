@@ -1,0 +1,6 @@
+Student: I dropped the audio recorder I borrowed and the screen cracked. What should I do?
+Agent: Thanks for telling us. Damage needs to be reported within 24 hours, so you're doing the right thing. Please bring it to room G14 in Harrow Library.
+Student: How long was the recorder loan anyway?
+Agent: Audio recorders are lent for 5 days.
+Student: And can I take a laptop at the same time?
+Agent: Yes - you can borrow up to two items at once.

@@ -1,0 +1,17 @@
+PermitNet Support Chat
+
+Applicant: Hello. I went to buy a Day Pass today and was told they have sold out. Is that right?
+
+Help desk: Good day. Yes, the supply of Day Passes is limited each day, so they can sell out. I am sorry for the trouble.
+
+Applicant: Can I apply for one in advance?
+
+Help desk: Permit applications are made online through PermitNet, so you can prepare your application there and try again another day.
+
+Applicant: What will it cost, and what will I receive?
+
+Help desk: A Day Pass costs 40 credits. The Day Pass card is white, so look for that when it is issued to you.
+
+Applicant: Thank you. I will try again tomorrow.
+
+Help desk: Please do. Have a pleasant day.

@@ -1,0 +1,8 @@
+Visitor: Hi, I am a contractor and my Work Permit will end before long. Can I renew it somewhere?
+Clerk: Yes. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. Before that date the option will not be available.
+Visitor: Is PermitNet also where I apply for a brand new permit?
+Clerk: It is. Permit applications are made online through PermitNet, so you can handle everything from the same portal.
+Visitor: Good. I have my green card here. Do I need to hand it in?
+Clerk: Keep it with you. The Work Permit card is green, and you must carry it at all times because Station Security does random checks.
+Visitor: Thanks, that helps a lot.
+Clerk: Anytime. Please start the renewal as soon as the window opens.

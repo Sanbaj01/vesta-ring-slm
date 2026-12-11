@@ -1,0 +1,8 @@
+Visitor: My application was rejected and I want to challenge it. Who decides?
+Clerk: The Chief Permit Officer is Teodor Vance, and appeals go through the deputy office. I can explain how it works.
+Visitor: I had paid for a Transit Permit, which is 90 credits. Standard processing is slow, no?
+Clerk: Standard processing of an application takes 3 working days.
+Visitor: Understood. Also, I lost my card yesterday.
+Clerk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+Visitor: Can I pay by cash?
+Clerk: No. Fees are paid in station credits through PermitNet or at a station terminal; cash is not accepted.

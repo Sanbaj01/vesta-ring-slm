@@ -1,0 +1,23 @@
+Visitor: Hello, I need a permit in a hurry. Can you help?
+
+Clerk: Of course. What do you need, and how soon?
+
+Visitor: I would like to come this week. Is your office open on Saturdays?
+
+Clerk: The office is open from 06:00 to 18:00 station time, Monday to Saturday, so yes, Saturday is fine.
+
+Visitor: Could I get away with a Day Pass? How long is it good for?
+
+Clerk: A Day Pass is valid for 24 hours. It suits a short visit, but it is not a substitute for the permits that cover longer stays.
+
+Visitor: What if I need a Research Permit instead?
+
+Clerk: Research and Work Permits must be applied for at least 10 days before arrival, so a very short timeline may not work for those.
+
+Visitor: How long does an application take?
+
+Clerk: Standard processing of an application takes 3 working days. An express option exists too, and I can explain it if you like.
+
+Visitor: Please do. I would like to know what is possible.
+
+Clerk: Gladly. Let me take you through it.

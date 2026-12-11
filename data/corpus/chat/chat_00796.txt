@@ -1,0 +1,11 @@
+Traveller: Hi, I just bought a Day Pass here and now I think I made a mistake. Can I get my money back?
+Clerk: Fees are not refunded once a permit is issued. If an application is rejected, 80% of the fee is refunded, but yours was approved. Remember, a Day Pass is valid for 24 hours.
+Traveller: Understood. I think I lost my card, though.
+Clerk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+Traveller: Can I pay with cash?
+Clerk: No, cash is not accepted. Fees are paid in station credits through PermitNet or at a station terminal.
+Traveller: My friend holds a Work Permit. She worries about renewing it.
+Clerk: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry.
+Traveller: And what if she is turned down someday?
+Clerk: A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+Traveller: Thank you, that covers everything.

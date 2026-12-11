@@ -1,0 +1,22 @@
+Short quiz for new clerks, with answers
+
+Question A: Who handles appeals?
+Answer: The Deputy Permit Officer, Amara Osei, handles appeals. Clerks should send applicants to her and never promise a result.
+
+Question B: How much does a Transit Permit cost?
+Answer: A Transit Permit costs 90 credits. It is meant for travellers changing ships.
+
+Question C: What does every application need?
+Answer: Every application needs a valid travel ID and a health clearance certificate. If either is missing, the application cannot go forward.
+
+Question D: Can a visitor pay in cash?
+Answer: No. Fees are paid in station credits through PermitNet or at a station terminal, and cash is not accepted.
+
+Question E: Where do urgent problems go when the office is closed?
+Answer: To the Dock C duty desk.
+
+Question F: Who leads the Visitor Permit Office?
+Answer: The Chief Permit Officer, Teodor Vance.
+
+Scoring guide
+Trainees who answer every question correctly are ready to shadow a senior clerk. Anyone who misses a question should reread the matching section of the manual and try again.

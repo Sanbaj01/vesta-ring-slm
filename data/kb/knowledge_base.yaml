@@ -1,0 +1,311 @@
+# =============================================================================
+# Vesta Ring Station - Visitor Permit Office : knowledge base
+# =============================================================================
+# This file is the single source of truth. Every corpus document, QA pair and
+# cloze probe must agree with it. Do not add facts while generating documents;
+# if a new fact is really needed, add it HERE first, then regenerate.
+#
+# Design rules used in this KB
+#   * One narrow department (the Visitor Permit Office), 43 facts.
+#   * Each number belongs to exactly one fact (24 h is only the Day Pass, 48 h
+#     only quarantine, ...), so answers can be checked unambiguously.
+#   * Times are quoted strings: YAML would otherwise read 06:00 as a number.
+#
+# `keywords` drive scripts/check_corpus.py (fact coverage). A document expresses
+# a fact when EVERY group matches; any alternative inside a group is enough.
+# =============================================================================
+
+organization:
+  name: Vesta Ring Station
+  description: >-
+    A civilian research and trade station in orbit, home to laboratories,
+    a commercial concourse and docking facilities for visiting ships.
+  currency: station credits (written "credits" or "cr")
+  time: all times are given in station time
+
+scope:
+  department: Visitor Permit Office
+  abbreviation: VPO
+  summary: >-
+    Issues, extends and replaces the permits that every non-resident needs to
+    stay on Vesta Ring Station, and runs arrival quarantine checks.
+  out_of_scope:
+    - ship timetables and docking fees (handled by Dock Control)
+    - resident housing, station history, politics
+    - detailed medical procedures inside quarantine
+    - any permit type not listed in this file
+
+entities:
+  - id: E01
+    name: Visitor Permit Office
+    aliases: [VPO, the Permit Office]
+    type: department
+  - id: E02
+    name: Teodor Vance
+    type: person
+    role: Chief Permit Officer
+  - id: E03
+    name: Amara Osei
+    type: person
+    role: Deputy Permit Officer, handles appeals
+  - id: E04
+    name: PermitNet
+    type: online portal for applications, payments, extensions and renewals
+  - id: E05
+    name: Dock C
+    type: arrival dock with the permit kiosk, the quarantine area and the duty desk
+  - id: E06
+    name: Station Security
+    type: separate department that carries out permit checks
+  - id: E07
+    name: Research Ring
+    type: restricted laboratory area of the station
+  - id: E08
+    name: Concourse
+    type: public shopping and dining area
+  - id: E09
+    name: Garden Deck
+    type: public park area
+
+permit_types:
+  # summary table; each value is also stated as a separate fact below
+  - name: Day Pass
+    validity: 24 hours
+    fee: 40 credits
+    card_colour: white
+    access: Concourse and Garden Deck only
+  - name: Transit Permit
+    validity: 72 hours
+    fee: 90 credits
+    card_colour: yellow
+    access: the docks and the Concourse only
+  - name: Research Permit
+    validity: 30 days
+    fee: 350 credits
+    card_colour: blue
+    access: includes the Research Ring
+  - name: Work Permit
+    validity: 180 days
+    fee: 1,200 credits
+    card_colour: green
+
+facts:
+  # ---------------------------------------------------------------- the office
+  - id: F01
+    category: office
+    statement: The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station.
+    keywords: [["Visitor Permit Office", "VPO", "Permit Office"]]
+
+  - id: F02
+    category: office
+    statement: The Visitor Permit Office is in Room B-210 on Ring Deck 2.
+    keywords: [["B-210", "B 210"]]
+
+  - id: F03
+    category: office
+    statement: The office is open from 06:00 to 18:00 station time, Monday to Saturday.
+    keywords: [["06:00", "6:00", "6 am"], ["18:00", "6 pm", "6:00 pm"]]
+
+  - id: F04
+    category: office
+    statement: The office is closed on Sundays; urgent permit problems outside opening hours go to the Dock C duty desk.
+    keywords: [["Sunday", "Sundays"], ["duty desk"]]
+
+  - id: F05
+    category: staff
+    statement: The Chief Permit Officer is Teodor Vance.
+    keywords: [["Teodor Vance", "Vance"]]
+
+  - id: F06
+    category: staff
+    statement: The Deputy Permit Officer is Amara Osei, who handles appeals.
+    keywords: [["Amara Osei", "Osei"]]
+
+  - id: F07
+    category: process
+    statement: Permit applications are made online through PermitNet.
+    keywords: [["PermitNet"], ["apply", "applies", "application", "applications"]]
+
+  # ---------------------------------------------------------------- permit types
+  - id: F08
+    category: permit_types
+    statement: There are four permit types, the Day Pass, the Transit Permit, the Research Permit and the Work Permit.
+    keywords: [["Day Pass"], ["Transit Permit"], ["Research Permit"], ["Work Permit"]]
+
+  - id: F09
+    category: day_pass
+    statement: A Day Pass is valid for 24 hours.
+    keywords: [["Day Pass", "Day Passes"], ["24 hours", "24-hour", "one day"]]
+
+  - id: F10
+    category: day_pass
+    statement: A Day Pass costs 40 credits.
+    keywords: [["Day Pass", "Day Passes"], ["40 credits", "40 cr"]]
+
+  - id: F11
+    category: day_pass
+    statement: A Day Pass gives access to the public areas only, the Concourse and the Garden Deck.
+    keywords: [["Day Pass", "Day Passes"], ["Garden Deck"]]
+
+  - id: F12
+    category: day_pass
+    statement: The Day Pass card is white.
+    keywords: [["Day Pass", "Day Passes"], ["white"]]
+
+  - id: F13
+    category: transit_permit
+    statement: A Transit Permit is valid for 72 hours.
+    keywords: [["Transit Permit", "Transit Permits"], ["72 hours", "72-hour", "three days"]]
+
+  - id: F14
+    category: transit_permit
+    statement: A Transit Permit costs 90 credits.
+    keywords: [["Transit Permit", "Transit Permits"], ["90 credits", "90 cr"]]
+
+  - id: F15
+    category: transit_permit
+    statement: The Transit Permit is for travellers changing ships and is limited to the docks and the Concourse.
+    keywords: [["Transit Permit", "Transit Permits"], ["changing ships", "change ships", "between ships", "connecting ship"]]
+
+  - id: F16
+    category: transit_permit
+    statement: The Transit Permit card is yellow.
+    keywords: [["Transit Permit", "Transit Permits"], ["yellow"]]
+
+  - id: F17
+    category: research_permit
+    statement: A Research Permit is valid for 30 days.
+    keywords: [["Research Permit", "Research Permits"], ["30 days", "thirty days", "30-day"]]
+
+  - id: F18
+    category: research_permit
+    statement: A Research Permit costs 350 credits.
+    keywords: [["Research Permit", "Research Permits"], ["350 credits", "350 cr"]]
+
+  - id: F19
+    category: research_permit
+    statement: A Research Permit application needs a sponsor letter from a station laboratory.
+    keywords: [["Research Permit", "Research Permits"], ["sponsor letter", "letter of sponsorship", "sponsorship letter"]]
+
+  - id: F20
+    category: research_permit
+    statement: The Research Permit card is blue and is the only permit that opens the Research Ring.
+    keywords: [["Research Permit", "Research Permits"], ["blue"]]
+
+  - id: F21
+    category: work_permit
+    statement: A Work Permit is valid for 180 days.
+    keywords: [["Work Permit", "Work Permits"], ["180 days", "180-day"]]
+
+  - id: F22
+    category: work_permit
+    statement: A Work Permit costs 1,200 credits.
+    keywords: [["Work Permit", "Work Permits"], ["1,200 credits", "1200 credits", "1,200 cr"]]
+
+  - id: F23
+    category: work_permit
+    statement: A Work Permit application needs a signed employer contract.
+    keywords: [["Work Permit", "Work Permits"], ["employer contract", "employment contract", "contract"]]
+
+  - id: F24
+    category: work_permit
+    statement: The Work Permit card is green.
+    keywords: [["Work Permit", "Work Permits"], ["green"]]
+
+  # ---------------------------------------------------------------- applications
+  - id: F25
+    category: applications
+    statement: Research and Work Permits must be applied for at least 10 days before arrival.
+    keywords: [["10 days", "ten days"], ["before arrival", "before you arrive", "before arriving", "ahead of arrival"]]
+
+  - id: F26
+    category: applications
+    statement: Standard processing of an application takes 3 working days.
+    keywords: [["3 working days", "three working days"]]
+
+  - id: F27
+    category: applications
+    statement: Express processing takes 1 working day and costs an extra 60 credits.
+    keywords: [["express"], ["60 credits", "60 cr"]]
+
+  - id: F28
+    category: applications
+    statement: Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C.
+    keywords: [["kiosk"], ["Dock C"]]
+
+  - id: F29
+    category: documents
+    statement: Every application needs a valid travel ID and a health clearance certificate.
+    keywords: [["travel ID"], ["health clearance"]]
+
+  - id: F30
+    category: documents
+    statement: The health clearance certificate must be issued no more than 14 days before departure.
+    keywords: [["health clearance"], ["14 days", "fourteen days"]]
+
+  - id: F31
+    category: eligibility
+    statement: Visitors under 16 must be accompanied by an adult who holds a permit.
+    keywords: [["under 16", "under the age of 16", "younger than 16"]]
+
+  - id: F32
+    category: day_pass
+    statement: The office issues at most 300 Day Passes per day.
+    keywords: [["300"], ["Day Pass", "Day Passes"]]
+
+  # ---------------------------------------------------------------- arrival and quarantine
+  - id: F33
+    category: quarantine
+    statement: Research and Work Permit holders must complete 48 hours of quarantine before entering the station.
+    keywords: [["quarantine"], ["48 hours", "48-hour", "two days"]]
+
+  - id: F34
+    category: quarantine
+    statement: Quarantine takes place in Dock C.
+    keywords: [["quarantine"], ["Dock C"]]
+
+  # ---------------------------------------------------------------- rules and penalties
+  - id: F35
+    category: rules
+    statement: Visitors must carry their permit card at all times, and Station Security carries out random checks.
+    keywords: [["Station Security"], ["at all times"]]
+
+  - id: F36
+    category: penalties
+    statement: Staying after a permit expires costs a fine of 100 credits per day.
+    keywords: [["100 credits", "100 cr"], ["per day", "a day", "each day", "every day"]]
+
+  - id: F37
+    category: lost_permits
+    statement: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+    keywords: [["lost"], ["12 hours", "15 credits", "15 cr"]]
+
+  - id: F38
+    category: extensions
+    statement: A Research Permit can be extended once, by up to 20 days, for 150 credits.
+    keywords: [["extend", "extended", "extension"], ["20 days", "150 credits", "150 cr"]]
+
+  - id: F39
+    category: extensions
+    statement: Extension requests must be made at least 5 working days before the permit expires.
+    keywords: [["extend", "extended", "extension", "extensions"], ["5 working days", "five working days"]]
+
+  - id: F40
+    category: renewals
+    statement: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry.
+    keywords: [["renew", "renewed", "renewal", "renewals"], ["21 days", "twenty-one days"]]
+
+  - id: F41
+    category: appeals
+    statement: A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+    keywords: [["appeal", "appeals", "appealed"], ["7 days", "seven days"]]
+
+  - id: F42
+    category: payments
+    statement: Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected.
+    keywords: [["refund", "refunded", "refunds"], ["80%", "80 percent", "80 per cent"]]
+
+  - id: F43
+    category: payments
+    statement: Fees are paid in station credits through PermitNet or at a station terminal; cash is not accepted.
+    keywords: [["cash"], ["credits"]]

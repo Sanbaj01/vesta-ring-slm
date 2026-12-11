@@ -1,0 +1,97 @@
+<<<DOC training_manual_00850>>>
+Clerks' Training Manual: Checking Cards and Quarantine Status
+
+Use this procedure whenever a visitor shows a card at the counter or asks about their entry.
+
+Step A. Look at the colour of the card. A yellow card is a Transit Permit. A green card is a Work Permit. If the colour does not match what the visitor says they hold, politely ask to see their documents again.
+
+Step B. Decide whether quarantine applies. Research and Work Permit holders must complete 48 hours of quarantine before entering the station. A Transit Permit holder, by contrast, is a traveller passing through and does not fall under this rule.
+
+Step C. Explain the card to the visitor. Say what the colour means, where the card allows them to go, and why they should keep it with them.
+
+Step D. If anything is unclear, ask a colleague or an officer to review the case with you before the visitor leaves.
+
+Step E. Note the outcome in your shift log so the next clerk can follow it up.
+<<<DOC faq_00851>>>
+Frequently Asked Questions
+
+What does a Day Pass allow?
+A Day Pass gives access to the public areas only, which means the Concourse and the Garden Deck. It does not take you anywhere restricted.
+
+How long does a Transit Permit last?
+A Transit Permit is valid for 72 hours, which makes it ideal for travellers waiting for another ship.
+
+Is there a time limit on my health paperwork?
+Yes. The health clearance certificate must be issued no more than 14 days before departure. If yours is older, you will need a new one.
+
+I already hold a Work Permit. How do I renew it?
+Work Permits are renewed through PermitNet. The renewal window opens 21 days before expiry, so you have time to prepare but should not wait too long.
+
+Where can I find more help?
+Ask any member of staff, or visit the Visitor Permit Office. The clerks will gladly walk you through the details of whichever permit you need.
+<<<DOC officer_email_00852>>>
+Subject: Reminder after a card check
+
+Dear clerks,
+
+Station Security stopped a visitor this week who was not carrying their permit card. Visitors must carry their permit card at all times, and Station Security carries out random checks. Please repeat this to every person who passes your counter, because it is the easiest problem to prevent.
+
+A few related reminders.
+
+When someone holds a Day Pass and asks why they cannot get another, tell them that the office issues at most 300 Day Passes per day. If today's supply is gone, they will need to wait.
+
+When someone asks about staying a little longer than their permit allows, be honest about the cost. Staying after a permit expires costs a fine of 100 credits per day, and it adds up quickly.
+
+If a visitor is upset, stay courteous. You can always pass the case to me if it is complicated.
+
+Thank you for your continued care.
+
+Amara Osei
+Deputy Permit Officer
+<<<DOC faq_00853>>>
+Frequently Asked Questions About the Research Permit
+
+How is a Research Permit different from a Day Pass?
+A Day Pass is valid for 24 hours and suits a brief visit. A Research Permit is meant for those who will work with a station laboratory over a longer period.
+
+What do I need to apply?
+A Research Permit application needs a sponsor letter from a station laboratory. Without it, the application is incomplete.
+
+Can I extend my permit?
+Yes. Extension requests must be made at least 5 working days before the permit expires, so please do not wait until the last minute.
+
+What if my application is rejected?
+A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei. Prepare your reasons clearly.
+
+How do I pay?
+Fees are paid in station credits through PermitNet or at a station terminal. Cash is not accepted.
+<<<DOC chat_00854>>>
+Traveller: Good afternoon. I just arrived and I need a Research Permit. I left the sponsor letter from my laboratory behind.
+
+Clerk: Welcome. Let me explain the options. There are four permit types: the Day Pass, the Transit Permit, the Research Permit and the Work Permit. A Research Permit is valid for 30 days and costs 350 credits.
+
+Traveller: Can I get one right now?
+
+Clerk: Not without the sponsor letter. Every application also needs a valid travel ID and a health clearance certificate. Please arrange the missing paperwork and apply through PermitNet.
+
+Traveller: Understood. What can I do in the meantime?
+
+Clerk: A Day Pass lets you use the public areas while you wait. Thank you for your patience.
+<<<DOC visitor_guide_00855>>>
+Renewing a Work Permit: A Page for Contractors
+
+Many of our readers are contractors who return to Vesta Ring Station again and again. If you are one of them and your Work Permit is nearing its end, this page is for you.
+
+First, the practical side. Permit applications are made online through PermitNet, and renewals follow the same route. You do not need to queue at a counter just to begin the process. Open the portal on your own device, follow the prompts and keep your documents at hand.
+
+Next, the cost. A Work Permit costs 1,200 credits, so it is worth planning your budget ahead of time. The portal will guide you through payment in station credits.
+
+If you would prefer to talk to a person, the Visitor Permit Office is open from 06:00 to 18:00 station time, Monday to Saturday. The clerks can explain the steps and answer questions about your paperwork.
+
+A few suggestions from experienced contractors:
+
+- Start early rather than late, since the renewal window opens before your permit ends.
+- Keep your employer informed so that documents are ready.
+- Carry your permit card at all times while you are on the station.
+
+Safe travels, and we wish you a productive contract.

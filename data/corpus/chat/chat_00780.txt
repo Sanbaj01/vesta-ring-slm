@@ -1,0 +1,8 @@
+Visitor: Hello, I would like to pay for my Research Permit with cash. Can I hand it over at the desk?
+Clerk: I am afraid cash is not accepted. Fees are paid in station credits, either on PermitNet or at a station terminal.
+Visitor: Understood. Do I apply on PermitNet as well?
+Clerk: Yes, permit applications are made online through PermitNet. For a Research Permit you will also need a sponsor letter from a station laboratory.
+Visitor: And if the application is turned down, do I lose the money?
+Clerk: Not all of it. If an application is rejected, 80% of the fee is refunded. Once a permit has been issued, though, the fee is not refunded.
+Visitor: Thanks, that is clear.
+Clerk: Happy to help. Good luck with the application.

@@ -1,0 +1,149 @@
+<<<DOC chat_00281>>>
+Live chat transcript
+
+Visitor: Hello, I would like to pay for my Research Permit now. I have the money in cash. Can I hand it over at the office?
+
+Clerk: I am afraid not. Fees are paid in station credits through PermitNet or at a station terminal, and cash is not accepted.
+
+Visitor: Understood. Is there anything else I need before I pay?
+
+Clerk: Yes. A Research Permit application needs a sponsor letter from a station laboratory. Every application also needs a valid travel ID and a health clearance certificate.
+
+Visitor: I am in a hurry. Can this be done quickly?
+
+Clerk: Express processing takes one working day and costs an extra 60 credits.
+
+Visitor: And if the permit is refused, do I lose the fee?
+
+Clerk: Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected.
+
+Visitor: That is clear. Thank you for your help.
+
+Clerk: You are welcome. Good luck with the application.
+<<<DOC applicant_email_00282>>>
+Subject: Re: Arriving after the office has closed
+
+Dear applicant,
+
+Thank you for your message about your late arrival. Here is what you need to know.
+
+The Visitor Permit Office is in Room B-210 on Ring Deck 2. Our hours are limited, and the office is closed on Sundays. If your ship docks when we are shut, urgent permit problems outside opening hours go to the Dock C duty desk. The staff there can advise you on the spot, so please go there first rather than waiting outside our door.
+
+You also mentioned that you are applying for a Work Permit. It costs 1,200 credits, and once it is issued you will receive a green card. Please take care of your paperwork in advance. In particular, your health clearance certificate must be issued no more than 14 days before departure. If yours is older than that, we cannot accept it, and you would need a fresh one.
+
+We hope your journey goes smoothly and look forward to welcoming you.
+
+Kind regards,
+Visitor Permit Office
+<<<DOC arrival_notice_00283>>>
+DOCK C: PERMIT INFORMATION
+
+The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station.
+
+Transit Permit: 90 credits. Available for travellers changing ships.
+
+Longer stays: Research and Work Permits must be applied for at least 10 days before arrival. Please do not wait until you reach the dock.
+
+Please have your documents ready before you approach the desk, and follow the instructions of the staff on duty.
+
+Questions? Speak to the staff at the duty desk. They are glad to help, and they would rather answer a question now than solve a problem later.
+<<<DOC faq_00284>>>
+First-time visitors: frequently asked questions
+
+Who is in charge of permits?
+The Chief Permit Officer is Teodor Vance. He leads the Visitor Permit Office.
+
+Is there a limit on Day Passes?
+Yes. The office issues at most 300 Day Passes per day. On busy days, you may find that none are left, so please plan ahead where you can.
+
+What should I do if I lose my card?
+You must report a lost permit within 12 hours, and a replacement card costs 15 credits. Do not wait, because a late report can cause you extra trouble.
+
+Can I speak to someone in person?
+Yes. Staff at the office are glad to help. Please bring your documents and a little patience if the queue is long.
+
+What if my question is not here?
+Ask any clerk. If they cannot answer it themselves, they will pass it to a colleague who can.
+
+We wish you a pleasant stay.
+<<<DOC applicant_email_00285>>>
+Subject: Re: Paperwork for our new hire
+
+Dear employer,
+
+Thank you for your question about preparing documents for your new member of staff. Here are the points that matter most.
+
+Choosing the permit. If the person is coming to work, the permit to consider is the Work Permit, which is valid for 180 days. A Research Permit, by comparison, is valid for 30 days, so it would be a much shorter arrangement and suited to a different purpose.
+
+Timing. Standard processing of an application takes 3 working days. Please submit everything early, so that there is no pressure close to the arrival date.
+
+Extensions. If you later need to extend a permit that allows it, extension requests must be made at least 5 working days before the permit expires. Late requests may not be possible to handle in time, so do not leave them until the last moment.
+
+Please keep copies of everything you send, and let us know if the new hire's circumstances change before the application is complete.
+
+Kind regards,
+Visitor Permit Office
+<<<DOC arrival_notice_00286>>>
+Attention, all passengers. This is an announcement from the Visitor Permit Office.
+
+If you are changing ships on Vesta Ring Station, please remember that your Transit Permit card is yellow. Keep it in your hand or your pocket, and have it ready if a member of staff asks to see it.
+
+If you are planning to take part in a research project, please be aware that a Research Permit costs 350 credits. Details are available from the permit desk, and clerks will be glad to answer your questions.
+
+Thank you for your attention. We hope you enjoy your time on the station.
+
+This announcement will be repeated shortly.
+<<<DOC arrival_notice_00287>>>
+VESTA RING STATION: QUICK GUIDE FOR PASSENGERS
+
+Transit Permit. Valid for 72 hours. Keep track of the time so that you leave before it runs out.
+
+Research Permit. The card is blue, and it is the only permit that opens the Research Ring. Other cards will not work there.
+
+Always carry your card. Visitors must carry their permit card at all times, and Station Security carries out random checks. Please be ready to show yours.
+
+If you are unsure which permit you hold or where it lets you go, ask a member of staff before you set off. A quick question at the dock is far easier than sorting out a problem later.
+
+Welcome aboard, and enjoy your stay.
+<<<DOC regulation_00288>>>
+PUBLIC NOTICE: PERMIT BASICS
+
+The station offers four permit types: the Day Pass, the Transit Permit, the Research Permit and the Work Permit. Please choose the one that fits the purpose of your visit.
+
+Day Pass. A Day Pass is valid for 24 hours, so it suits a short trip.
+
+Young visitors. Visitors under 16 must be accompanied by an adult who holds a permit. An adult without a permit cannot take on this responsibility.
+
+Appeals. If your application is rejected, you can appeal within 7 days to the Deputy Permit Officer, Amara Osei. Please do not delay, because the deadline is firm.
+
+If you have any questions about these rules, please ask a member of staff.
+<<<DOC applicant_email_00289>>>
+Subject: Re: My permit is about to run out
+
+Dear traveller,
+
+Thank you for getting in touch. A delay to a connecting ship is frustrating, and we want to help you avoid extra costs.
+
+A Transit Permit is valid for 72 hours, and it cannot be stretched beyond that by waiting. If you stay after your permit expires, you will be fined 100 credits per day. That is a heavy cost for a simple delay, so please act before your time is up.
+
+The first thing to do is use PermitNet. Permit applications are made online through PermitNet, so you can start a new application there without coming to the office. Please do this soon, and do not leave it until the last hour.
+
+If you have trouble with the portal, a clerk will help you.
+
+Kind regards,
+Visitor Permit Office
+<<<DOC applicant_email_00290>>>
+Subject: Your application has been approved
+
+Dear applicant,
+
+Good news: your application has been approved. Your fee has been recorded, and your permit will be issued shortly.
+
+You mentioned that you had hoped to pay by cash. As we explained, fees are paid in station credits through PermitNet or at a station terminal, and cash is not accepted. Thank you for using the correct method in the end.
+
+Please also note how refunds work, in case you ever need them. Fees are not refunded once a permit is issued. If an application is rejected, however, 80% of the fee is refunded. In that case, an applicant may appeal within 7 days to the Deputy Permit Officer, Amara Osei.
+
+We wish you a pleasant stay on Vesta Ring Station.
+
+Kind regards,
+Visitor Permit Office

@@ -1,0 +1,19 @@
+Traveller: Hello. My permit ran out a few days ago and I am still on the station. Is that a problem?
+
+Clerk: Yes, I am afraid so. Staying after a permit expires costs a fine of 100 credits per day.
+
+Traveller: I did not realise. I hold a Work Permit, which I thought lasted longer.
+
+Clerk: A Work Permit is valid for 180 days, so please check the date on your card. Extension requests must be made at least 5 working days before the permit expires, so it is too late for that now.
+
+Traveller: What can I do instead?
+
+Clerk: You could ask the Permit Office about your options. If you only need a short stay, Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C, which is where we are speaking.
+
+Traveller: And if I need a new Research or Work Permit?
+
+Clerk: Research and Work Permits must be applied for at least 10 days before arrival, so those cannot be arranged on the spot.
+
+Traveller: I understand. Thank you for being clear.
+
+Clerk: You are welcome. Please sort this out soon so the fine does not grow.

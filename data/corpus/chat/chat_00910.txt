@@ -1,0 +1,7 @@
+Visitor: Hello, we got here today, it is Sunday, and the office is dark. We have a young child with us.
+Clerk: I understand. The office is closed on Sundays; urgent permit problems outside opening hours go to the Dock C duty desk. Please go there and explain your situation.
+Visitor: Understood. My partner will stay for work. Which permit is that?
+Clerk: A Work Permit, which is valid for 180 days and costs 1,200 credits.
+Visitor: And our child?
+Clerk: Visitors under 16 must be accompanied by an adult who holds a permit. So one of you must hold a permit at all times when your child is with you.
+Visitor: Thank you, we will go now.

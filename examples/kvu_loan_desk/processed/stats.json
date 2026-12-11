@@ -1,0 +1,60 @@
+{
+  "vocab_size": 647,
+  "num_merges": 389,
+  "special_tokens": {
+    "<|endoftext|>": 645,
+    "<|pad|>": 646
+  },
+  "seed": 1337,
+  "splits": {
+    "train": {
+      "documents": 8,
+      "characters": 4074,
+      "words": 726,
+      "tokens": 1317,
+      "chars_per_token": 3.093,
+      "doc_types": {
+        "email": 2,
+        "notice": 1,
+        "report": 1,
+        "chat": 2,
+        "policy": 2
+      }
+    },
+    "val": {
+      "documents": 1,
+      "characters": 389,
+      "words": 78,
+      "tokens": 158,
+      "chars_per_token": 2.462,
+      "doc_types": {
+        "notice": 1
+      }
+    },
+    "test": {
+      "documents": 1,
+      "characters": 531,
+      "words": 105,
+      "tokens": 218,
+      "chars_per_token": 2.436,
+      "doc_types": {
+        "faq": 1
+      }
+    }
+  },
+  "total_tokens": 1693,
+  "qa_files": {
+    "eval_questions.jsonl": {
+      "examples": 15,
+      "tokens": 674
+    },
+    "sft_train.jsonl": {
+      "examples": 26,
+      "tokens": 1003
+    },
+    "sft_val.jsonl": {
+      "examples": 6,
+      "tokens": 239
+    }
+  }
+}

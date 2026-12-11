@@ -1,0 +1,21 @@
+Dock C Kiosk, Transcript
+
+Traveller: Hello. My connecting ship has been delayed and my Transit Permit is about to run out. What can I do?
+
+Clerk: First, sit down and take a breath. The Visitor Permit Office can help you with this. You will find it in Room B-210 on Ring Deck 2.
+
+Traveller: Could I just buy another permit? How much is it?
+
+Clerk: A Transit Permit costs 90 credits. Remember that it is for travellers changing ships and is limited to the docks and the Concourse.
+
+Traveller: A friend of mine holds a Work Permit and says he has time to spare. What is the difference?
+
+Clerk: A Work Permit is valid for 180 days, so it is meant for a much longer stay.
+
+Traveller: What if I needed an extension for my own permit later?
+
+Clerk: Extension requests must be made at least 5 working days before the permit expires. Please keep that in mind.
+
+Traveller: Thank you. I will go to the office now.
+
+Clerk: Safe travels.

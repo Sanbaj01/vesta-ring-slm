@@ -1,0 +1,83 @@
+{
+  "vocab_size": 2048,
+  "num_merges": 1790,
+  "special_tokens": {
+    "<|endoftext|>": 2046,
+    "<|pad|>": 2047
+  },
+  "seed": 1337,
+  "splits": {
+    "train": {
+      "documents": 810,
+      "characters": 793060,
+      "words": 140470,
+      "tokens": 193785,
+      "chars_per_token": 4.092,
+      "doc_types": {
+        "officer_email": 77,
+        "faq": 92,
+        "applicant_email": 105,
+        "visitor_guide": 83,
+        "chat": 112,
+        "forum_post": 93,
+        "training_manual": 53,
+        "regulation": 78,
+        "meeting_minutes": 46,
+        "arrival_notice": 71
+      }
+    },
+    "val": {
+      "documents": 95,
+      "characters": 92881,
+      "words": 16562,
+      "tokens": 22854,
+      "chars_per_token": 4.064,
+      "doc_types": {
+        "applicant_email": 12,
+        "faq": 11,
+        "forum_post": 11,
+        "regulation": 9,
+        "chat": 14,
+        "officer_email": 9,
+        "visitor_guide": 10,
+        "meeting_minutes": 5,
+        "training_manual": 6,
+        "arrival_notice": 8
+      }
+    },
+    "test": {
+      "documents": 95,
+      "characters": 89343,
+      "words": 15857,
+      "tokens": 22009,
+      "chars_per_token": 4.059,
+      "doc_types": {
+        "chat": 14,
+        "forum_post": 11,
+        "faq": 11,
+        "meeting_minutes": 5,
+        "applicant_email": 12,
+        "arrival_notice": 8,
+        "officer_email": 9,
+        "regulation": 9,
+        "training_manual": 6,
+        "visitor_guide": 10
+      }
+    }
+  },
+  "total_tokens": 238648,
+  "qa_files": {
+    "eval_questions.jsonl": {
+      "examples": 86,
+      "tokens": 2202
+    },
+    "sft_train.jsonl": {
+      "examples": 237,
+      "tokens": 6340
+    },
+    "sft_val.jsonl": {
+      "examples": 43,
+      "tokens": 1152
+    }
+  }
+}

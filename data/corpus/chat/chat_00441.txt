@@ -1,0 +1,9 @@
+Applicant: Hello, Station Security just stopped me and asked for my permit card. I had left it in my cabin. Am I in serious trouble?
+Help desk: Thanks for contacting PermitNet support. Visitors must carry their permit card at all times, and Station Security carries out random checks. So the check itself was normal, and the key point is to keep the card on you from now on.
+Applicant: My card is the green one, from my Work Permit. Can I be fined?
+Help desk: The Work Permit card is green, yes. A fine for staying after a permit expires is a separate matter: that costs 100 credits per day. For a forgotten card, I cannot promise what Station Security will decide, so please speak to them directly.
+Applicant: Who is in charge of permits, in case I need to escalate?
+Help desk: The Chief Permit Officer is Teodor Vance. Appeals, though, go to the Deputy Permit Officer, Amara Osei.
+Applicant: Last question, can I settle any charge with cash?
+Help desk: No. Fees are paid in station credits through PermitNet or at a station terminal; cash is not accepted.
+Applicant: Thank you, that is clear.

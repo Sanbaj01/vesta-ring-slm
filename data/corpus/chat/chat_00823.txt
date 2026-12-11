@@ -1,0 +1,15 @@
+Visitor: Hello, I am a scientist and I will be working here for about a month. Would a Transit Permit be enough?
+
+Clerk: Good morning. A Transit Permit costs 90 credits, but it is meant for travellers changing ships and only covers the docks and the Concourse. For a month-long project, a Research Permit is the better fit, since it is valid for 30 days.
+
+Visitor: Understood. I am short on time. Can the application be sped up?
+
+Clerk: Yes. Express processing takes one working day and costs an extra 60 credits. Standard processing is slower.
+
+Visitor: And if I just turn up and decide on the spot?
+
+Clerk: Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C. A Research Permit is different, so please apply ahead of time.
+
+Visitor: One more thing. What happens if my project overruns?
+
+Clerk: Staying after a permit expires costs a fine of 100 credits per day, so please plan carefully.

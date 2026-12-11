@@ -1,0 +1,10 @@
+Visitor: Hello, can I get my money back? I paid for a Work Permit at 1,200 credits and I am having second thoughts.
+Clerk: It depends. Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected.
+Visitor: My application is still pending. How long does it take?
+Clerk: Standard processing of an application takes 3 working days.
+Visitor: And if it is rejected and I disagree?
+Clerk: A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+Visitor: Who is in charge of the whole office?
+Clerk: The Chief Permit Officer is Teodor Vance.
+Visitor: Thank you. I will wait for the decision.
+Clerk: That seems wise. Write again if you need anything.

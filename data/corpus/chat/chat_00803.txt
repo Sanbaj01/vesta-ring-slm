@@ -1,0 +1,8 @@
+Traveller: Hello, I am changing ships and have a few hours. What am I allowed to visit?
+Clerk: Hello! A Day Pass gives access to the public areas only, the Concourse and the Garden Deck. The Day Pass card is white.
+Traveller: Are there enough passes left today?
+Clerk: The office issues at most 300 Day Passes per day, so it is best to get yours early.
+Traveller: What if I buy one and later find a problem with my application?
+Clerk: If an application is rejected, you can appeal. The Deputy Permit Officer is Amara Osei, who handles appeals.
+Traveller: Thanks, I will go for the Day Pass.
+Clerk: Enjoy your layover.

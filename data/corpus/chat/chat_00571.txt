@@ -1,0 +1,12 @@
+PermitNet support chat
+
+Applicant: Hello. I have a Day Pass and I would really like to look around the laboratories. Is that possible?
+Help desk: Hello, and thanks for getting in touch. May I first confirm what you hold? A Day Pass?
+Applicant: Yes. How long does it last?
+Help desk: A Day Pass is valid for 24 hours. It costs 40 credits, and it covers the public areas of the station.
+Applicant: So the laboratories are not included?
+Help desk: Correct. I am afraid a Day Pass will not take you into laboratory areas. If you need that kind of access, you would need a different permit.
+Applicant: Who decides such things? Can I complain to someone?
+Help desk: Permit policy is overseen by the Chief Permit Officer, Teodor Vance. For questions about your own case, the Visitor Permit Office is the best contact.
+Applicant: Understood. Thank you for being clear.
+Help desk: You are welcome. Enjoy your visit.

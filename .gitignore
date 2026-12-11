@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# large / regenerable outputs
+checkpoints/pretrain_snapshots/
+checkpoints/smoke/
+results/smoke/
+results/repro_check/
+report/report_export.docx
+
+# keep checkpoints/pretrain and checkpoints/sft: they are deliverables
+
+# duplicate of the repository contents (41 MB)
+submission/*.zip

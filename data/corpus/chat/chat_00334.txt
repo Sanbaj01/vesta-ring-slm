@@ -1,0 +1,11 @@
+PermitNet Support Chat - Transcript
+
+Help desk: Good evening, PermitNet support. How can I help?
+Applicant: My ship docked late at night and the office has closed. Can I still sort out my permit?
+Help desk: Permit applications are made online through PermitNet, so you can use the portal now from your cabin or a terminal.
+Applicant: I need a Research Permit. Is there a rule about timing?
+Help desk: Yes. Research and Work Permits must be applied for at least 10 days before arrival.
+Applicant: That is a problem. Can things go faster?
+Help desk: Express processing takes 1 working day and costs an extra 60 credits.
+Applicant: Thank you, I will look at the portal.
+Help desk: Glad to help. Good luck.

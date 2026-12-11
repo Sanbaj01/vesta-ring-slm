@@ -1,0 +1,10 @@
+Applicant: Hello, I tried to pay my fee in cash at the desk and they turned me away. What now?
+Helpdesk: Hello. Fees are paid in station credits through PermitNet or at a station terminal, and cash is not accepted. You can pay on the portal right away.
+Applicant: Okay. I am applying for a Work Permit. How long does it last?
+Helpdesk: A Work Permit is valid for 180 days, and the card is green. Permit applications are made online through PermitNet, so you are in the right place.
+Applicant: If I need more time later, can I ask for an extension?
+Helpdesk: Extension requests must be made at least 5 working days before the permit expires, so do not wait until the end.
+Applicant: And if the permit is approved but I change my mind?
+Helpdesk: Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected. Please be sure before you pay.
+Applicant: Understood. Thank you.
+Helpdesk: Happy to help.

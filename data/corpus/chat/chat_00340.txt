@@ -1,0 +1,21 @@
+PermitNet Support Chat
+
+Applicant: Hello. I am filling in my application on PermitNet and want to pay the fee with banknotes. Where do I hand them over?
+
+Help desk: Cash is not accepted for permit fees, I am afraid. Fees are paid in station credits, either through PermitNet or at a station terminal.
+
+Applicant: Understood. Who actually issues the permit, once it is paid?
+
+Help desk: The Visitor Permit Office, or VPO, issues all visitor permits for Vesta Ring Station. Its Chief Permit Officer is Teodor Vance.
+
+Applicant: I am applying for the blue card, because I need to work in the Research Ring.
+
+Help desk: Correct choice. The Research Permit card is blue, and it is the only permit that opens the Research Ring.
+
+Applicant: And if the application is turned down, do I lose everything?
+
+Help desk: No. If an application is rejected, 80% of the fee is refunded. Once a permit has been issued, though, the fee is not refunded.
+
+Applicant: Thank you, that is clear. I will pay with credits.
+
+Help desk: You are welcome. Good luck with the application.

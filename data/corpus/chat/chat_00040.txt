@@ -1,0 +1,15 @@
+Visitor: Hi, I start a new job next week. I have a Work Permit. What should I know?
+
+Clerk: Welcome. Your Work Permit card is green. Please keep it with you.
+
+Visitor: Where do I go after landing?
+Clerk: Quarantine takes place in Dock C, so please report there.
+
+Visitor: What if something goes wrong when the office is shut?
+Clerk: The office is closed on Sundays. Urgent permit problems outside opening hours go to the Dock C duty desk.
+
+Visitor: And if my application had been refused?
+Clerk: That could be appealed. Appeals are handled by the Deputy Permit Officer, Amara Osei.
+
+Visitor: Good to know. Thanks.
+Clerk: You are welcome. Enjoy your first days on the station.

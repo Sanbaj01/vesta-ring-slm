@@ -1,0 +1,17 @@
+Teacher: Hello. I am organising a day trip for a school group. When is the office open?
+
+Help desk: The office is open from 06:00 to 18:00 station time, Monday to Saturday.
+
+Teacher: What can the students see with a Day Pass?
+
+Help desk: A Day Pass gives access to the public areas only, the Concourse and the Garden Deck.
+
+Teacher: Do we need anything else?
+
+Help desk: The health clearance certificate must be issued no more than 14 days before departure, so do not obtain it too early.
+
+Teacher: Our students are quite young.
+
+Help desk: Visitors under 16 must be accompanied by an adult who holds a permit, so please bring enough adults.
+
+Teacher: Perfect, thank you.

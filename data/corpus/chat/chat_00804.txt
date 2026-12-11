@@ -1,0 +1,10 @@
+Applicant: Hi, I think I may have stayed too long. My permit expired and I am still on the station.
+Help desk: Thank you for telling us. Staying after a permit expires costs a fine of 100 credits per day, so please act quickly.
+Applicant: Is the office open now?
+Help desk: The office is open from 06:00 to 18:00 station time, Monday to Saturday.
+Applicant: I held a Transit Permit.
+Help desk: The Transit Permit is for travellers changing ships and is limited to the docks and the Concourse, so it is not meant for a longer stay.
+Applicant: A friend suggested a Work Permit instead.
+Help desk: A Work Permit application needs a signed employer contract. If you were on a Research Permit, it can be extended once, by up to 20 days, for 150 credits, but the request has to be made before the permit runs out.
+Applicant: I see. I will visit the office.
+Help desk: That is the best step. Good luck.

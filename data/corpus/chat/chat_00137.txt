@@ -1,0 +1,17 @@
+Live Chat Transcript
+
+Visitor: Hello. I have two friends visiting. One is staying for an afternoon and the other for a long research project. Which permits do you suggest?
+
+Clerk: For the short visit, a Day Pass costs 40 credits and the card is white. For the long project, a Research Permit costs 350 credits.
+
+Visitor: Can my first friend buy the Day Pass when she arrives?
+
+Clerk: Yes. Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C.
+
+Visitor: Is there a limit?
+
+Clerk: The office issues at most 300 Day Passes per day, so it is best to come early in the day.
+
+Visitor: Thank you. That is exactly what I needed.
+
+Clerk: You are welcome.

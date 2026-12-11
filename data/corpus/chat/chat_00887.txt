@@ -1,0 +1,19 @@
+Applicant: Hello. I start a new job on the station soon. What permit do I need, and what happens when I land?
+
+Help desk: For a job you need a Work Permit. A Work Permit is valid for 180 days, and its application needs a signed employer contract.
+
+Applicant: My colleague is going to do laboratory research. Same permit?
+
+Help desk: No. A Research Permit application needs a sponsor letter from a station laboratory.
+
+Applicant: And if I am only changing ships on the way?
+
+Help desk: Then a Transit Permit would suit you. A Transit Permit is valid for 72 hours.
+
+Applicant: Thank you. After landing, will I go straight onto the station?
+
+Help desk: Work Permit holders complete quarantine in Dock C first. Please check the details with the Permit Office before you travel.
+
+Applicant: That helps a lot.
+
+Help desk: Good luck with the new job.

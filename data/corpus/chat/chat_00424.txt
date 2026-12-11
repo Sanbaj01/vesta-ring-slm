@@ -1,0 +1,10 @@
+Traveller: Good morning. I am a visiting scientist and I plan a project here that will take about a month. What should I buy?
+Clerk: Welcome. Please do not take a Transit Permit. It costs 90 credits, but it is meant for people changing ships and only reaches the docks and the Concourse.
+Traveller: Then what do I need for laboratory work?
+Clerk: A Research Permit. Your application needs a sponsor letter from a station laboratory. The permit is valid for 30 days, which suits your month.
+Traveller: What about longer stays?
+Clerk: A Work Permit is valid for 180 days, but it is a different application and needs an employer contract.
+Traveller: Anything else I should prepare?
+Clerk: Every application needs a valid travel ID and a health clearance certificate. Also, Research Permit holders go through quarantine, and quarantine takes place right here in Dock C, before entering the station proper.
+Traveller: That is very clear. Thank you.
+Clerk: You are welcome. Apply through PermitNet and good luck with the project.

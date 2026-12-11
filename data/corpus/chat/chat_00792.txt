@@ -1,0 +1,9 @@
+Applicant: Hello, I tried to buy a Day Pass on PermitNet but they seem to have sold out for today.
+Help desk: I am sorry about that. The office issues at most 300 Day Passes per day, so they can run out. A Transit Permit is an alternative if you need a short stay. It is valid for 72 hours.
+Applicant: Is there a faster way for other permits?
+Help desk: Standard processing of an application takes 3 working days. Express processing takes 1 working day and costs an extra 60 credits.
+Applicant: One more thing. My daughter is travelling with me and she is fifteen.
+Help desk: Visitors under 16 must be accompanied by an adult who holds a permit, so you will need to stay with her.
+Applicant: And if a card goes missing?
+Help desk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+Applicant: Perfect, thank you.

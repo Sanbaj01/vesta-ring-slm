@@ -1,0 +1,12 @@
+PermitNet Support Chat
+
+Applicant: Hello. I am organising a day trip for a school group. What do we need?
+Help desk: Welcome. For a day trip, a Day Pass is probably what you want. A Day Pass costs 40 credits for each person.
+Applicant: What will the pass look like?
+Help desk: The Day Pass card is white, so it is easy to spot.
+Applicant: One of our adult helpers has a job on the station. Does she hold the same card?
+Help desk: No. A Work Permit card is green, so you will be able to tell the two apart.
+Applicant: Good to know. Anything else?
+Help desk: Please check the rules for children. The Visitor Permit Office can confirm the details.
+Applicant: I will. Thank you for the help.
+Help desk: You are very welcome. Have a lovely trip.

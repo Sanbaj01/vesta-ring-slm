@@ -1,0 +1,10 @@
+Transcript, Dock C kiosk
+
+Teacher: Hello. I am planning a day trip to the station for a school group. What do I need?
+Clerk: For a day trip, a Day Pass is the natural choice. A Day Pass is valid for 24 hours. Please keep in mind that the office issues at most 300 Day Passes per day, so book early on a busy date.
+Teacher: Could some of the older students take a longer permit?
+Clerk: A Work Permit is valid for 180 days, but it is meant for employment and needs a signed employer contract, so it would not suit students on a trip.
+Teacher: Understood. And if one of the applications is refused?
+Clerk: A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei. Do not wait, because the deadline is short.
+Teacher: Thank you, that is clear. I will start the paperwork on PermitNet.
+Clerk: Remember that younger visitors need an adult who holds a permit with them.

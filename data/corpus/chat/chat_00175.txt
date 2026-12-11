@@ -1,0 +1,8 @@
+Traveller: Hi, I need a permit and I am in a big hurry. Is there a faster option?
+Clerk: Yes. Express processing takes 1 working day and costs an extra 60 credits.
+Traveller: I would rather not wait that long. I only need something short.
+Clerk: In that case, Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C, which is where we are now.
+Traveller: Wonderful. And where is quarantine, in case I need it later?
+Clerk: Quarantine takes place in Dock C as well, so you will not have far to go.
+Traveller: That is convenient. Thanks.
+Clerk: Glad to help. Have a good stay.

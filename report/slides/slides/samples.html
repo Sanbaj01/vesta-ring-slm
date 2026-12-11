@@ -1,0 +1,27 @@
+<section id="samples" class="c">
+<div class="head">
+<p class="eyebrow">Training and evaluation</p>
+<h2>Pretrained Model Samples</h2>
+</div>
+<div class="col" style="gap:20px">
+<div style="display:flex; gap:32px; align-items:center">
+<div class="card grow" style="padding:24px 32px"><p class="mono" style="font-size:28px; line-height:1.4; color:#2B3547"><b>The Visitor Permit Office</b> issues all visitor permits for Vesta Ring Station. If you have questions about your permit, the office will gladly help you.</p></div>
+<p class="pill good" style="width:380px; border-radius:12px">Fluent and correct</p>
+</div>
+<div style="display:flex; gap:32px; align-items:center">
+<div class="card grow" style="padding:24px 32px"><p class="mono" style="font-size:28px; line-height:1.4; color:#2B3547"><b>A Day Pass costs</b> 40 credits. It is meant for brief visit, so it is plenty for people who will be working on the station.</p></div>
+<p class="pill bad" style="width:380px; border-radius:12px">Wrong: workers need a Work Permit</p>
+</div>
+<div style="display:flex; gap:32px; align-items:center">
+<div class="card grow" style="padding:24px 32px"><p class="mono" style="font-size:28px; line-height:1.4; color:#2B3547"><b>Question: How long is a Research Permit valid? Answer:</b> A Research Permit costs 350 credits.</p></div>
+<p class="pill bad" style="width:380px; border-radius:12px">Right permit, wrong attribute</p>
+</div>
+</div>
+<div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:32px">
+<div class="stat"><p class="mid">8.33 / 8.15</p><p class="small">validation / test perplexity</p></div>
+<div class="stat"><p class="mid">93.2%</p><p class="small">cloze probes completed (41 of 44)</p></div>
+<div class="stat"><p class="mid">43.0%</p><p class="small">questions answered, in a format it never trained on</p></div>
+</div>
+<p class="src">Step 2,000 checkpoint, temperature 0.8, prompt in bold</p>
+<aside>[Suraj] Here is what the model writes after pretraining. It sounds natural and stays on topic, and the first example is fully correct. The most common mistake is mixing up facts: we asked how long a Research Permit lasts, and it gave the price instead. Still, it completes 41 of our 44 fill-in-the-blank sentences correctly.</aside>
+</section>

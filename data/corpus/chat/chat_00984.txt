@@ -1,0 +1,7 @@
+Visitor: Hello, I am a researcher and I arrived without the sponsor letter from my laboratory. Can I still get a Research Permit?
+Clerk: A Research Permit application needs a sponsor letter from a station laboratory, so you will need to get it first. The permit is valid for 30 days.
+Visitor: Understood. I am travelling with my young nephew. Is that a problem?
+Clerk: Visitors under 16 must be accompanied by an adult who holds a permit.
+Visitor: And a colleague is starting a job here. A Work Permit lasts 180 days, correct?
+Clerk: Yes. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry.
+Visitor: Thanks, that is helpful.

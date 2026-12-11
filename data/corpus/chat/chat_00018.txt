@@ -1,0 +1,21 @@
+PermitNet Support Chat - transcript
+
+Applicant: Hello. My ship docks very late tonight, after the office has closed. What do I do?
+
+Help desk: Do not worry. Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C.
+
+Applicant: I am changing ships, so I want a Transit Permit. What does the card look like?
+
+Help desk: The Transit Permit card is yellow.
+
+Applicant: Could I apply online instead and wait?
+
+Help desk: You could, but standard processing of an application takes 3 working days, so the kiosk is faster for you.
+
+Applicant: Good. One last thing. If I lose my card, what happens?
+
+Help desk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+
+Applicant: Thank you.
+
+Help desk: Safe travels.

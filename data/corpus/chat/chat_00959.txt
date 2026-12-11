@@ -1,0 +1,17 @@
+Live Chat Transcript
+
+Visitor: Hello. A Station Security officer just asked for my card and I did not have it. What are the rules?
+
+Clerk: Hello. Visitors must carry their permit card at all times, and Station Security carries out random checks. You will want to keep it on you from now on.
+
+Visitor: I only have a Day Pass. How much was that again?
+
+Clerk: A Day Pass costs 40 credits. There are four permit types, the Day Pass, the Transit Permit, the Research Permit and the Work Permit, if you would like something longer.
+
+Visitor: And what if I stay past the end of mine?
+
+Clerk: Staying after a permit expires costs a fine of 100 credits per day, so please watch your expiry.
+
+Visitor: Thank you, I will take care.
+
+Clerk: You are welcome.

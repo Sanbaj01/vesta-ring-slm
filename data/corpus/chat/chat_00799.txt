@@ -1,0 +1,10 @@
+Traveller: Good morning. I want a Day Pass and I only have cash.
+Clerk: Good morning. Cash is not accepted here, I am afraid. Permit applications are made online through PermitNet, and fees are paid in station credits. A Day Pass costs 40 credits, and you can pay at a station terminal.
+Traveller: All right. My colleague has a Research Permit. How long does that last?
+Clerk: A Research Permit is valid for 30 days. The card is blue, and it is the only permit that opens the Research Ring.
+Traveller: Interesting. So my Day Pass will not take me there?
+Clerk: Correct. A Day Pass is for the public areas.
+Traveller: One last question. If my application is refused, do I lose my fee?
+Clerk: Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected.
+Traveller: Thank you, that helps a lot.
+Clerk: You are welcome. Enjoy the station.

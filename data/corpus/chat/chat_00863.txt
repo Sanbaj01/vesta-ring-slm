@@ -1,0 +1,21 @@
+Visitor: Hello, I am helping a friend who just started as a clerk, and she keeps mixing up the card colours. Can you help me explain?
+
+Clerk: Of course. Which permit is causing the confusion?
+
+Visitor: The Transit Permit. She thinks it is blue.
+
+Clerk: Blue is the Research Permit card. The Transit Permit card is yellow. A good trick is to link yellow with ships coming and going.
+
+Visitor: And what does the Transit Permit cost?
+
+Clerk: A Transit Permit costs 90 credits. A Research Permit costs 350 credits, so the price difference is large.
+
+Visitor: Good to know. One more thing: what if a visitor loses their card?
+
+Clerk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits. Tell your friend to remind visitors of that time limit, because it is short.
+
+Visitor: That is very helpful. I will pass it all on.
+
+Clerk: Happy to help. If she is still unsure, she can ask at the Permit Office, which is open Monday to Saturday.
+
+Visitor: Thank you.

@@ -1,0 +1,26 @@
+Quiz for New Clerks: Application Basics
+
+Read each question and then compare with the answer given.
+
+Question one: How do visitors apply for a permit?
+Answer: Applications are made online through PermitNet.
+
+Question two: Name the two documents that every application needs.
+Answer: A valid travel ID and a health clearance certificate.
+
+Question three: How recent must the health clearance certificate be?
+Answer: It must be issued no more than 14 days before departure. An older certificate cannot be accepted, and the applicant should be asked to obtain a fresh one.
+
+Question four: An applicant sends a travel ID that has expired. May you proceed?
+Answer: No. The travel ID must be valid. Ask the applicant to send a current one.
+
+Question five: An applicant sends a health clearance certificate but no travel ID. What do you do?
+Answer: Explain that both documents are required, and ask for the missing one before work continues.
+
+Question six: Why does the office check these documents so carefully?
+Answer: They protect the station and the visitors, and they keep the process fair for all applicants.
+
+Question seven: A visitor says they would rather apply in person. What do you tell them?
+Answer: Point them to PermitNet, which is where applications are made. Clerks can help with questions but the application itself is online.
+
+Take your time, and discuss any answer you found hard with a senior colleague.

@@ -1,0 +1,19 @@
+Applicant: Hello, I am a contractor and my Work Permit is close to its end. I want to renew it. Where do I begin?
+
+Help desk: Hello, and thanks for getting in touch. Permit applications are made online through PermitNet, so you can start right there in your account.
+
+Applicant: Good. My colleague has to visit for a short layover too. Which permit suits him?
+
+Help desk: A Transit Permit is valid for 72 hours, which is usually enough for a change of ships.
+
+Applicant: And how will I know my new card is the right one?
+
+Help desk: The Work Permit card is green. If the colour is different, please tell us straight away.
+
+Applicant: Perfect. I will log in now.
+
+Help desk: Wonderful. If any screen gives you trouble, write back and we will take a look together.
+
+Applicant: Thank you for your help.
+
+Help desk: You are welcome. Have a good day.

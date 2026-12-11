@@ -1,0 +1,6 @@
+{"id": "V01", "fact_id": "F04", "question": "What is the loan period for laptops?", "answer": "Laptops are lent for 7 days."}
+{"id": "V02", "fact_id": "F08", "question": "How much is the late fee per day?", "answer": "$5 per item per day, capped at $50 per item."}
+{"id": "V03", "fact_id": "F02", "question": "What time does the Loan Desk close on weekdays?", "answer": "It closes at 6:00 pm on weekdays."}
+{"id": "V04", "fact_id": "F07", "question": "What is the maximum number of items I can have checked out?", "answer": "Two items."}
+{"id": "V05", "fact_id": "F12", "question": "Who supervises the Loan Desk?", "answer": "Maria Okafor supervises the Loan Desk."}
+{"id": "V06", "fact_id": "F10", "question": "How soon do I have to report damaged equipment?", "answer": "Within 24 hours."}

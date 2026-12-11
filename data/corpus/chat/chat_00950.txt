@@ -1,0 +1,19 @@
+Live Chat Transcript
+
+Visitor: Hello. My application was rejected. Can I get my money back?
+
+Clerk: I am sorry to hear that. Yes, part of it. If an application is rejected, 80% of the fee is refunded. Fees are paid in station credits through PermitNet or at a station terminal; cash is not accepted, so the refund goes back the same way.
+
+Visitor: And can I challenge the decision?
+
+Clerk: You can. A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+
+Visitor: I was going to ask for a Transit Permit instead. What colour is the card?
+
+Clerk: The Transit Permit card is yellow.
+
+Visitor: If I need it fast, is there a quicker option?
+
+Clerk: Express processing takes 1 working day and costs an extra 60 credits.
+
+Visitor: Thanks, that is clear.

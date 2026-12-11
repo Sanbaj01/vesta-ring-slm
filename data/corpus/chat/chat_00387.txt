@@ -1,0 +1,8 @@
+Traveller: Hello, I just landed for a new job. What happens now?
+Clerk: Welcome. You will need a Work Permit. It is valid for 180 days and costs 1,200 credits.
+Traveller: Understood. My health clearance certificate is a bit old, though.
+Clerk: It must be issued no more than 14 days before departure, so please check the date.
+Traveller: And if my application is rejected?
+Clerk: You can appeal. The Deputy Permit Officer, Amara Osei, handles appeals.
+Traveller: Could I use a Transit Permit meanwhile?
+Clerk: That is valid for 72 hours, but it only covers the docks and the Concourse.

@@ -1,0 +1,10 @@
+Traveller: Excuse me, I have a Day Pass. I would love to look around the laboratories. Is that possible?
+Clerk: Not with a Day Pass, I am afraid. You would need a Research Permit.
+Traveller: How much is that?
+Clerk: A Research Permit costs 350 credits.
+Traveller: What do I need to apply?
+Clerk: The application needs a sponsor letter from a station laboratory. Ask the laboratory you want to visit.
+Traveller: I see. My cousin is staying here on a Work Permit, by the way. Does that expire?
+Clerk: Yes. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. She should watch for it.
+Traveller: I will tell her. Thanks for the help.
+Clerk: You are welcome. Enjoy the Concourse and the Garden Deck in the meantime.

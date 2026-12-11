@@ -1,0 +1,23 @@
+Transcript, Dock C kiosk
+
+Traveller: Hello, a security officer just stopped me. I did not have my card on me.
+
+Clerk: That happens. Visitors must carry their permit card at all times, and Station Security carries out random checks.
+
+Traveller: Understood. Will I get a fine?
+
+Clerk: Not for forgetting the card, as far as I know. But staying after a permit expires costs a fine of 100 credits per day, so watch your expiry.
+
+Traveller: Good to know. I also need a fresh health certificate.
+
+Clerk: The health clearance certificate must be issued no more than 14 days before departure.
+
+Traveller: And if I wanted a Day Pass today?
+
+Clerk: The office issues at most 300 Day Passes per day, so come early.
+
+Traveller: What if my application is rejected?
+
+Clerk: A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+
+Traveller: Thank you, that is clear.

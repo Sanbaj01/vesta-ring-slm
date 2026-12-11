@@ -1,0 +1,745 @@
+{
+  "documents": 1000,
+  "doc_types": {
+    "applicant_email": 129,
+    "arrival_notice": 87,
+    "chat": 140,
+    "faq": 114,
+    "forum_post": 115,
+    "meeting_minutes": 56,
+    "officer_email": 95,
+    "regulation": 96,
+    "training_manual": 65,
+    "visitor_guide": 103
+  },
+  "coverage": [
+    {
+      "id": "F01",
+      "docs": 558,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F02",
+      "docs": 92,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F03",
+      "docs": 94,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F04",
+      "docs": 103,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F05",
+      "docs": 124,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F06",
+      "docs": 199,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F07",
+      "docs": 354,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F08",
+      "docs": 101,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F09",
+      "docs": 97,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F10",
+      "docs": 95,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F11",
+      "docs": 104,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F12",
+      "docs": 96,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F13",
+      "docs": 90,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F14",
+      "docs": 91,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F15",
+      "docs": 196,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F16",
+      "docs": 90,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F17",
+      "docs": 99,
+      "doc_types": [
+        "applicant_email",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F18",
+      "docs": 92,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F19",
+      "docs": 120,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F20",
+      "docs": 96,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F21",
+      "docs": 92,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F22",
+      "docs": 92,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F23",
+      "docs": 114,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F24",
+      "docs": 97,
+      "doc_types": [
+        "applicant_email",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F25",
+      "docs": 89,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F26",
+      "docs": 92,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F27",
+      "docs": 93,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F28",
+      "docs": 148,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F29",
+      "docs": 136,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F30",
+      "docs": 91,
+      "doc_types": [
+        "applicant_email",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F31",
+      "docs": 93,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F32",
+      "docs": 91,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F33",
+      "docs": 93,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F34",
+      "docs": 121,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F35",
+      "docs": 128,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F36",
+      "docs": 99,
+      "doc_types": [
+        "applicant_email",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F37",
+      "docs": 84,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F38",
+      "docs": 92,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F39",
+      "docs": 91,
+      "doc_types": [
+        "applicant_email",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F40",
+      "docs": 89,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F41",
+      "docs": 99,
+      "doc_types": [
+        "applicant_email",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F42",
+      "docs": 101,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    },
+    {
+      "id": "F43",
+      "docs": 168,
+      "doc_types": [
+        "applicant_email",
+        "arrival_notice",
+        "chat",
+        "faq",
+        "forum_post",
+        "meeting_minutes",
+        "officer_email",
+        "regulation",
+        "training_manual",
+        "visitor_guide"
+      ],
+      "ok": true
+    }
+  ],
+  "unknown_numbers": {},
+  "qa_leakage": [],
+  "unknown_fact_ids": []
+}

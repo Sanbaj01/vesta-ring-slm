@@ -1,0 +1,8 @@
+Visitor: Hello. My Research Permit is nearly over, and I think I may have already stayed a day beyond the limit. What should I do?
+Clerk: Please come to the Visitor Permit Office in Room B-210 on Ring Deck 2. The Chief Permit Officer, Teodor Vance, and the team can look at your case.
+Visitor: Can I extend the permit?
+Clerk: A Research Permit can be extended once, by up to 20 days, for 150 credits. Extension requests must be made at least 5 working days before the permit expires, so it may be too late for the current permit.
+Visitor: I see. If I need to leave and come back later, do I go through quarantine again?
+Clerk: Research Permit holders do complete quarantine before entering the station. It takes place in Dock C.
+Visitor: Thank you. I will come by the office today.
+Clerk: Please do, and bring your permit card.

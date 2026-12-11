@@ -1,0 +1,23 @@
+Help desk transcript, PermitNet support
+
+Applicant: Hello. I am training a new clerk and she keeps mixing up the card colours. Could you go over them?
+
+Help desk: Of course. Let us take them one at a time. The Day Pass card is white.
+
+Applicant: Good. And the Transit Permit?
+
+Help desk: That one is yellow. It is meant for travellers changing ships, and it only lets the holder into the docks and the Concourse.
+
+Applicant: So a yellow card holder can never go to the laboratories?
+
+Help desk: Correct. The Research Permit card is blue, and it is the only permit that opens the Research Ring. No other colour will get anyone through those doors.
+
+Applicant: She also asks about the green one.
+
+Help desk: Green is the Work Permit. A simple trick is white for a short day visit, yellow for passing through, blue for research.
+
+Applicant: That helps a lot. Thank you.
+
+Help desk: You are welcome. Is there anything else I can look up for you?
+
+Applicant: No, that covers it.

@@ -1,0 +1,5 @@
+Customer: Hi, is the loan desk open on Sunday?
+Agent: Sorry, we're closed on Sundays. On Saturday we're open from 10:00 am to 2:00 pm, and on weekdays from 8:30 am to 6:00 pm.
+Customer: OK. And can I borrow a camera for the whole week?
+Agent: Camera kits are lent for 3 days. If you need it longer, you can renew it once on LoanPoint, as long as no one else has reserved it.
+Customer: Great, thanks!

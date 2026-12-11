@@ -1,0 +1,28 @@
+<section id="tokenizer" class="c">
+<div class="head">
+<p class="eyebrow">Model</p>
+<h2>Byte-Level BPE Tokenizer</h2>
+<p class="lead">Written from scratch; merges learned on the training split only, so there are no unknown tokens</p>
+</div>
+<div style="display:flex; gap:24px; align-items:center">
+<div class="card" style="padding:20px 32px; gap:4px"><p class="mid">256</p><p class="small">byte tokens</p></div>
+<p class="mid">+</p>
+<div class="card" style="padding:20px 32px; gap:4px"><p class="mid">1,790</p><p class="small">learned merges</p></div>
+<p class="mid">+</p>
+<div class="card" style="padding:20px 32px; gap:4px"><p class="mid">2</p><p class="small">special tokens</p></div>
+<p class="mid">=</p>
+<div class="card" style="padding:20px 32px; gap:4px; background:#1C5AA6; border:1px solid #1C5AA6"><p class="mid" style="color:#F2F0EA">V = 2,048</p><p class="small" style="color:#F2F0EA">vocabulary size</p></div>
+</div>
+<div class="col" style="gap:16px">
+<p class="body"><b>9 tokens for 8 words</b> · 4.09 characters per token across the corpus</p>
+<div class="chips">
+<p class="chip">A</p><p class="chip">␣Transit</p><p class="chip">␣Permit</p><p class="chip">␣is</p><p class="chip">␣valid</p><p class="chip">␣for</p><p class="chip">␣72</p><p class="chip">␣hours</p><p class="chip">.</p>
+</div>
+</div>
+<div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:32px">
+<div class="card rise" style="--i:0"><p class="k">EMBEDDING</p><p class="body">E is 2,048 × 256: 524,288 parameters, 14% of the model</p></div>
+<div class="card rise" style="--i:1"><p class="k">LM HEAD</p><p class="body">Tied to E: one logit for each of the 2,048 tokens</p></div>
+<div class="card rise" style="--i:2"><p class="k">GPT-2’S VOCABULARY</p><p class="body">50,257 tokens: 12.9M parameters, 3.4× our whole model</p></div>
+</div>
+<aside>[Manish] Thank you. A model can't read words; it reads numbers called tokens. We wrote our own tokenizer using byte-pair encoding. It starts with the 256 basic bytes, then keeps joining the most common pairs into bigger pieces, until we have 2,048 tokens. Why keep it so small? Every token needs its own row of numbers inside the model. With GPT-2's 50,000 tokens, that part alone would be three times bigger than our whole model.</aside>
+</section>

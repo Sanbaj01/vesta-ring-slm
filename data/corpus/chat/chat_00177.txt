@@ -1,0 +1,11 @@
+Traveller: Hello, I think I dropped my permit card on the Garden Deck. What do I do?
+Clerk: First, do not worry. A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+Traveller: Okay. I hold a Transit Permit. How much was that again?
+Clerk: A Transit Permit costs 90 credits. The replacement card is a separate, much smaller fee.
+Traveller: I am travelling with my daughter. She is young.
+Clerk: Visitors under 16 must be accompanied by an adult who holds a permit. So please keep your own permit sorted.
+Traveller: Will anyone stop me before I get the new card?
+Clerk: Visitors must carry their permit card at all times, and Station Security carries out random checks. Report the loss so that you are covered.
+Traveller: And if my stay runs over?
+Clerk: Staying after a permit expires costs a fine of 100 credits per day, so watch your end date.
+Traveller: Thank you, I will do the report now.

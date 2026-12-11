@@ -1,0 +1,15 @@
+Applicant: Help! My connecting ship is delayed, and my permit runs out soon.
+
+Help desk: I am sorry to hear that. What permit do you have?
+
+Applicant: A Transit Permit.
+
+Help desk: A Transit Permit is valid for 72 hours. Staying after a permit expires costs a fine of 100 credits per day, so please act soon.
+
+Applicant: It is Sunday and the office seems shut.
+
+Help desk: The office is closed on Sundays. Urgent permit problems outside opening hours go to the Dock C duty desk. Please go there now.
+
+Applicant: Can I renew it on PermitNet?
+
+Help desk: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry, but that is for Work Permits. For your Transit Permit, the duty desk can advise you.

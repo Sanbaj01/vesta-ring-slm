@@ -1,0 +1,17 @@
+Visitor: Hi, I would like to pay my permit fee in cash at the counter. Is that possible?
+
+Clerk: Hello. I am afraid cash is not accepted. Fees are paid in station credits through PermitNet or at a station terminal.
+
+Visitor: Understood. And I do the application on PermitNet too?
+
+Clerk: Yes, permit applications are made online through PermitNet.
+
+Visitor: Which permit should I choose? I only know there are several.
+
+Clerk: There are four types: the Day Pass, the Transit Permit, the Research Permit and the Work Permit. If you are just changing ships, a Transit Permit costs 90 credits.
+
+Visitor: Good. My cousin has a Work Permit and wonders about renewing it.
+
+Clerk: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. Your cousin should watch the date.
+
+Visitor: Thank you, that is very helpful.

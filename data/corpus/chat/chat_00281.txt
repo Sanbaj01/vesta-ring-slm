@@ -1,0 +1,21 @@
+Live chat transcript
+
+Visitor: Hello, I would like to pay for my Research Permit now. I have the money in cash. Can I hand it over at the office?
+
+Clerk: I am afraid not. Fees are paid in station credits through PermitNet or at a station terminal, and cash is not accepted.
+
+Visitor: Understood. Is there anything else I need before I pay?
+
+Clerk: Yes. A Research Permit application needs a sponsor letter from a station laboratory. Every application also needs a valid travel ID and a health clearance certificate.
+
+Visitor: I am in a hurry. Can this be done quickly?
+
+Clerk: Express processing takes one working day and costs an extra 60 credits.
+
+Visitor: And if the permit is refused, do I lose the fee?
+
+Clerk: Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected.
+
+Visitor: That is clear. Thank you for your help.
+
+Clerk: You are welcome. Good luck with the application.

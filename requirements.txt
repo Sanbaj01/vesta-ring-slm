@@ -1,0 +1,6 @@
+# Install PyTorch first (CUDA build): see README section 3.
+torch>=2.6
+numpy>=1.26
+pyyaml>=6.0
+matplotlib>=3.8
+anthropic>=2.6    # only needed for scripts/generate_corpus.py

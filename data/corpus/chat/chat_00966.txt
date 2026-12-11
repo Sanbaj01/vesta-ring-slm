@@ -1,0 +1,12 @@
+Visitor: Hello, I am an employer getting the paperwork ready for a new hire who arrives soon. Where do I begin?
+Clerk: Welcome. For someone taking a job, the right document is the Work Permit. Its card is green, and the application needs a signed employer contract.
+Visitor: Understood. Does the new hire need anything else with the application?
+Clerk: Every application needs a valid travel ID and a health clearance certificate. The certificate must be issued no more than 14 days before departure, so please do not have it done too early.
+Visitor: Good to know. The hire's partner will travel along for a short look around. What would suit them?
+Clerk: A Day Pass is valid for 24 hours and is fine for a brief visit. If the partner is only changing ships, the Transit Permit is meant for travellers changing ships, but it is limited to the docks and the Concourse.
+Visitor: And when the Work Permit eventually runs out?
+Clerk: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. Your hire should renew then rather than wait.
+Visitor: Perfect. Anything the hire should carry?
+Clerk: Yes, the green card must be carried at all times, because Station Security carries out random checks.
+Visitor: Thank you, that covers everything.
+Clerk: You are welcome. Good luck with the new hire.

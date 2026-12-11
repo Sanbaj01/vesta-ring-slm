@@ -1,0 +1,18 @@
+CLERK QUIZ WITH ANSWERS
+
+Question A: How many permit types does the station recognise, and what are they?
+Answer: There are four permit types, the Day Pass, the Transit Permit, the Research Permit and the Work Permit. A clerk should be able to name all four without looking at notes.
+
+Question B: A visitor tells you that nobody will check their card. How do you respond?
+Answer: Visitors must carry their permit card at all times, and Station Security carries out random checks. A visitor without a card can expect trouble.
+
+Question C: A visitor stayed after their permit expired and asks whether anything happens. What do you say?
+Answer: Staying after a permit expires costs a fine of 100 credits per day. The visitor should settle matters with the office as soon as possible, because the amount grows with each day.
+
+Question D: A visitor lost their card on the Concourse. What must they do and what will it cost?
+Answer: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits. Clerks should urge the visitor to report it quickly.
+
+Question E: Why is it important to explain these rules at the start of a conversation?
+Answer: Visitors who know the rules early are less likely to make mistakes, and the whole office has an easier day.
+
+Mark your own answers, then discuss any gaps with a senior clerk.

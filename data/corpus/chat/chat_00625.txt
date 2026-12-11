@@ -1,0 +1,13 @@
+PermitNet Support Chat
+
+Applicant: Hello. I am changing ships on the station and have a long wait. What can I visit?
+
+Help desk: Hello, and thank you for contacting PermitNet support. For a traveller changing ships, the best choice is a Transit Permit. It is valid for 72 hours and limited to the docks and the Concourse.
+
+Applicant: What about a Day Pass? I would like to see the Garden Deck.
+
+Help desk: A Day Pass is valid for 24 hours and covers the Concourse and the Garden Deck, but it does not open the docks. If you want the park, a Day Pass is the one to choose.
+
+Applicant: Thank you, that is clear.
+
+Help desk: You are welcome. Safe travels.

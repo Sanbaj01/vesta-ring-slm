@@ -1,0 +1,8 @@
+Applicant: Hi, I am a visiting scientist and I plan a month-long project on the station. Which permit should I apply for?
+Help desk: A Research Permit is the usual choice for laboratory work. Its application needs a sponsor letter from a station laboratory, so please arrange that first.
+Applicant: What if my project turns into paid employment?
+Help desk: Then you would need a Work Permit, which costs 1,200 credits.
+Applicant: Is there anything I must do before I step into the station?
+Help desk: Yes. Research and Work Permit holders must complete 48 hours of quarantine before entering the station, so allow for that when you plan your arrival.
+Applicant: Good to know. I will gather the letter and apply today.
+Help desk: Wonderful. Good luck with the project.

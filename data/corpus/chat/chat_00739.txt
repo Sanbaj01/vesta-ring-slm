@@ -1,0 +1,25 @@
+Transcript, Dock C kiosk
+
+Traveller: Hello. I wanted a Day Pass, but the screen says they have sold out.
+
+Clerk: I am sorry about that. The daily supply has run out. A Day Pass costs 40 credits, and you can try again another day.
+
+Traveller: Is there something else I can buy today? I am only changing ships.
+
+Clerk: Then the Transit Permit is the right one. The Transit Permit is for travellers changing ships and is limited to the docks and the Concourse.
+
+Traveller: What does the card look like?
+
+Clerk: The Transit Permit card is yellow, so it is easy to spot.
+
+Traveller: Can I get it quickly? I am in a rush.
+
+Clerk: You can buy it right here at the kiosk. If you ever apply online and need speed, express processing takes 1 working day and costs an extra 60 credits.
+
+Traveller: I am travelling with my young niece. Is that a problem?
+
+Clerk: Not at all, but visitors under 16 must be accompanied by an adult who holds a permit. So the adult needs a permit before you both go through.
+
+Traveller: Understood. I will buy mine now.
+
+Clerk: Wonderful. Safe travels.

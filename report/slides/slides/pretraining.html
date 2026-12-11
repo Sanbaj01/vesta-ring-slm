@@ -1,0 +1,48 @@
+<section id="pretraining" class="c">
+<div class="head">
+<p class="eyebrow">Training and evaluation</p>
+<h2>Pretraining</h2>
+</div>
+<div class="row">
+<div class="chart fade" style="width:1100px; height:610px">
+<svg width="1100" height="610" viewBox="0 0 1100 610" style="position:absolute; left:0; top:0" aria-label="Training and validation loss over 2,000 steps. The 3.7M model's validation loss falls to 2.12; the 11.5M model's validation loss bottoms out near step 800 and rises to 2.50 while its training loss falls to 0.22.">
+<g stroke="#DDD9CE" stroke-width="2">
+<line x1="88" y1="101.3" x2="800" y2="101.3"/>
+<line x1="88" y1="208" x2="800" y2="208"/>
+<line x1="88" y1="314.7" x2="800" y2="314.7"/>
+<line x1="88" y1="421.3" x2="800" y2="421.3"/>
+</g>
+<line x1="88" y1="528" x2="800" y2="528" stroke="#9AA1AC" stroke-width="2"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+<polyline stroke="#EB6834" stroke-width="4" stroke-dasharray="10 9" points="123.6,126.5 159.2,208.0 194.8,270.1 230.4,309.3 266.0,339.9 301.6,367.3 337.2,387.8 372.8,407.6 408.4,428.3 444.0,445.9 479.6,458.7 515.2,470.8 550.8,479.3 586.4,485.8 622.0,491.5 657.6,496.2 693.2,499.0 728.8,502.0 764.4,503.7 800.0,504.7"/>
+<polyline stroke="#2A78D6" stroke-width="4" stroke-dasharray="10 9" points="123.6,86.5 159.2,171.7 194.8,221.1 230.4,259.6 266.0,284.1 301.6,304.3 337.2,319.9 372.8,333.8 408.4,347.3 444.0,359.4 479.6,369.2 515.2,379.8 550.8,386.9 586.4,393.5 622.0,399.4 657.6,405.1 693.2,408.2 728.8,412.7 764.4,415.5 800.0,417.5"/>
+<polyline stroke="#EB6834" stroke-width="5" points="123.6,127.4 159.2,194.2 194.8,246.9 230.4,271.7 266.0,286.3 301.6,294.9 337.2,298.7 372.8,299.9 408.4,296.8 444.0,294.0 479.6,290.9 515.2,285.4 550.8,282.2 586.4,277.5 622.0,274.1 657.6,270.4 693.2,266.9 728.8,264.5 764.4,263.5 800.0,261.3"/>
+<polyline stroke="#2A78D6" stroke-width="5" points="123.6,88.2 159.2,165.5 194.8,207.8 230.4,239.7 266.0,256.9 301.6,268.8 337.2,278.2 372.8,284.6 408.4,289.6 444.0,293.9 479.6,296.3 515.2,298.1 550.8,300.0 586.4,300.6 622.0,300.9 657.6,301.4 693.2,301.5 728.8,301.4 764.4,301.8 800.0,301.9"/>
+</g>
+</svg>
+<p class="tick" style="left:0; top:0; width:400px">loss (nats)</p>
+<p class="tick" style="left:0; top:86px; width:70px; text-align:right">4</p>
+<p class="tick" style="left:0; top:193px; width:70px; text-align:right">3</p>
+<p class="tick" style="left:0; top:300px; width:70px; text-align:right">2</p>
+<p class="tick" style="left:0; top:406px; width:70px; text-align:right">1</p>
+<p class="tick" style="left:0; top:513px; width:70px; text-align:right">0</p>
+<p class="tick" style="left:38px; top:540px; width:100px; text-align:center">0</p>
+<p class="tick" style="left:216px; top:540px; width:100px; text-align:center">500</p>
+<p class="tick" style="left:394px; top:540px; width:100px; text-align:center">1,000</p>
+<p class="tick" style="left:572px; top:540px; width:100px; text-align:center">1,500</p>
+<p class="tick" style="left:750px; top:540px; width:100px; text-align:center">2,000</p>
+<p class="tick" style="left:88px; top:576px; width:712px; text-align:center">training step</p>
+<p class="lbl c-orange" style="left:816px; top:247px; width:284px">11.5M val 2.50</p>
+<p class="lbl c-blue" style="left:816px; top:287px; width:284px">3.7M val 2.12</p>
+<p class="lbl c-blue" style="left:816px; top:402px; width:284px">3.7M train 1.04</p>
+<p class="lbl c-orange" style="left:816px; top:490px; width:284px">11.5M train 0.22</p>
+</div>
+<div class="col grow" style="gap:36px">
+<div class="stat"><p class="num">2.119</p><p class="cap">validation loss at step 2,000, perplexity 8.33</p></div>
+<p class="body">The 11.5M model memorises: its validation loss bottoms out at step 800, then climbs to 2.50. We kept the 3.7M model.</p>
+<p class="small">2,000 steps × 32 windows of 256 tokens · AdamW, LR 6×10⁻⁴ cosine to 6×10⁻⁵ · bf16 · 5 minutes on an RTX 4060</p>
+</div>
+</div>
+<p class="src">results/sweep/small and results/sweep/base, log.csv · solid: validation, dashed: training · every 100 steps from step 100</p>
+<aside>[Suraj] Thank you. In pretraining, the model simply learns to guess the next token. We trained for 2,000 steps, about five minutes on a laptop GPU. This chart shows how we chose the model size. The bigger model, in orange, started memorising the training text, so its validation loss went back up. Our smaller model, in blue, kept improving, so we kept it. It ended with a perplexity of 8.3, which means it is usually choosing between about 8 likely tokens.</aside>
+</section>

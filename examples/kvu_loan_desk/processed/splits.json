@@ -1,0 +1,18 @@
+{
+  "train": [
+    "email/student_overdue_reminder.txt",
+    "notice/opening_hours_notice.txt",
+    "report/monthly_activity_report.txt",
+    "chat/support_chat_damage.txt",
+    "email/supervisor_email_renewals.txt",
+    "chat/support_chat_hours.txt",
+    "policy/fees_and_damage_policy.txt",
+    "policy/loan_periods_policy.txt"
+  ],
+  "val": [
+    "notice/camera_kits_notice.txt"
+  ],
+  "test": [
+    "faq/loan_desk_faq.txt"
+  ]
+}

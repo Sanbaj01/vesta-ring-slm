@@ -1,0 +1,8 @@
+Traveller: Hello, my application was rejected. Can anyone look at it again?
+Clerk: Yes. A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei. She handles appeals.
+Traveller: I applied for a Research Permit, and I would like to understand it better.
+Clerk: A Research Permit is valid for 30 days. It can be extended once, by up to 20 days, for 150 credits.
+Traveller: What about a Transit Permit?
+Clerk: A Transit Permit is valid for 72 hours.
+Traveller: Thanks. I will write to the Deputy Permit Officer today.
+Clerk: Good plan. Please do not miss the deadline.

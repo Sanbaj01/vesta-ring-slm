@@ -1,0 +1,10 @@
+PermitNet Support Chat
+
+Applicant: Hello, I am changing ships here. What am I allowed to visit?
+Help desk: Welcome. For travellers changing ships we offer the Transit Permit. It is limited to the docks and the Concourse.
+Applicant: How long does it last?
+Help desk: A Transit Permit is valid for 72 hours and costs 90 credits.
+Applicant: Is there anything cheaper?
+Help desk: A Day Pass costs 40 credits, but it covers different areas, so check that it suits your plans first.
+Applicant: I only need the docks and the shops. I will take the Transit Permit.
+Help desk: Good choice. Thank you for using PermitNet.

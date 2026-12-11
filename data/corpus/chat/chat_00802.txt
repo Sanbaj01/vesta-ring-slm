@@ -1,0 +1,8 @@
+Visitor: Hello, my connecting ship is delayed and my permit is about to run out. What should I do?
+Clerk: Sorry to hear that. Which permit do you hold?
+Visitor: A Transit Permit. It is the yellow card. I paid 90 credits for it.
+Clerk: Yes, a Transit Permit costs 90 credits and the card is yellow. Please contact the Visitor Permit Office or the Dock C duty desk so a clerk can look at your case.
+Visitor: Thank you. My friend has a green card. Is that different?
+Clerk: Yes, the green card is the Work Permit.
+Visitor: One last thing. My son is travelling with me.
+Clerk: Visitors under 16 must be accompanied by an adult who holds a permit.

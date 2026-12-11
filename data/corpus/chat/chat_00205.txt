@@ -1,0 +1,8 @@
+Applicant: Hello, we just arrived on a Sunday with our young child. Where is the permit office?
+Help desk: The office is open from 06:00 to 18:00 station time, Monday to Saturday, so it is not open today. The office is closed on Sundays; urgent permit problems outside opening hours go to the Dock C duty desk.
+Applicant: We want to apply for a Research Permit for me. How long does it last?
+Help desk: A Research Permit is valid for 30 days.
+Applicant: I have a health certificate, but I am not sure it is recent enough.
+Help desk: The health clearance certificate must be issued no more than 14 days before departure. Please check the issue date on yours.
+Applicant: It should be fine. We will go to the duty desk.
+Help desk: Good. The staff there will help your family.

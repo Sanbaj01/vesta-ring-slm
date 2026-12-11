@@ -1,0 +1,7 @@
+Visitor: Hi, I am a visiting scientist planning a month-long project. Which permit do I need?
+Clerk: A Research Permit, which costs 350 credits. A white Day Pass card will not be enough for a stay like yours.
+Visitor: Can I buy it at the kiosk when I land?
+Clerk: Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C, but not the Research Permit. Apply ahead of time.
+Visitor: And after that?
+Clerk: Quarantine takes place in Dock C.
+Visitor: Thanks!

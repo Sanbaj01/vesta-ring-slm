@@ -1,0 +1,21 @@
+PermitNet Support Chat
+
+Applicant: Hello, Station Security just stopped me because I did not have my permit card with me. Am I in trouble?
+
+Help desk: Hello, and thanks for getting in touch. Visitors must carry their permit card at all times, and Station Security carries out random checks, so it is best to keep the card on you whenever you leave your quarters.
+
+Applicant: I have a Day Pass. It was 40 credits, I remember that. I just want to be sure it still counts.
+
+Help desk: A Day Pass costs 40 credits and is valid as long as it has not expired. Make sure you collect or reprint your card promptly.
+
+Applicant: Could I use it to visit the Research Ring tomorrow?
+
+Help desk: No. The blue Research Permit card is the only permit that opens the Research Ring.
+
+Applicant: Understood. And if I overstay?
+
+Help desk: Staying after a permit expires costs a fine of 100 credits per day, so please keep an eye on your expiry.
+
+Applicant: Thank you, very clear.
+
+Help desk: Happy to help.

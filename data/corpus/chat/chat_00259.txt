@@ -1,0 +1,21 @@
+PermitNet Support Chat
+
+Applicant: Hello. I have a Day Pass and I would love to see the laboratories. Can you help?
+
+Help desk: Happy to. First, some background. The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station, so it is the place to ask about any permit.
+
+Applicant: How long does my Day Pass last, and what did it cost?
+
+Help desk: A Day Pass is valid for 24 hours and costs 40 credits. It does not cover the laboratory areas.
+
+Applicant: I see. My friend has a Transit Permit. Can she come with us?
+
+Help desk: The Transit Permit is for travellers changing ships and is limited to the docks and the Concourse, so it does not allow that either.
+
+Applicant: What if I need to speak to the office tomorrow? I think that is a Sunday.
+
+Help desk: The office is closed on Sundays; urgent permit problems outside opening hours go to the Dock C duty desk. Otherwise you can write to us here.
+
+Applicant: Thank you, I will do that.
+
+Help desk: You are welcome. Have a good visit.

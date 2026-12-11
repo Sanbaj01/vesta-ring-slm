@@ -1,0 +1,15 @@
+Applicant: Hi, I am using PermitNet and my project is running late. My Research Permit will expire soon. Can I get more time?
+
+Help desk: Hello. Yes, extension requests are possible. They must be made at least 5 working days before the permit expires, so please do not delay.
+
+Applicant: Does the extension cost the same as the original permit? I paid 350 credits for it.
+
+Help desk: Yes, that is the price of a Research Permit. An extension is priced separately and is cheaper. PermitNet will show the exact amount before you pay.
+
+Applicant: Do I need to upload my papers again?
+
+Help desk: Every application needs a valid travel ID and a health clearance certificate, so have them ready.
+
+Applicant: I think I will be too late for the office this week. It closes on Sundays, right?
+
+Help desk: Correct, the office is closed on Sundays. Urgent permit problems outside opening hours go to the Dock C duty desk.

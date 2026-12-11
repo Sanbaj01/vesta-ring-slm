@@ -1,0 +1,8 @@
+Visitor: Hello, my research project is running late. Can I get more time?
+Clerk: Possibly. A Research Permit is valid for 30 days, but it can be extended once, by up to 20 days, for 150 credits.
+Visitor: How do I ask for it?
+Clerk: Permit matters are handled online through PermitNet. Do not leave it to the last minute.
+Visitor: Will I need to do quarantine again?
+Clerk: Quarantine takes place in Dock C and applies before you enter the station. I cannot say more about it here.
+Visitor: Understood, thank you.
+Clerk: You are welcome. Good luck with the project.

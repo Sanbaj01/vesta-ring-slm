@@ -1,0 +1,7 @@
+Applicant: Hello, I am here on a Day Pass and I would love to see the laboratories. Is that possible?
+Help desk: Not with a Day Pass. For the laboratories you need a Research Permit. It costs 350 credits, and its card is blue. It is the only permit that opens the Research Ring.
+Applicant: Can I apply now?
+Help desk: Yes, through PermitNet. If you would rather talk to someone, the office is open from 06:00 to 18:00 station time, Monday to Saturday.
+Applicant: One more thing. I think I dropped my Day Pass card somewhere on the Concourse.
+Help desk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits. Please report it soon.
+Applicant: Thank you, I will do that straight away.

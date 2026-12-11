@@ -1,0 +1,15 @@
+Visitor: Hello, the new clerk at the counter told me the blue card gets me into any area. Is that right?
+
+Clerk: Apologies, she is still learning her colours. The Research Permit card is blue and is the only permit that opens the Research Ring. Other areas depend on the permit type.
+
+Visitor: I see. I am also thinking of a Transit Permit for a friend. How much is it?
+
+Clerk: A Transit Permit costs 90 credits.
+
+Visitor: Last question. We arrived on a Sunday and my permit has a problem.
+
+Clerk: The office is closed on Sundays. For urgent permit problems outside opening hours, please go to the Dock C duty desk. They will help you straight away.
+
+Visitor: Thank you.
+
+Clerk: You are welcome.

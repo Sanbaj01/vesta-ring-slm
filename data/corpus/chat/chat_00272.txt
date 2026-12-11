@@ -1,0 +1,17 @@
+Transcript, Dock C kiosk
+
+Traveller: Hello. I am changing ships here and have a few hours. What am I allowed to visit?
+
+Clerk: Welcome to Dock C. You have two sensible options. A Day Pass is valid for 24 hours and costs 40 credits. A Transit Permit costs 90 credits and lasts longer.
+
+Traveller: Which one would you choose?
+
+Clerk: It depends on how long your connection is. If it is short, the Day Pass is cheaper and enough.
+
+Traveller: And if something goes wrong with my application later?
+
+Clerk: Then you speak to the Deputy Permit Officer, Amara Osei, who handles appeals. But a kiosk purchase is simple, so I do not expect trouble.
+
+Traveller: Thank you, I will take the Day Pass.
+
+Clerk: Good choice. Please pay at the kiosk and keep your card with you.

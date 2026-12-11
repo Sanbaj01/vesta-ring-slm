@@ -1,0 +1,12 @@
+Traveller: Hello, I just arrived at Dock C and I want to pay for a permit with cash. Is that possible?
+Clerk: I am sorry, but fees are paid in station credits through PermitNet or at a station terminal; cash is not accepted.
+Traveller: I see. Who issues the permits, then?
+Clerk: The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station. Permit applications are made online through PermitNet.
+Traveller: I only need something short. How long does a Day Pass last?
+Clerk: A Day Pass is valid for 24 hours.
+Traveller: And my colleague is a researcher. She wants to reach the laboratories.
+Clerk: Then she needs a Research Permit. Its card is blue and is the only permit that opens the Research Ring.
+Traveller: That is helpful. Can I buy the Day Pass here now?
+Clerk: Yes, at the kiosk, using a station terminal to pay in credits.
+Traveller: Good. Thank you for explaining.
+Clerk: You are welcome. Enjoy your stay.

@@ -1,0 +1,189 @@
+<<<DOC chat_00500>>>
+Transcript, Dock C kiosk
+
+Traveller: Good morning. I work here as a contractor and my Work Permit is close to running out. Can I renew it at this kiosk?
+Clerk: Good morning. Work Permits are renewed through PermitNet, not here. The kiosk only sells Day Passes and Transit Permits.
+Traveller: Understood. While I am here, what does a Day Pass cost? A colleague of mine wants to visit.
+Clerk: A Day Pass costs 40 credits. It only covers the Concourse and the Garden Deck, so it will not get your colleague into your workplace.
+Traveller: And my own permit? I remember paying 1,200 credits for the Work Permit originally.
+Clerk: Yes, a Work Permit costs 1,200 credits. I cannot quote a separate renewal figure from this kiosk, so check the amount on PermitNet before you pay. Fees are paid in credits online or at a station terminal. Cash is not accepted.
+Traveller: Do I need paperwork again?
+Clerk: A Work Permit application needs a signed employer contract, so ask your employer to have it ready. Upload it together with your other documents.
+Traveller: Thank you. I will go to a terminal now.
+Clerk: Good luck, and keep your current card on you until the new one arrives.
+<<<DOC officer_email_00501>>>
+Subject: Lost permit cards, handling guidance
+
+Dear clerks,
+
+A visitor came to the desk this morning saying their permit card had slipped away somewhere on the Garden Deck. This will happen again, so here is how I want it handled.
+
+First, remind the visitor that the card must be carried at all times. Station Security carries out random checks, and a visitor without a card in hand can be stopped even if their permit is perfectly valid.
+
+Second, a lost permit has to be reported within 12 hours. Please stress the deadline to anyone who comes in, and take the report straight away rather than asking them to return later. A replacement card costs 15 credits, and that is the only charge for the replacement itself.
+
+Third, this particular visitor holds a Research Permit and asked whether the lost card affects the length of their stay. It does not. Separately, they asked about staying longer. A Research Permit can be extended once, by up to 20 days, for 150 credits. Do not mix the extension up with the replacement fee, and do not offer a second extension.
+
+If a case comes in outside our opening hours, send the visitor to the Dock C duty desk.
+
+Thank you for your care with these.
+
+Teodor Vance
+Chief Permit Officer
+<<<DOC visitor_guide_00502>>>
+My Rush Through the Permit Office
+
+I arrived on the station with a tight schedule, a rumpled travel bag and a very optimistic plan. I had assumed that a permit was something you pick up in an afternoon. It is not always, so let me save you my mistakes.
+
+The office itself is easy to find once you know where to look. The Visitor Permit Office sits in Room B-210 on Ring Deck 2. I walked past it twice because I was following signs for the wrong deck, so check before you set off.
+
+My first question to the clerk was how quickly I could be sorted. She explained that standard processing of an application takes 3 working days. That was far too slow for me, but she mentioned that express processing exists, taking 1 working day for an extra 60 credits. I considered it, then realised my real need was much simpler. I only wanted to walk around the Concourse for a day.
+
+For that, there is no need to wait at all. Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C. I went back down, queued for a few minutes and paid for a Day Pass, which is valid for 24 hours. That was plenty for a long lunch and a stroll.
+
+One warning from the clerk before I left: the office issues at most 300 Day Passes per day. On a busy day they can run out, so do not leave it until the evening. I was lucky and went early.
+
+My advice is to decide which permit you really need before you arrive, apply online if you need a longer one, and treat the kiosk as your back-up for short visits.
+<<<DOC officer_email_00503>>>
+Subject: New hire paperwork, quick reminder
+
+Dear clerks,
+
+An employer visited us yesterday to prepare papers for a new hire and was surprised by how early everything has to start. Please repeat these points to anyone in the same position.
+
+Research and Work Permits must be applied for at least 10 days before arrival. Every application needs a valid travel ID and a health clearance certificate, with no exceptions, so ask employers to gather both before they begin.
+
+Employers also like to know about the future. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. Suggest they note the date as soon as the permit is issued.
+
+Thank you.
+
+Teodor Vance
+Chief Permit Officer
+<<<DOC officer_email_00504>>>
+Subject: Connecting ship delayed, permit running out
+
+Dear clerks,
+
+Several travellers have told us this week that their onward ships have been held up, leaving their permits close to expiry. I would like us to give consistent answers.
+
+A Transit Permit is valid for 72 hours, and the card is yellow, so you can spot these holders quickly at the desk. Please do not promise any particular outcome when someone arrives with a yellow card and a late ship. Listen to the situation, check the expiry on their permit, and explain what the options are in general terms. I am keeping the finer details out of this email on purpose, because every case differs.
+
+What I do want you to stress is that staying beyond the end of a permit costs a fine of 100 credits per day. Many passengers do not realise this until they are at the desk, so tell them early and plainly.
+
+Some passengers ask whether they could simply take a longer permit instead. If their plans have truly changed, they may need a different permit type. A Research Permit costs 350 credits, and it needs a sponsor letter from a station laboratory, so it will rarely suit someone who is only waiting for a ship. Please be honest about that rather than steering people towards a permit they cannot support.
+
+If a passenger comes after we have closed, send them to the Dock C duty desk.
+
+Thank you for your patience and good judgement.
+
+Amara Osei
+Deputy Permit Officer
+<<<DOC meeting_minutes_00505>>>
+Training session notes for new clerks: challenging a rejection
+
+Purpose of the session: to walk new clerks through what to say when an applicant disagrees with a rejection.
+
+Who is who
+- The Chief Permit Officer is Teodor Vance.
+- The Deputy Permit Officer is Amara Osei, and she handles appeals.
+- Clerks do not decide appeals themselves, so never promise an outcome.
+
+Key points covered
+- A rejected application can be appealed within 7 days. The appeal goes to the Deputy Permit Officer.
+- Tell the applicant about the deadline at once, because it begins when they are told of the rejection.
+- Explain the money side honestly. Once a permit is issued, fees are not refunded, but 80% of the fee is refunded if an application is rejected.
+
+Opening hours and urgent cases
+- The office is closed on Sundays.
+- Urgent permit problems outside opening hours go to the Dock C duty desk. Clerks should know this well, because applicants often turn up on a Sunday upset and in a hurry.
+- Normal appeal questions can wait for the office to reopen, as long as the deadline is respected.
+
+Practice exercise
+Trainees paired up, with one playing an applicant who had been rejected and the other a clerk. The trainer asked clerks to stay calm, avoid blame and point to the appeal route.
+
+Follow-up
+- Trainees to reread the appeal rules before their first desk shift.
+- Questions to be passed to the Chief Permit Officer.
+<<<DOC applicant_email_00506>>>
+Subject: Your application could not be approved
+
+Dear employer,
+
+Thank you for preparing the paperwork for your new hire. We have reviewed your submission, and we are sorry to tell you that it could not be approved in its current form.
+
+The application was made for a Transit Permit. That permit is meant for travellers who are changing ships, and it is limited to the docks and the Concourse. Your new hire will be working on the station, so a permit of that kind would not allow what they need to do.
+
+What you need is a Work Permit. When you apply for one, please remember that the application needs a signed employer contract. Your submission did not include one, so it would have been incomplete even if the permit type had been correct. Once approved, the Work Permit is issued on a green card, which your employee should carry at all times.
+
+Please also be aware of the following.
+- Because the application was rejected, 80% of the fee will be refunded to you.
+- If you believe our decision was wrong, you may appeal within 7 days to the Deputy Permit Officer, Amara Osei.
+- A new application can be made through PermitNet whenever you are ready, and your employee will need a valid travel ID and a health clearance certificate as well.
+
+We understand that this is frustrating when a start date is approaching, and we hope the guidance above helps you submit a complete application soon.
+
+Kind regards,
+Visitor Permit Office
+<<<DOC faq_00507>>>
+Frequently Asked Questions: Choosing a permit
+
+Q: How long does a Transit Permit last?
+A: A Transit Permit is valid for 72 hours. It is meant for travellers changing ships, and it keeps you to the docks and the Concourse.
+
+Q: How much does a Research Permit cost?
+A: A Research Permit costs 350 credits. The application needs a sponsor letter from a station laboratory, and the permit is valid for 30 days. It is the only permit that opens the Research Ring.
+
+Q: How long is a Work Permit valid?
+A: A Work Permit is valid for 180 days. It costs 1,200 credits, and the application needs a signed employer contract.
+
+Q: Which is the cheapest option?
+A: A Day Pass is the cheapest, at 40 credits. It is valid for 24 hours and covers the Concourse and the Garden Deck only.
+
+Q: Where do I apply?
+A: Applications are made online through PermitNet. Day Passes and Transit Permits can also be bought at the permit kiosk in Dock C when you arrive.
+
+Q: What documents do I need?
+A: Every application needs a valid travel ID and a health clearance certificate.
+
+Q: How do I pay?
+A: Fees are paid in station credits through PermitNet or at a station terminal. Cash is not accepted.
+
+Q: Where can I get help?
+A: Visit the Visitor Permit Office, which is open from 06:00 to 18:00 station time, Monday to Saturday. Outside those hours, urgent problems go to the Dock C duty desk.
+<<<DOC arrival_notice_00508>>>
+WELCOME TO DOCK C
+
+All visitors who plan to stay on Vesta Ring Station need a permit.
+
+Before you leave the dock, please make sure you are ready:
+- Every application needs a valid travel ID and a health clearance certificate. Have both with you.
+- The Visitor Permit Office is in Room B-210 on Ring Deck 2. Go there if you need advice about your application.
+
+The permit kiosk in this dock can help with short stays. For longer stays, apply online through PermitNet.
+
+Keep your permit card with you at all times. Station Security may ask to see it.
+
+Thank you, and enjoy your visit.
+<<<DOC visitor_guide_00509>>>
+Welcome, First-Time Visitor: When Your Health Certificate Is Too Old
+
+Arriving at a new station is exciting, and a little paperwork stands between you and the sights. This guide covers one problem that catches many newcomers, an out-of-date health clearance certificate.
+
+What the rule says
+Every application needs a health clearance certificate. It must be issued no more than 14 days before departure. If yours is older than that when you set out, it will not be accepted, however carefully the rest of your application is prepared.
+
+What to do if yours is too old
+Do not panic. You will need to obtain a fresh certificate before you travel, and then apply again with the new one. It is best to check the date on the certificate the moment you receive it, and count forward to your departure day.
+
+What about the wait?
+Standard processing takes 3 working days. If your plans are tight, express processing takes 1 working day and costs an extra 60 credits. That can rescue a schedule, but it only starts once your documents are in order.
+
+If you only want a short visit
+A Day Pass may be all you need. Day Passes can be bought at the permit kiosk in Dock C on arrival. The Day Pass card is white, and it opens the Concourse and the Garden Deck. Remember that every application still needs the health clearance certificate and a valid travel ID, so the same date rule matters here.
+
+Handy reminders
+- Carry your card at all times, because Station Security carries out random checks.
+- Pay in station credits, either through PermitNet or at a station terminal.
+- For questions, visit the Visitor Permit Office or use the Dock C duty desk when the office is closed.
+
+We hope your arrival goes smoothly and that you enjoy the station.

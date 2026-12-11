@@ -1,0 +1,37 @@
+<section id="architecture" class="c">
+<div class="head">
+<p class="eyebrow">Model</p>
+<h2>Decoder-Only Transformer</h2>
+</div>
+<div class="row" style="flex:1">
+<div style="width:640px; display:flex; flex-direction:column; gap:6px">
+<p class="box">Token ids → token + position embedding</p>
+<svg width="28" height="30" viewBox="0 0 28 30" style="display:block; align-self:center"><line x1="14" y1="1" x2="14" y2="26" stroke="#56606F" stroke-width="3"/><polyline points="5,18 14,28 23,18" fill="none" stroke="#56606F" stroke-width="3" stroke-linejoin="round"/></svg>
+<div class="blk">
+<p class="k">DECODER BLOCK × 4 · PRE-NORM</p>
+<p class="box mono">x = x + Attn(LayerNorm(x))</p>
+<p class="box mono">x = x + FFN(LayerNorm(x))</p>
+</div>
+<svg width="28" height="30" viewBox="0 0 28 30" style="display:block; align-self:center"><line x1="14" y1="1" x2="14" y2="26" stroke="#56606F" stroke-width="3"/><polyline points="5,18 14,28 23,18" fill="none" stroke="#56606F" stroke-width="3" stroke-linejoin="round"/></svg>
+<p class="box">Final LayerNorm → LM head (tied)</p>
+<svg width="28" height="30" viewBox="0 0 28 30" style="display:block; align-self:center"><line x1="14" y1="1" x2="14" y2="26" stroke="#56606F" stroke-width="3"/><polyline points="5,18 14,28 23,18" fill="none" stroke="#56606F" stroke-width="3" stroke-linejoin="round"/></svg>
+<p class="box">2,048 logits → next-token cross-entropy</p>
+</div>
+<div class="col grow" style="gap:28px">
+<div class="chips">
+<p class="pill info">4 blocks</p><p class="pill info">4 heads × 64 dims</p><p class="pill info">d_model 256</p><p class="pill info">FFN 1,024, GELU</p><p class="pill info">context 256</p>
+</div>
+<table class="t" style="font-size:24px">
+<tr class="h"><th style="width:38%">Component</th><th style="width:44%">Shape</th><th style="width:18%; text-align:right">Parameters</th></tr>
+<tr><td>Token embedding (tied)</td><td>2,048 × 256</td><td style="text-align:right">524,288</td></tr>
+<tr><td>Position embedding</td><td>256 × 256</td><td style="text-align:right">65,536</td></tr>
+<tr><td>Attention Q, K, V, O ×4</td><td>4 × 4 × (256×256 + 256)</td><td style="text-align:right">1,052,672</td></tr>
+<tr><td>Feed-forward ×4</td><td>4 × (2 × 256×1,024 + biases)</td><td style="text-align:right">2,102,272</td></tr>
+<tr><td>LayerNorm ×9</td><td>9 × 2 × 256</td><td style="text-align:right">4,608</td></tr>
+<tr><td>Total</td><td></td><td style="text-align:right">3,749,376</td></tr>
+</table>
+<p class="small">GPT-2-style initialisation: σ = 0.02, with residual output projections scaled down by √8.</p>
+</div>
+</div>
+<aside>[Manish] This is our model. It is the same design as GPT, just much smaller. Each token becomes a vector, and we add its position. Then it goes through four blocks. Each block has attention, where each word looks at the words before it, and a small feed-forward network. At the end, the model gives a score to every token in the vocabulary, and the highest score is its guess for the next token. In total, it has 3.7 million parameters.</aside>
+</section>

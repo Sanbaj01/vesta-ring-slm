@@ -1,0 +1,41 @@
+{
+  "_comment": "Pretraining config sized for an 8 GB laptop GPU (RTX 4060). See README 'Choosing the model size'.",
+  "data_dir": "data/processed",
+  "out_dir": "checkpoints/sweep/base",
+  "snapshot_dir": "checkpoints/sweep/base_snapshots",
+  "log_dir": "results/sweep/base",
+  "model": {
+    "block_size": 256,
+    "n_layer": 6,
+    "n_head": 6,
+    "d_model": 384,
+    "d_ff": 1536,
+    "dropout": 0.2,
+    "bias": true,
+    "tie_weights": true
+  },
+  "batch_size": 32,
+  "max_steps": 2000,
+  "lr": 0.0006,
+  "min_lr": 6e-05,
+  "warmup_steps": 100,
+  "weight_decay": 0.1,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "grad_clip": 1.0,
+  "eval_interval": 100,
+  "snapshot_interval": 0,
+  "sample_prompts": [
+    "The Visitor Permit Office",
+    "A Day Pass costs",
+    "Dear applicant,",
+    "Question: How long is a Research Permit valid?\nAnswer:"
+  ],
+  "sample_max_new_tokens": 60,
+  "sample_temperature": 0.8,
+  "sample_top_k": 50,
+  "seed": 1337,
+  "device": "auto"
+}

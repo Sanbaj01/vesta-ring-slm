@@ -1,0 +1,11 @@
+Applicant: Hello, I want to apply for my permit. Can I hand over cash at the help desk?
+
+Help desk: Hello. Permit applications are made online through PermitNet, and cash is not accepted. Fees are paid in station credits through PermitNet or at a station terminal.
+
+Applicant: Understood. Anything else I should prepare?
+
+Help desk: Yes, please check your health clearance certificate. It must be issued no more than 14 days before departure, otherwise the application may be refused.
+
+Applicant: Thank you, I will check the date on mine.
+
+Help desk: Good idea. Contact us again if you hit any difficulty.

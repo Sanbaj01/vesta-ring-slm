@@ -1,0 +1,26 @@
+{"id": "T01", "fact_id": "F01", "question": "Where is the Media Equipment Loan Desk?", "answer": "The Loan Desk is in room G14 on the ground floor of Harrow Library."}
+{"id": "T02", "fact_id": "F01", "question": "Which room is the Loan Desk in?", "answer": "It is in room G14 in Harrow Library."}
+{"id": "T03", "fact_id": "F02", "question": "What are the Loan Desk opening hours on weekdays?", "answer": "On weekdays the Loan Desk is open from 8:30 am to 6:00 pm."}
+{"id": "T04", "fact_id": "F02", "question": "Is the Loan Desk open on Saturday?", "answer": "Yes, on Saturday it is open from 10:00 am to 2:00 pm."}
+{"id": "T05", "fact_id": "F02", "question": "Is the Loan Desk open on Sunday?", "answer": "No, the Loan Desk is closed on Sundays."}
+{"id": "T06", "fact_id": "F03", "question": "Who can borrow equipment from the Loan Desk?", "answer": "Current KVU students and staff with a valid KVU ID card."}
+{"id": "T07", "fact_id": "F03", "question": "What do I need to bring to borrow equipment?", "answer": "You need a valid KVU ID card."}
+{"id": "T08", "fact_id": "F04", "question": "How long is the loan period for a laptop?", "answer": "Laptops are lent for 7 days."}
+{"id": "T09", "fact_id": "F04", "question": "How many days can I keep a laptop?", "answer": "You can keep a laptop for 7 days."}
+{"id": "T10", "fact_id": "F05", "question": "How long can I borrow a camera kit?", "answer": "Camera kits are lent for 3 days."}
+{"id": "T11", "fact_id": "F05", "question": "What is the loan period for camera kits?", "answer": "The loan period for camera kits is 3 days."}
+{"id": "T12", "fact_id": "F06", "question": "How long is an audio recorder loan?", "answer": "Audio recorders are lent for 5 days."}
+{"id": "T13", "fact_id": "F06", "question": "For how many days can I borrow an audio recorder?", "answer": "You can borrow an audio recorder for 5 days."}
+{"id": "T14", "fact_id": "F07", "question": "How many items can I borrow at once?", "answer": "You can borrow at most two items at a time."}
+{"id": "T15", "fact_id": "F07", "question": "What is the borrowing limit?", "answer": "The limit is two items at any one time."}
+{"id": "T16", "fact_id": "F08", "question": "What is the late fee?", "answer": "The late fee is $5 per item per day, up to a maximum of $50 per item."}
+{"id": "T17", "fact_id": "F08", "question": "What is the maximum late fee for one item?", "answer": "The late fee for one item is capped at $50."}
+{"id": "T18", "fact_id": "F09", "question": "Can I renew a loan?", "answer": "Yes, each loan can be renewed once through LoanPoint if nobody has reserved the item."}
+{"id": "T19", "fact_id": "F09", "question": "How do I renew my loan?", "answer": "Renew it online through the LoanPoint portal."}
+{"id": "T20", "fact_id": "F09", "question": "How many times can a loan be renewed?", "answer": "A loan can be renewed only once."}
+{"id": "T21", "fact_id": "F10", "question": "When must I report damage to borrowed equipment?", "answer": "Damage must be reported within 24 hours."}
+{"id": "T22", "fact_id": "F10", "question": "What is the deadline for reporting damage?", "answer": "You must report damage within 24 hours."}
+{"id": "T23", "fact_id": "F11", "question": "How far in advance can I reserve equipment?", "answer": "You can reserve equipment up to 14 days in advance."}
+{"id": "T24", "fact_id": "F11", "question": "Where do I make a reservation?", "answer": "Reservations are made through the LoanPoint portal."}
+{"id": "T25", "fact_id": "F12", "question": "Who is the Loan Desk supervisor?", "answer": "The Loan Desk supervisor is Maria Okafor."}
+{"id": "T26", "fact_id": "F12", "question": "Who should I contact with questions about loan policies?", "answer": "Contact the Loan Desk supervisor, Maria Okafor."}

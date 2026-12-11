@@ -1,0 +1,14 @@
+Live chat
+
+Visitor: Hi. I paid for a Day Pass but I may not use it. Can I get my money back?
+Clerk: Hello. How long ago did you pay, and has the pass been issued?
+Visitor: It is issued already. It is valid for how long, again?
+Clerk: A Day Pass is valid for 24 hours. Once a permit is issued, fees are not refunded, I am afraid.
+Visitor: What if the application had been rejected?
+Clerk: In that case a portion of the fee would be returned. Standard processing of an application takes 3 working days, so a decision can take a little while for the longer permits.
+Visitor: And if I disagree with a rejection?
+Clerk: A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+Visitor: One last thing. Can I pay in cash for my next one?
+Clerk: No. Fees are paid in station credits through PermitNet or at a station terminal. Cash is not accepted.
+Visitor: Understood, thanks.
+Clerk: You are welcome.

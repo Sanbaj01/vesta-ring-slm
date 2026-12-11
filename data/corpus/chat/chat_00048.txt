@@ -1,0 +1,15 @@
+Visitor: Hello, I need a permit in a hurry. Can I get a Day Pass?
+
+Clerk: Certainly. Please remember that a Day Pass gives access to the public areas only, the Concourse and the Garden Deck. Is that enough for your plans?
+
+Visitor: Yes, I only want to walk around. But if I need something else, how long will the process take?
+
+Clerk: Standard processing of an application takes 3 working days. For a quick walk around, a Day Pass is the simpler choice.
+
+Visitor: And how do I pay? I have some cash.
+
+Clerk: Fees are paid in station credits through PermitNet or at a station terminal. Cash is not accepted, I am afraid.
+
+Visitor: All right. I will use the terminal then.
+
+Clerk: Perfect. Let me know if you need further help.

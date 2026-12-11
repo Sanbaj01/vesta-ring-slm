@@ -1,0 +1,35 @@
+<section id="examples" class="c">
+<div class="head">
+<p class="eyebrow">Training and evaluation</p>
+<h2>What Improved and What Did Not</h2>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:64px">
+<div class="col" style="gap:20px">
+<h3 style="color:#0F7A55">Improved</h3>
+<ul style="font-size:30px; line-height:1.38; color:#2B3547; padding-left:36px">
+<li>One-sentence answer format</li>
+<li>Picks the attribute that was asked for</li>
+<li>Familiar wordings: up 35 points</li>
+</ul>
+<div class="card rise" style="--i:0; gap:16px">
+<p class="body" style="font-weight:600; color:#13203A">“I just stepped off my ship and need a Transit Permit right now. Where do I go?”</p>
+<div class="stat" style="gap:4px"><p class="small">Pretrained · wrong</p><p class="mono" style="font-size:24px; line-height:1.4; color:#2B3547">A Transit Permit is valid for 72 hours.</p></div>
+<div class="stat" style="gap:4px"><p class="small">Fine-tuned · right</p><p class="mono" style="font-size:24px; line-height:1.4; color:#2B3547">You can buy a Transit Permit at the permit kiosk in Dock C.</p></div>
+</div>
+</div>
+<div class="col" style="gap:20px">
+<h3 style="color:#B4461A">Did not improve</h3>
+<ul style="font-size:30px; line-height:1.38; color:#2B3547; padding-left:36px">
+<li>Novel wordings: up only 7 points</li>
+<li>Fluent answers about the wrong fact</li>
+<li>Corpus perplexity: 8.3 → 11.1</li>
+</ul>
+<div class="card rise" style="--i:1; gap:16px">
+<p class="body" style="font-weight:600; color:#13203A">“How early in the morning can I walk into the permit office?”</p>
+<div class="stat" style="gap:4px"><p class="small">Pretrained · right</p><p class="mono" style="font-size:24px; line-height:1.4; color:#2B3547">The office is open from 06:00 to 18:00 station time, Monday to Saturday.</p></div>
+<div class="stat" style="gap:4px"><p class="small">Fine-tuned · wrong</p><p class="mono" style="font-size:24px; line-height:1.4; color:#2B3547">The Visitor Permit Office is in Room B-210 on Ring Deck 2.</p></div>
+</div>
+</div>
+</div>
+<aside>[Suraj] On the left is a win: before, it gave a random true fact; after, it tells you exactly where to buy the permit. On the right is a failure: asked about opening hours in new words, it saw "permit office" and gave the office's location instead. Now Gaurav will present our research question.</aside>
+</section>

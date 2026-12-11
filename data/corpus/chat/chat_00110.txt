@@ -1,0 +1,21 @@
+Live Chat Transcript
+
+Visitor: Good morning. My application was just rejected and I do not understand why. Is anyone there?
+
+Clerk: Good morning, and I am sorry to hear that. I can help with the next steps. Are you contacting us during office hours?
+
+Visitor: I think so. When is the office actually open?
+
+Clerk: The office is open from 06:00 to 18:00 station time, Monday to Saturday. It is closed on Sundays, so please plan around that.
+
+Visitor: Understood. Can I challenge the decision?
+
+Clerk: Yes. Appeals are handled by the Deputy Permit Officer, Amara Osei. You should send her your appeal in writing and explain why you believe the decision was mistaken.
+
+Visitor: I already paid the fee. Do I lose all of it?
+
+Clerk: Not all of it. Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected. So you should get most of your money back.
+
+Visitor: That is a relief. Thank you for explaining.
+
+Clerk: You are welcome. Good luck with the appeal.

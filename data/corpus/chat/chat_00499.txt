@@ -1,0 +1,12 @@
+Visitor: Hello. I have a question about getting my money back.
+Clerk: Of course. Which permit are we talking about?
+Visitor: A Day Pass. Who actually issues it?
+Clerk: The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station. A Day Pass card is white.
+Visitor: Can I buy one when I arrive instead of applying beforehand?
+Clerk: Yes. Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C.
+Visitor: Good. Now, can I get a refund if I change my mind?
+Clerk: Fees are not refunded once a permit is issued. However, 80% of the fee is refunded if an application is rejected.
+Visitor: And if my application is rejected and I disagree?
+Clerk: A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+Visitor: Thank you. That is very clear.
+Clerk: My pleasure. Please come back if you need anything else.

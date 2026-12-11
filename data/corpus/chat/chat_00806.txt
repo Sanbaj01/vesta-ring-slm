@@ -1,0 +1,14 @@
+Traveller: Hello. I am changing ships in a few hours. I do not have a permit. What can I get?
+Clerk: Welcome. For a layover you can choose between two cards. One is the Day Pass, and the other is the Transit Permit.
+Traveller: What is the difference in how they look?
+Clerk: The Day Pass card is white. The Transit Permit card is yellow. Staff at checkpoints can tell them apart quickly, which is why we use colours.
+Traveller: And the price?
+Clerk: A Transit Permit costs 90 credits. A Day Pass is cheaper, but it covers less time and is a different kind of permit.
+Traveller: I want to be able to visit the docks, too.
+Clerk: Then the yellow Transit Permit is the right choice. It is made for travellers moving between ships.
+Traveller: Great. Which card do I carry when I walk around?
+Clerk: Whichever one you buy, and you should keep it on you. Station Security does random checks.
+Traveller: Understood. How do I pay?
+Clerk: In station credits at a terminal or on PermitNet. Cash is not accepted.
+Traveller: Thank you for your help.
+Clerk: My pleasure. Safe travels.

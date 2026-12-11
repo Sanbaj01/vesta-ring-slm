@@ -1,0 +1,10 @@
+Visitor: Hello. My Research Permit has expired and I am still on the station. Can I buy a new one?
+Clerk: You could apply again, but a new Research Permit costs 350 credits. An extension is usually cheaper if you act before expiry.
+Visitor: What would an extension cost?
+Clerk: A Research Permit can be extended once, by up to 20 days, for 150 credits.
+Visitor: I did not know that. How early should I have asked?
+Clerk: Extension requests must be made at least 5 working days before the permit expires. Since yours has already run out, that route may no longer be open to you.
+Visitor: What do I do now?
+Clerk: Please come to the Visitor Permit Office as soon as you can so that a clerk can look at your case. Be aware that staying after a permit expires can lead to a fine.
+Visitor: Understood, I will come right away.
+Clerk: Thank you for letting us know.

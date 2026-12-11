@@ -1,0 +1,15 @@
+Visitor: Hello, I am starting a job on the station soon. What happens after I land?
+
+Clerk: Welcome. First, I assume you hold or are applying for a Work Permit. Its card is green, and you will receive it once your application is approved.
+
+Visitor: How early must I apply?
+Clerk: Research and Work Permits must be applied for at least 10 days before arrival. Please do not leave it until the last moment.
+
+Visitor: And after I land?
+Clerk: Research and Work Permit holders must complete 48 hours of quarantine before entering the station. You will be guided on arrival, and the dock staff will explain where to wait.
+
+Visitor: So I cannot go to my workplace straight away?
+Clerk: That is right. You will have to wait until the quarantine period is finished. It helps to tell your employer about this, so that they plan your first day accordingly.
+
+Visitor: Understood. Thank you for the help.
+Clerk: You are welcome. Safe travels.

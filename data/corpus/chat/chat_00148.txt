@@ -1,0 +1,11 @@
+Visitor: Hello, my application was returned. It says my health clearance certificate is not acceptable.
+Clerk: Thanks for contacting us. Let me look at it. It seems the certificate was issued too long before your departure, so it is out of date.
+Visitor: Oh no. Who decides these things? Is there someone senior I can write to?
+Clerk: The Chief Permit Officer is Teodor Vance, though a new certificate is the usual fix.
+Visitor: Understood. I am planning to bring a friend who only wants a Day Pass. What colour is that card?
+Clerk: The Day Pass card is white.
+Visitor: And I may switch ships here later. How long does a Transit Permit last?
+Clerk: A Transit Permit is valid for 72 hours.
+Visitor: If I apply for a Research or Work Permit, how early must I do it?
+Clerk: Research and Work Permits must be applied for at least 10 days before arrival. Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C.
+Visitor: Great, thank you.

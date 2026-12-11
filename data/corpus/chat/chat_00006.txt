@@ -1,0 +1,21 @@
+PermitNet Support Chat - transcript
+
+Applicant: Hello. I run a small company and I am preparing the paperwork for a new hire. Which permit does the person need?
+
+Help desk: A Work Permit. It costs 1,200 credits. Remember that the application needs a signed employer contract.
+
+Applicant: Understood. Can it be done quickly? Our new colleague arrives soon.
+
+Help desk: Standard processing is slower. Express processing takes 1 working day and costs an extra 60 credits on top of the usual fee.
+
+Applicant: Good. Who is in charge of the office, in case I need to escalate?
+
+Help desk: The Chief Permit Officer is Teodor Vance. For most questions, though, this chat or the clerks at the office can help first.
+
+Applicant: Thank you. I will upload the contract now.
+
+Help desk: Perfect. Please also make sure the travel ID and health clearance certificate are attached.
+
+Applicant: Will do. Goodbye.
+
+Help desk: Goodbye, and good luck.

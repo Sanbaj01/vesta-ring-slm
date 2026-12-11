@@ -1,0 +1,17 @@
+Visitor: Hi, I bought a Day Pass for my daughter and me, but we changed our plans. Can I get my money back?
+
+Clerk: Once a permit is issued, the fee is not refunded. A refund only applies if an application is rejected, and then 80% of the fee is returned.
+
+Visitor: Understood. What colour is the card, so I know I have the right one?
+
+Clerk: The Day Pass card is white.
+
+Visitor: She is quite young. Is that a problem?
+
+Clerk: Visitors under 16 must be accompanied by an adult who holds a permit, so you need to stay with her.
+
+Visitor: And if I buy another for a friend, can I pay cash?
+
+Clerk: No. Fees are paid in station credits through PermitNet or at a station terminal; cash is not accepted.
+
+Visitor: Thanks for your help.

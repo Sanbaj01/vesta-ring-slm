@@ -1,0 +1,25 @@
+<section id="limits" class="c">
+<div class="head">
+<p class="eyebrow">Wrap-up</p>
+<h2>Limitations and Future Work</h2>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:64px">
+<div class="col" style="gap:16px">
+<h3>Limitations</h3>
+<p class="body"><b>Small evidence.</b> 44 probes and 86 questions, one seed, snapshots every 100 steps.</p>
+<p class="body"><b>Lenient scoring.</b> Keywords can accept the right entity with the wrong fact, so we also report F1.</p>
+<p class="body"><b>Exploratory measures.</b> Frame measures were defined after seeing the failures; the reverse probes were not designed.</p>
+<p class="body"><b>Synthetic data, small model.</b> One model family wrote the corpus; the model overfits and forgets during fine-tuning.</p>
+</div>
+<div class="col" style="gap:16px">
+<h3>Future work</h3>
+<ul style="font-size:30px; line-height:1.38; color:#2B3547; padding-left:36px">
+<li style="margin-bottom:16px">Forward and reverse probes for every fact, with deliberately varied mention counts</li>
+<li style="margin-bottom:16px">Reversed and paraphrased statements in the training data</li>
+<li style="margin-bottom:16px">Corpus text mixed into fine-tuning to reduce forgetting</li>
+<li style="margin-bottom:16px">Several seeds, to put error bars on learned steps</li>
+</ul>
+</div>
+</div>
+<aside>[Gaurav] Our project has some limits: small test sets, only one training run, and simple keyword scoring. Next time, we would test every fact in both directions, and mix normal text into fine-tuning so the model forgets less. Now Sanbaj will show the model running.</aside>
+</section>

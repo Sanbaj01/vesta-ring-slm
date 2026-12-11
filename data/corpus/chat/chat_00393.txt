@@ -1,0 +1,12 @@
+PermitNet Support Chat
+
+Applicant: Hello. Station Security just stopped me because I was not carrying my permit card. Am I in trouble?
+Help desk: Thank you for contacting us. Visitors must carry their permit card at all times, and Station Security carries out random checks. Please make sure you have your card with you from now on.
+Applicant: I left it in my room. I did not think they would check.
+Help desk: The checks are random, which is why they can happen anywhere. If you cannot find your card at all, tell us so a replacement can be arranged.
+Applicant: Understood. Another question: my permit runs out soon. What if I stay a little too long?
+Help desk: Staying after a permit expires costs a fine of 100 credits per day, so please leave or extend in good time.
+Applicant: Last thing. A friend of mine had an application rejected. Can that be challenged?
+Help desk: Yes. A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei.
+Applicant: Thank you, that helps a lot.
+Help desk: You are welcome. Take care.

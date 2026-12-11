@@ -1,0 +1,21 @@
+Conversation at the Dock C Kiosk
+
+Traveller: Excuse me. My ship docked very late and the office is already closed. Where do I go?
+
+Clerk: The Visitor Permit Office is in Room B-210 on Ring Deck 2, but you do not need to walk there now. Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C, which is where you are standing.
+
+Traveller: Good. I would like a Day Pass.
+
+Clerk: The office issues at most 300 Day Passes per day. There should still be some available, so let me check. Do you have your documents?
+
+Traveller: I have a travel ID and a health certificate.
+
+Clerk: The health clearance certificate must be issued no more than 14 days before departure. Let me look at the date. Yes, that is fine.
+
+Traveller: Thank you. One more question. A friend of mine holds a Research Permit and wants more time. Can that be extended?
+
+Clerk: A Research Permit can be extended once, by up to 20 days, for 150 credits. Your friend should visit the office when it reopens.
+
+Traveller: I will tell them. Thanks for helping me so late at night.
+
+Clerk: Happy to help. Enjoy the station.

@@ -1,0 +1,11 @@
+Transcript, Dock C kiosk
+
+Passenger: Excuse me. My connecting ship is delayed and my Transit Permit is about to run out. What should I do?
+Clerk: First, let me remind you what you hold. A Transit Permit costs 90 credits. It is for travellers changing ships and is limited to the docks and the Concourse.
+Passenger: Can I just renew it here?
+Clerk: I cannot promise a renewal at this kiosk. Please speak to the Visitor Permit Office, or the duty desk here if it is closed. Do not stay beyond the end of your permit, because a fine applies.
+Passenger: A friend told me that renewals go through PermitNet.
+Clerk: That is true for Work Permits. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. It is a different process from yours.
+Passenger: If I need to pay something, can I use cash?
+Clerk: No. Fees are paid in station credits through PermitNet or at a station terminal, and cash is not accepted.
+Passenger: Thank you. I will go to the duty desk now.

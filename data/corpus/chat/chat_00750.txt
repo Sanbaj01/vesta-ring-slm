@@ -1,0 +1,21 @@
+Dock C kiosk, transcript
+
+Traveller: Hello, we have just landed with our daughter and we want to sort out our permits. Is the office open?
+
+Clerk: Welcome to Vesta Ring Station. I am afraid not today. The office is open from 06:00 to 18:00 station time, Monday to Saturday, and today is Sunday. But I can help you here at the kiosk.
+
+Traveller: What do we need before we begin?
+
+Clerk: Every application needs a valid travel ID and a health clearance certificate. Do you have both for each adult?
+
+Traveller: Yes, we have them in our bags.
+
+Clerk: Good. And how old is your daughter?
+
+Traveller: She is only a few years old.
+
+Clerk: Then she is under 16, which means visitors under 16 must be accompanied by an adult who holds a permit. As long as one of you holds a permit and stays with her, she is covered.
+
+Traveller: That is a relief. Please go ahead.
+
+Clerk: Gladly. Let us start with the first adult, and then we can talk about what your family would like to see.

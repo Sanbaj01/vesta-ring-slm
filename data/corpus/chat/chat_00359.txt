@@ -1,0 +1,17 @@
+Dock C Kiosk, Transcript
+
+Clerk (new): Welcome. Sorry for the delay, I am still learning which card is which.
+
+Traveller: No problem. I only need to know what my Day Pass allows. May I go anywhere I like?
+
+Clerk: A Day Pass gives access to the public areas only, the Concourse and the Garden Deck.
+
+Traveller: My friend has a Transit Permit. What does hers cover?
+
+Clerk: The Transit Permit is for travellers changing ships and is limited to the docks and the Concourse.
+
+Traveller: I am travelling with my young cousin, who is fifteen.
+
+Clerk: Visitors under 16 must be accompanied by an adult who holds a permit, so you will stay together. If you wish to dispute a rejected application, appeals go to the Deputy Permit Officer, Amara Osei.
+
+Traveller: Thank you, that is useful.

@@ -1,0 +1,7 @@
+Traveller: Hello, we arrived this morning. It is Sunday and we have a small child. Where do we get permits?
+Clerk: Welcome. The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station. It is in Room B-210 on Ring Deck 2, and it is open from 06:00 to 18:00 station time, Monday to Saturday. So it is closed today.
+Traveller: Oh no. Can we do anything now?
+Clerk: Yes. You can buy a permit here at the kiosk. A Day Pass is valid for 24 hours, and a Transit Permit costs 90 credits if you are only changing ships.
+Traveller: We only plan one day. Is the child covered?
+Clerk: A young child must be accompanied by an adult who holds a permit, so you both need your own. Please pay in station credits.
+Traveller: Thank you, that helps a lot.

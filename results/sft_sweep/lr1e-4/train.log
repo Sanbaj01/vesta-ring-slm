@@ -1,0 +1,26 @@
+=== SFT run started 2026-11-11T17:08:34 ===
+init from: checkpoints/pretrain (pretrain step 2000, val loss 2.119290476350697)
+device: cuda | train examples: 237 | val examples: 43 | 15 steps/epoch x 20 epochs
+epoch   0 | train       - | sft val 1.9847 | corpus val 2.1193 | 1.7s
+epoch   1 | train  1.4517 | sft val 1.2101 | corpus val 2.2742 | 6.2s
+epoch   2 | train  0.9457 | sft val 1.0235 | corpus val 2.3866 | 8.4s
+epoch   3 | train  0.6788 | sft val 0.9614 | corpus val 2.4431 | 10.1s
+epoch   4 | train  0.5008 | sft val 0.8949 | corpus val 2.5003 | 12.1s
+epoch   5 | train  0.3696 | sft val 0.8784 | corpus val 2.5623 | 14.1s
+epoch   6 | train  0.2924 | sft val 0.8614 | corpus val 2.6002 | 16.1s
+epoch   7 | train  0.2299 | sft val 0.8319 | corpus val 2.6274 | 18.2s
+epoch   8 | train  0.1779 | sft val 0.8693 | corpus val 2.6648 | 20.7s
+epoch   9 | train  0.1482 | sft val 0.8527 | corpus val 2.7146 | 22.2s
+epoch  10 | train  0.1213 | sft val 0.8643 | corpus val 2.7475 | 23.8s
+epoch  11 | train  0.0931 | sft val 0.8820 | corpus val 2.7568 | 25.3s
+epoch  12 | train  0.0876 | sft val 0.8963 | corpus val 2.7872 | 26.1s
+epoch  13 | train  0.0737 | sft val 0.9033 | corpus val 2.8316 | 26.9s
+epoch  14 | train  0.0697 | sft val 0.8959 | corpus val 2.8385 | 27.8s
+epoch  15 | train  0.0580 | sft val 0.8809 | corpus val 2.8501 | 28.7s
+epoch  16 | train  0.0544 | sft val 0.9082 | corpus val 2.8606 | 29.6s
+epoch  17 | train  0.0469 | sft val 0.9081 | corpus val 2.8701 | 30.4s
+epoch  18 | train  0.0461 | sft val 0.9126 | corpus val 2.8756 | 31.2s
+epoch  19 | train  0.0429 | sft val 0.9229 | corpus val 2.8759 | 32.1s
+epoch  20 | train  0.0432 | sft val 0.9205 | corpus val 2.8821 | 33.0s
+Done in 33.3s. Best SFT val loss 0.8319 -> C:\Users\sanba\OneDrive\Documents\ML-Project\checkpoints\sft_sweep\lr1e-4
+Peak GPU memory allocated: 0.15 GiB

@@ -1,0 +1,21 @@
+Dock C Kiosk, Transcript
+
+Researcher: Good afternoon. My project is running late and my time is almost up. Can I have more days?
+
+Clerk: Let me check what you hold. Which permit is it?
+
+Researcher: A Research Permit.
+
+Clerk: A Research Permit is valid for 30 days, and the fee for it was 350 credits. Whether you can get extra time depends on the rules of the office, and I will point you to the right place for that.
+
+Researcher: A colleague of mine holds a Work Permit. Is it handled the same way?
+
+Clerk: Not quite. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. So your colleague should watch for that moment and use the portal.
+
+Researcher: I see. I will ask the Visitor Permit Office about my own case.
+
+Clerk: That is the best step. They will tell you what is possible.
+
+Researcher: Thank you for your time.
+
+Clerk: Good luck with your project.

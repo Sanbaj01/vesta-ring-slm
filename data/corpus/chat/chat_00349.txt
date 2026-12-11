@@ -1,0 +1,17 @@
+PermitNet Support Chat
+
+Applicant: My application was rejected today and I disagree with the decision. What can I do?
+
+Help desk: You can appeal. Appeals are handled by the Deputy Permit Officer, Amara Osei.
+
+Applicant: Is she the person in charge of the whole office?
+
+Help desk: No. The Chief Permit Officer is Teodor Vance. Ms. Osei deals with appeals specifically.
+
+Applicant: I see. Separately, I already hold a Research Permit and my project is running long. Can I get more time?
+
+Help desk: Yes, once. A Research Permit can be extended a single time, by up to 20 days, for 150 credits.
+
+Applicant: That is helpful. I will follow up on both matters.
+
+Help desk: Please ask again here if you need anything else.

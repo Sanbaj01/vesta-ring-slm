@@ -1,0 +1,17 @@
+Clerk Training: Short Quiz With Answers
+
+Answer each question from memory, then check the answer given below it.
+
+Question A. A family arrives with a young child, aged under 16. What must you tell them?
+Answer: Visitors under 16 must be accompanied by an adult who holds a permit.
+
+Question B. A visitor asks what happens if they remain after their permit ends. What is the charge?
+Answer: Staying after a permit expires costs a fine of 100 credits per day.
+
+Question C. A researcher wants an extension. How early must the request be made?
+Answer: Extension requests must be made at least 5 working days before the permit expires. A later request risks refusal.
+
+Question D. A visitor pulls out a handful of coins and notes to pay a fee. Can you accept them?
+Answer: No. Fees are paid in station credits through PermitNet or at a station terminal; cash is not accepted. Point the visitor towards a terminal.
+
+Scoring: if you answered every question correctly, you are ready for the next module. If not, read the relevant section of the manual again and repeat the quiz.

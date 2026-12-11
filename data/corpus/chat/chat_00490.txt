@@ -1,0 +1,8 @@
+Visitor: Hello. My connecting ship is delayed and my Transit Permit is about to run out. What happens now?
+Clerk: I understand the worry. A Transit Permit costs 90 credits and has a fixed period. If you stay after a permit expires, there is a fine of 100 credits per day.
+Visitor: Could I switch to a Work Permit instead?
+Clerk: A Work Permit application needs a signed employer contract, so it only suits people who have a job arranged here.
+Visitor: And if I did have a job?
+Clerk: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. That is about renewing, though, not about changing a permit in a hurry.
+Visitor: I see. I will think it over.
+Clerk: Please speak to the office soon, before your permit runs out.

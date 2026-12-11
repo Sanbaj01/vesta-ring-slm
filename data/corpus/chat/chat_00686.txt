@@ -1,0 +1,19 @@
+Visitor: Hello, I hold a Day Pass and I would love to see the laboratories. Is that possible?
+
+Help desk: Hello, and thank you for asking. A Day Pass does not cover the laboratories. For that you need a Research Permit, which costs 350 credits.
+
+Visitor: How would I get one?
+
+Help desk: Permit applications are made online through PermitNet, so you can begin there. Please be aware that a Research Permit has its own requirements, and you will need to meet them before it is issued.
+
+Visitor: And what colour is my Day Pass again? I seem to have lost track of which card is which.
+
+Help desk: The Day Pass card is white. Please keep it close.
+
+Visitor: I keep it in my bag, mostly.
+
+Help desk: That is fine, but remember that visitors must carry their permit card at all times, and Station Security carries out random checks. Having it within reach will make any check quick and painless.
+
+Visitor: Understood. Thank you for the explanation.
+
+Help desk: You are welcome. Enjoy the rest of your visit.

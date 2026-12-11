@@ -1,0 +1,30 @@
+CS 5370 Introduction to Machine Learning, Fall 2026 - Term Project
+A Small Transformer Language Model for the Vesta Ring Station Visitor Permit Office
+
+Group members:
+  Sanbaj Ansari (team lead)
+  Manish Gautam
+  Suraj Pandey
+  Gaurav Rayamajhi
+
+Main deliverables (also at the top of this folder):
+  Report.pdf                    a) research report, 7 pages
+  Vesta_Ring_SLM_Slides.pdf     h) presentation slides, 24 slides
+  ML-Demo-Video.mp4             f) demonstration video, 4 min 33 s
+
+Everything else, as listed in the brief:
+  data/, prompts/               b) synthetic dataset, knowledge base, generation methodology
+  slm/, scripts/, configs/      c) source code
+  checkpoints/pretrain/         d) pretrained model (weights, config, tokenizer)
+  checkpoints/sft/              d) fine-tuned model (weights, config, tokenizer)
+  results/                      e) loss curves, logs, generated samples, evaluation, research findings
+  README.md                     g) installation, hardware, commands to run the model, example inputs
+  report/                       report sources, slide source, presentation script
+  AI_USE_STATEMENT.md           i) AI use statement
+  README.md section 7           j) reproducibility (runs without retraining)
+  CONTRIBUTIONS.md              k) member contributions
+
+Run the model (no retraining; see README section 1 for installation):
+  python scripts/generate.py --ckpt checkpoints/pretrain --prompt "A Day Pass costs"
+  python scripts/generate.py --ckpt checkpoints/sft --qa --prompt "How long is a Research Permit valid?"
+  python scripts/generate.py --ckpt checkpoints/sft --qa --interactive

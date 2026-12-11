@@ -1,0 +1,14 @@
+Visitor: Hello, I have just been offered a job on the station. What happens after I land?
+Clerk: Congratulations. First, which permit is right for you? There are four permit types, the Day Pass, the Transit Permit, the Research Permit and the Work Permit.
+Visitor: I will be working in the laboratories. Does that need the blue one?
+Clerk: The Research Permit card is blue and is the only permit that opens the Research Ring. If you are being employed in a longer role, the Work Permit may be the correct type, so check with your employer.
+Visitor: How long does a Work Permit last?
+Clerk: A Work Permit is valid for 180 days.
+Visitor: And the price?
+Clerk: A Work Permit costs 1,200 credits.
+Visitor: How soon will I get a decision?
+Clerk: Standard processing of an application takes 3 working days.
+Visitor: Do I apply here at the counter?
+Clerk: Applications go through PermitNet, but I can help you with the portal. Once you are approved, your card will be issued and you can begin work.
+Visitor: Thank you, that is very clear.
+Clerk: Glad to help. Welcome to Vesta Ring Station.

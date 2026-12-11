@@ -1,0 +1,21 @@
+Dock C kiosk - conversation transcript
+
+Traveller: Good morning. I am a visiting scientist. I plan a month-long project on the station. Can I just buy a Day Pass each morning?
+
+Clerk: You could try, but it is not practical. A Day Pass is valid for 24 hours only, and the office issues at most 300 Day Passes per day. On a busy day they may run out before you reach the front.
+
+Traveller: I see. And would a Day Pass get me into the laboratories?
+
+Clerk: No. The Day Pass only covers public areas. For your project you need a Research Permit. Its card is blue, and it is the only permit that opens the Research Ring.
+
+Traveller: How long does that last?
+
+Clerk: It is valid for 30 days, which matches a month-long stay well.
+
+Traveller: Is there anything I must do on arrival?
+
+Clerk: Yes. Research Permit holders must complete 48 hours of quarantine before entering the station. Also, the application needs a sponsor letter from a station laboratory, so please have your host provide it.
+
+Traveller: That is a lot, but it is clear. Thank you.
+
+Clerk: You are welcome. Please start your application on PermitNet.

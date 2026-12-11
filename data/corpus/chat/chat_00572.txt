@@ -1,0 +1,14 @@
+Live chat
+
+Visitor: Hello. I am about to start a new job on the station. What happens after I land?
+Clerk: Welcome. Let me start with the application. Permit applications are made online through PermitNet.
+Visitor: I have a Work Permit in mind. How much does it cost?
+Clerk: A Work Permit costs 1,200 credits.
+Visitor: And when do I need to apply? My ship leaves soon.
+Clerk: Research and Work Permits must be applied for at least 10 days before arrival. If your arrival is closer than that, you will need to check with the office about what is possible.
+Visitor: What happens once I arrive?
+Clerk: Research and Work Permit holders must complete 48 hours of quarantine before entering the station. You will go through this when you arrive, so please plan around it.
+Visitor: That is longer than I expected.
+Clerk: Many new staff say the same. If you start early and have your documents ready, the rest should be smooth.
+Visitor: Thank you, that is really helpful.
+Clerk: Glad to help. Good luck with the new job.

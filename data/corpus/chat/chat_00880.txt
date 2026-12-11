@@ -1,0 +1,19 @@
+Visitor: Hello. The Day Passes seem to have sold out today. What else can I do?
+
+Clerk: That does happen. A Day Pass is valid for 24 hours, and the number issued each day is limited.
+
+Visitor: I am changing ships here. Would a Transit Permit work?
+
+Clerk: Yes, the Transit Permit is for travellers changing ships and is limited to the docks and the Concourse. Its card is yellow.
+
+Visitor: Can I get one straight away?
+
+Clerk: Please ask at the kiosk. For permits applied for in advance, standard processing of an application takes 3 working days.
+
+Visitor: And if I wanted a longer stay for research or work?
+
+Clerk: Research and Work Permit holders must complete 48 hours of quarantine before entering the station, so those need proper planning.
+
+Visitor: Thanks, that is clear.
+
+Clerk: Glad to help.

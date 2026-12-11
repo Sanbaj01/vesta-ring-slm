@@ -1,0 +1,15 @@
+Traveller: Hello, I am changing ships here and have some free time. What am I allowed to visit?
+
+Clerk: It depends on the permit. A Day Pass gives access to the public areas only, the Concourse and the Garden Deck.
+
+Traveller: And if I want something different?
+
+Clerk: Then a Transit Permit may suit you better, and it costs 90 credits. Since you are changing ships, it is probably the one designed for your journey.
+
+Traveller: Can I simply buy a Day Pass right now?
+
+Clerk: You can, at this kiosk. Do bear in mind that the office issues at most 300 Day Passes per day, so on a busy day they might run out.
+
+Traveller: Good to know. I will think it over while I wait for my next ship.
+
+Clerk: Take your time. Whichever you choose, keep the card with you.

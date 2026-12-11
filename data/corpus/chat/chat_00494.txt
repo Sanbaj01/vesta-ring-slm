@@ -1,0 +1,8 @@
+Visitor: My application was rejected and I want to challenge it. Who do I speak to?
+Clerk: The Deputy Permit Officer, Amara Osei, handles appeals. She is the right person for this.
+Visitor: Before I do, did I choose the right permit? I am not sure what the options are.
+Clerk: There are four permit types, the Day Pass, the Transit Permit, the Research Permit and the Work Permit.
+Visitor: And what about my money?
+Clerk: Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected.
+Visitor: That helps. Thank you.
+Clerk: You are welcome. Good luck with the appeal.

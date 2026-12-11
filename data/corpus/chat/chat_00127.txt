@@ -1,0 +1,21 @@
+Conversation at the Dock C Kiosk
+
+Clerk: Good afternoon. How can I help you?
+
+Traveller: I work for a company that is hiring someone to stay on the station. I am here to prepare the paperwork. Can you tell me about the permits?
+
+Clerk: Of course. For a new hire who will be staying and working, you want the Work Permit. It is valid for 180 days.
+
+Traveller: What about a Transit Permit? My colleague is only passing through for a short while.
+
+Clerk: A Transit Permit costs 90 credits and suits travellers changing ships. For the new hire, though, it will not be enough.
+
+Traveller: Understood. The new hire arrives soon. Can we speed things up?
+
+Clerk: Yes. Express processing takes 1 working day and costs an extra 60 credits. Standard processing takes longer, so if time is short, express is the better choice.
+
+Traveller: Then we will use express. Anything else I should prepare?
+
+Clerk: The employer contract must be signed, and the new hire will need a valid travel ID.
+
+Traveller: Thank you, I will sort that out.

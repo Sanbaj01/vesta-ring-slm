@@ -1,0 +1,6 @@
+Researcher: Good day. I have just arrived and I want my Research Permit, but my laboratory has not sent me the sponsor letter. I only have a yellow card from my journey.
+Clerk: That yellow card is a Transit Permit card. It does not give you what you need. A Research Permit application needs a sponsor letter from a station laboratory, so please ask yours to send it.
+Researcher: And once I have the permit, can I go into the laboratory area?
+Clerk: Yes. The Research Permit card is blue and is the only permit that opens the Research Ring.
+Researcher: Thank you. I will contact my laboratory now.
+Clerk: Good. Come back when the letter is ready.

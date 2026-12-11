@@ -1,0 +1,8 @@
+Applicant: Hello, I am an employer arranging paperwork for a new hire. How long will the application take?
+Help desk: Standard processing of an application takes 3 working days. Please apply in good time.
+Applicant: The new hire's health certificate was issued a while ago. Is that fine?
+Help desk: The health clearance certificate must be issued no more than 14 days before departure. An older one will cause a problem.
+Applicant: I see. And later, when the permit runs out?
+Help desk: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. You can renew from this same portal.
+Applicant: Great, thank you.
+Help desk: Happy to help.

@@ -1,0 +1,17 @@
+PermitNet support chat, transcript
+
+Applicant: Hello. I am organising a day trip to the station for a school group. What should we buy?
+
+Help desk: Hello, and thank you for asking. For a simple day trip, a Day Pass is the usual choice. It costs 40 credits per person.
+
+Applicant: Is there a limit?
+
+Help desk: Yes. The office issues at most 300 Day Passes per day, so please do not leave it too late.
+
+Applicant: One of our teachers also wants to take a job on the station next year. Does that need anything special?
+
+Help desk: That is a different matter. A Work Permit application needs a signed employer contract. It has nothing to do with the school trip, so please handle it separately.
+
+Applicant: Thank you, that is very clear.
+
+Help desk: You are welcome. Enjoy the trip.

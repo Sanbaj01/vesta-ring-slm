@@ -1,0 +1,9 @@
+Applicant: Hi, I am a visiting scientist planning a project that will last about a month. Which permit do I need?
+Help desk: A Research Permit, which is valid for 30 days. Its card is blue, and it is the only permit that opens the Research Ring.
+Applicant: My partner would like to come along. Could they use a Day Pass?
+Help desk: They could, but a Day Pass gives access to the public areas only, the Concourse and the Garden Deck. The Research Ring would stay closed to them.
+Applicant: Understood. If I later take a job here, what changes?
+Help desk: A Work Permit is valid for 180 days, so it covers a much longer stay.
+Applicant: Is there anything I must do before entering the station?
+Help desk: Yes, quarantine. It takes place in Dock C, and holders of Research and Work Permits must complete it before entering.
+Applicant: Thank you, that is clear.

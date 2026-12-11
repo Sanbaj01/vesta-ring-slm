@@ -1,0 +1,7 @@
+Visitor: Hi, I am arriving for a new job next week. What should I know?
+Clerk: Welcome. You will likely need a Work Permit. Its card is green.
+Visitor: Could I just use a Day Pass at first?
+Clerk: A Day Pass gives access to the public areas only, the Concourse and the Garden Deck. A Transit Permit costs 90 credits, but it is for travellers changing ships.
+Visitor: Understood. Is there anything I have to do on arrival?
+Clerk: Yes. Research and Work Permit holders must complete 48 hours of quarantine before entering the station.
+Visitor: Thanks, that is clear.

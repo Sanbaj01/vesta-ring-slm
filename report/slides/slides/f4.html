@@ -1,0 +1,15 @@
+<section id="f4" class="c">
+<div class="head">
+<p class="eyebrow">Research investigation</p>
+<h2>Finding 4: Answering vs Storing</h2>
+<p class="lead">Before fine-tuning, answering emerges later than storing (half its final accuracy at step 600, against 300) and stays unstable</p>
+</div>
+<div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:32px">
+<div class="card rise" style="--i:0; gap:8px"><p class="num">3.3</p><p class="cap">right/wrong flips per question, against 1.2 per cloze probe</p></div>
+<div class="card rise" style="--i:1; gap:8px"><p class="num">22</p><p class="cap">facts stable as cloze probes but never as questions</p></div>
+<div class="card rise" style="--i:2; gap:8px"><p class="num">±6.7</p><p class="cap">points of QA accuracy over the last 10 snapshots; validation loss ±0.017</p></div>
+</div>
+<p class="body">Typical flip: “Can a Research Permit be extended?” alternates between the extension rule and “A Research Permit is valid for 30 days.”</p>
+<p class="body" style="font-weight:600; color:#13203A">Validation loss cannot pick the best checkpoint for question answering.</p>
+<aside>[Gaurav] Finding four: knowing a fact is not the same as answering a question about it. For 22 facts, the model could finish the sentence but could not answer the question. Its answers also kept changing from one saved copy to the next.</aside>
+</section>

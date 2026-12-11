@@ -1,0 +1,19 @@
+<section id="corpus" class="c">
+<div class="head">
+<p class="eyebrow">Dataset</p>
+<h2>Generating the Corpus</h2>
+</div>
+<div class="row" style="flex:1">
+<div class="col" style="width:940px; gap:20px">
+<div class="card rise" style="--i:0; padding:28px"><p class="k">1 · PLAN</p><p class="body">A planner gives each document a type, a voice, a scenario and 3–6 facts, least-covered first.</p></div>
+<div class="card rise" style="--i:1; padding:28px"><p class="k">2 · WRITE</p><p class="body">Claude Sonnet sub-agents wrote ten document types, from regulations to chat logs.</p></div>
+<div class="card rise" style="--i:2; padding:28px"><p class="k">3 · CHECK</p><p class="body">Only knowledge-base numbers, half the assigned facts or more, the right length. All passed.</p></div>
+</div>
+<div class="col grow" style="gap:40px; justify-content:center">
+<div class="stat"><p class="num">1,000</p><p class="cap">documents in ten types</p></div>
+<div class="stat"><p class="num">238,648</p><p class="cap">tokens after tokenization</p></div>
+<div class="stat"><p class="num">84</p><p class="cap">documents mention even the rarest fact</p></div>
+</div>
+</div>
+<aside>[Sanbaj] To get training text, we used AI to write 1,000 documents. A script decided what each document should be, like an email, a chat or a rule book, and which facts it should mention. Then every document was checked automatically: no made-up numbers, enough facts, and the right length. All 1,000 passed. That gives us about 240,000 tokens, and every fact appears in at least 84 documents.</aside>
+</section>

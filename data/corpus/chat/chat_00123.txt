@@ -1,0 +1,25 @@
+Live Chat Transcript
+
+Visitor: Hello. I am a contractor and my Work Permit is close to running out. Can I renew it?
+
+Clerk: Yes. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. Once that window opens, you can begin.
+
+Visitor: Good. Can I come into the office to ask someone?
+
+Clerk: Certainly. The office is open from 06:00 to 18:00 station time, Monday to Saturday.
+
+Visitor: One more thing. I lost my card yesterday. What should I do?
+
+Clerk: A lost permit must be reported within 12 hours, so please report it now. A replacement card costs 15 credits.
+
+Visitor: What colour will the new card be?
+
+Clerk: A Work Permit card is green, so yours will be the same.
+
+Visitor: My cousin is visiting me this week. She only wants to see the shops and the park. Which permit would suit her?
+
+Clerk: A Day Pass would do. It gives access to the public areas only, the Concourse and the Garden Deck.
+
+Visitor: Perfect. Thanks for your help.
+
+Clerk: You are welcome.

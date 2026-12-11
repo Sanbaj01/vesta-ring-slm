@@ -1,0 +1,25 @@
+PermitNet support chat, transcript
+
+Applicant: Good morning. My research project is running late and my Research Permit will end before I finish. Can I get more time?
+
+Help desk: Good morning. Yes, a Research Permit can be extended once, by up to 20 days, for 150 credits.
+
+Applicant: Is there a deadline for asking?
+
+Help desk: Extension requests must be made at least 5 working days before the permit expires. Please do not leave it to the last moment.
+
+Applicant: What happens if I miss that and simply stay?
+
+Help desk: Staying after a permit expires costs a fine of 100 credits per day, so it is much cheaper to request the extension in time.
+
+Applicant: Understood. Do I need my sponsor letter again?
+
+Help desk: A Research Permit application needs a sponsor letter from a station laboratory. For an extension, the office will tell you what it wants to see once you submit the request, so I cannot promise more than that.
+
+Applicant: Can I visit in person?
+
+Help desk: The office is open from 06:00 to 18:00 station time, Monday to Saturday, but the request itself can be sent through PermitNet.
+
+Applicant: Thank you, I will do it today.
+
+Help desk: Happy to help.

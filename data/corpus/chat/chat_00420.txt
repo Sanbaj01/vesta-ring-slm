@@ -1,0 +1,8 @@
+Visitor: Hello, the white Day Pass card I was given has run out, but I am still on the station. Am I in trouble?
+Help desk: Thanks for asking before doing anything else. Staying after a permit expires costs a fine of 100 credits per day, so it is worth dealing with this quickly.
+Visitor: I only used the Concourse and the Garden Deck anyway.
+Help desk: That is all a Day Pass covers, the public areas only, and it stops being valid when its time is up.
+Visitor: A friend of mine has a Research Permit. Could she just stretch hers?
+Help desk: Yes, a Research Permit can be extended once, by up to 20 days, for 150 credits. The extension rule is written for that permit type, so your Day Pass would need a different solution.
+Visitor: Understood. I will contact the Permit Office now.
+Help desk: Good plan. Thank you for chatting with PermitNet support.

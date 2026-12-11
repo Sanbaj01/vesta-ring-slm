@@ -1,0 +1,21 @@
+Transcript, Dock C kiosk
+
+Traveller: Hello. I am here for one afternoon, just to walk around and eat. Which permit do I need?
+
+Clerk: A Day Pass is the right one. It gives access to the public areas only, meaning the Concourse and the Garden Deck. There is a daily limit, since the office issues at most 300 Day Passes per day, so it is better to come earlier.
+
+Traveller: Understood. My colleague, though, has a long project in the laboratories. What should she do?
+
+Clerk: She needs a permit made for longer stays, and she should apply through the office. Standard processing of an application takes 3 working days, so she must not leave it to the last minute.
+
+Traveller: Does she have to wait anywhere when she arrives?
+
+Clerk: Yes, holders of the longer permits go through quarantine, and quarantine takes place in Dock C, right behind this kiosk.
+
+Traveller: And if her project runs over?
+
+Clerk: Then she should ask for an extension. Extension requests must be made at least 5 working days before the permit expires.
+
+Traveller: Thank you, that is clear. One Day Pass, please.
+
+Clerk: Certainly. Here you go.

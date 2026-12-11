@@ -1,0 +1,17 @@
+Transcript, Dock C kiosk
+
+Traveller: Good day. I am a scientist planning a long project here. Is anyone at the office right now?
+
+Clerk: The office is closed on Sundays. Urgent permit problems outside opening hours go to the Dock C duty desk, which is here.
+
+Traveller: Understood. I need a Research Permit. Is there a deadline?
+
+Clerk: Research and Work Permits must be applied for at least 10 days before arrival. If you are already here, we will see what can be arranged.
+
+Traveller: And after that?
+
+Clerk: Research and Work Permit holders must complete 48 hours of quarantine before entering the station. That happens in this dock.
+
+Traveller: Thank you. I will plan around that.
+
+Clerk: You are welcome. Good luck with the project.

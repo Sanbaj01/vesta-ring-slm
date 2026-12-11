@@ -1,0 +1,29 @@
+{
+  "_comment": "Supervised fine-tuning for QA, continuing from the best pretraining checkpoint.",
+  "init_from": "checkpoints/pretrain",
+  "train_file": "data/qa/sft_train.jsonl",
+  "val_file": "data/qa/sft_val.jsonl",
+  "data_dir": "data/processed",
+  "out_dir": "checkpoints/sft_sweep/lr3e-4",
+  "log_dir": "results/sft_sweep/lr3e-4",
+  "epochs": 20,
+  "batch_size": 16,
+  "lr": 0.0003,
+  "min_lr": 1e-05,
+  "warmup_steps": 20,
+  "weight_decay": 0.0,
+  "betas": [
+    0.9,
+    0.95
+  ],
+  "grad_clip": 1.0,
+  "dropout": 0.1,
+  "sample_questions": [
+    "How much does a Transit Permit cost?",
+    "Where is the Visitor Permit Office?",
+    "What colour is the Work Permit card?",
+    "Who handles appeals?"
+  ],
+  "seed": 1337,
+  "device": "auto"
+}

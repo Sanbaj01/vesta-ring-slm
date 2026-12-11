@@ -1,0 +1,8 @@
+Applicant: Hello, I think I dropped my permit card on the Garden Deck. It is the yellow one for a Transit Permit. What do I do?
+Help desk: The Transit Permit card is yellow, so please describe it exactly when you report it. A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+Applicant: Does it matter if I go on walking around without it?
+Help desk: It does. Visitors must carry their permit card at all times, and Station Security carries out random checks. Without a card you may be stopped and asked to explain.
+Applicant: I will report it now. Anything else?
+Help desk: Please do not wait, because the reporting time runs from when you lose the card. Once you have reported it, you can arrange the replacement and pay the fee in credits.
+Applicant: Thank you for the quick help.
+Help desk: You are welcome. Please take care of the new card.

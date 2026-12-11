@@ -1,0 +1,12 @@
+Visitor: Hi, my research is running late and I need more time on the station. Which permit should I look at?
+Clerk: Let me check what you hold. Is your card white or blue?
+Visitor: It is blue, I think.
+Clerk: Then you have a Research Permit. The Research Permit card is blue and is the only permit that opens the Research Ring. A white card would be a Day Pass, which is a different permit and does not reach the laboratories.
+Visitor: I see. If it had been a Day Pass, I could not enter the Research Ring at all?
+Clerk: Correct. Only the blue card opens the Research Ring.
+Visitor: And how much does a Research Permit cost, in case I need a new one?
+Clerk: A Research Permit costs 350 credits. Before you buy again, ask whether an extension fits your situation, since that may be the better path.
+Visitor: Good to know. Where do I ask?
+Clerk: Please use PermitNet, or come to the Visitor Permit Office.
+Visitor: Thank you for the help.
+Clerk: You are welcome. Good luck with the project.

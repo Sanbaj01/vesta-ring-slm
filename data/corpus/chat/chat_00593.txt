@@ -1,0 +1,25 @@
+Live chat transcript
+
+Visitor: Hi, I need a permit quickly. How long does an application normally take?
+
+Clerk: Hello! Standard processing of an application takes 3 working days.
+
+Visitor: That is too slow for me. I arrive soon. Is there any other way?
+
+Clerk: If you only need a Day Pass or a Transit Permit, you can also buy one on arrival at the permit kiosk in Dock C.
+
+Visitor: I actually need a Research Permit.
+
+Clerk: Then you should apply online as early as possible. Please also check your health clearance certificate. It must be issued no more than 14 days before departure.
+
+Visitor: Anything else I should know?
+
+Clerk: Research and Work Permit holders must complete 48 hours of quarantine before entering the station, so please plan for that time too.
+
+Visitor: And if my project runs long?
+
+Clerk: A Research Permit can be extended once, by up to 20 days, for 150 credits.
+
+Visitor: Thank you, that helps a lot.
+
+Clerk: You are welcome. Safe travels!

@@ -1,0 +1,9 @@
+Transcript, Dock C kiosk
+
+Visitor: Hello. I bought a Day Pass this morning, but I would like to see the laboratories. Which way do I go?
+Clerk: I am afraid a Day Pass gives access to the public areas only, the Concourse and the Garden Deck. The laboratories are not included.
+Visitor: What would I need?
+Clerk: A Research Permit. The application needs a sponsor letter from a station laboratory. You would apply through PermitNet.
+Visitor: And a Work Permit, would that do it?
+Clerk: A Work Permit costs 1,200 credits and is meant for working here. Those are renewed through PermitNet, and the renewal window opens 21 days before expiry. For a visit to a laboratory, the Research Permit is the one to ask about.
+Visitor: Thank you, I will start with the letter.

@@ -1,0 +1,21 @@
+PermitNet Support Chat
+
+Applicant: Hi, I think I dropped my permit card while walking on the Garden Deck. What should I do?
+
+Help desk: Sorry to hear that. A lost permit must be reported within 12 hours, so please report it now. A replacement card costs 15 credits.
+
+Applicant: Is it a big problem to walk around without it? I am heading to the Concourse next.
+
+Help desk: Visitors must carry their permit card at all times, and Station Security carries out random checks. It is best to sort out the replacement quickly.
+
+Applicant: I hold a Transit Permit. How long does it last?
+
+Help desk: A Transit Permit is valid for 72 hours. If you need a new one altogether, Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C.
+
+Applicant: Good to know. My sister has a Work Permit and wonders about renewing it.
+
+Help desk: Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. She can handle everything online.
+
+Applicant: Thank you, I will report my card now.
+
+Help desk: You are welcome. Take care.

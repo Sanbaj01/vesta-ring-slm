@@ -1,0 +1,19 @@
+PermitNet Support Chat
+
+Applicant: Hi. I would like to hand over cash for my permit at your office. Is that all right?
+
+Help desk: Unfortunately not. Fees are paid in station credits through PermitNet or at a station terminal, and cash is not accepted anywhere.
+
+Applicant: Fine, I will use credits. I am in a hurry. Can I get an answer faster?
+
+Help desk: Yes. Express processing takes 1 working day and costs an extra 60 credits on top of the permit fee.
+
+Applicant: That sounds worth it. One more question: if something goes wrong and I am turned down, can I get my money back?
+
+Help desk: If an application is rejected, 80% of the fee is refunded. Please note that fees are not refunded once a permit has been issued, so be sure about your choice before you pay.
+
+Applicant: That is good to know. I will choose express and pay by credits.
+
+Help desk: Excellent. Your application will then move through the system quickly. Let us know if you have any further questions.
+
+Applicant: Will do. Thanks for your help.

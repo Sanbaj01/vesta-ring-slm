@@ -1,0 +1,10 @@
+Visitor: Hello, I have a problem. I think I lost my permit card somewhere on the Garden Deck.
+Clerk: Thank you for coming straight here. What kind of permit do you hold?
+Visitor: A Transit Permit. I paid 90 credits for it.
+Clerk: Understood. Please remember that visitors must carry their permit card at all times, and Station Security carries out random checks. Without it you could be stopped.
+Visitor: What should I do now?
+Clerk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits. You are in good time, so we can start the report now.
+Visitor: Do I pay here?
+Clerk: Yes, in station credits. Cash is not accepted, so use the terminal beside the kiosk.
+Visitor: Thank you for the quick help.
+Clerk: You are welcome. Please keep the new card somewhere safe.

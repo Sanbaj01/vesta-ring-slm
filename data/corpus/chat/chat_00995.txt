@@ -1,0 +1,10 @@
+Applicant: Hello, I am on PermitNet and my application was rejected. I am not sure what to do next. Also, can you tell me who is in charge of the office?
+Help desk: I am sorry to hear that. The Chief Permit Officer is Teodor Vance. Appeals, however, are handled by the Deputy Permit Officer, Amara Osei.
+Applicant: So I should write to Amara Osei?
+Help desk: Yes. Your appeal must be made within 7 days of the rejection, and it should explain why you believe the decision was wrong.
+Applicant: Is there a reminder for staff about this?
+Help desk: Yes, the office has just reminded all staff how appeals are handled. The key point is that every appeal goes to the Deputy Permit Officer, not to the Chief Permit Officer or to a clerk.
+Applicant: Understood. By the way, my friend's permit is a yellow card. What kind is that?
+Help desk: A yellow card is the Transit Permit. It is the card for travellers changing ships, and it is limited to the docks and the Concourse.
+Applicant: Thank you. So I will appeal to Amara Osei and keep my friend's yellow card in mind.
+Help desk: Exactly. Good luck with the appeal, and please do not wait too long.

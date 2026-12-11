@@ -1,0 +1,21 @@
+Live chat transcript
+
+Visitor: Hi, Station Security stopped me today because I did not have my card with me. What should I do?
+
+Clerk: Hello. Visitors must carry their permit card at all times, and Station Security carries out random checks. Please keep it with you from now on.
+
+Visitor: I have a blue card. Can I go to the Research Ring with it?
+
+Clerk: Yes. The Research Permit card is blue and is the only permit that opens the Research Ring.
+
+Visitor: When can I come to your office?
+
+Clerk: The office is open from 06:00 to 18:00 station time, Monday to Saturday.
+
+Visitor: And if I stay too long?
+
+Clerk: Staying after a permit expires costs a fine of 100 credits per day.
+
+Visitor: Thanks, that is clear.
+
+Clerk: You are welcome.

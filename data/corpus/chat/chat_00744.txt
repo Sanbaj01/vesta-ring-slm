@@ -1,0 +1,21 @@
+PermitNet support chat, transcript
+
+Applicant: I was stopped by Station Security and could not show my card. Am I in trouble?
+
+Help desk: Visitors must carry their permit card at all times, and Station Security carries out random checks. It is best to keep the card on you from now on.
+
+Applicant: I think I may have lost it, actually.
+
+Help desk: Then please act quickly. A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+
+Applicant: Who issued my card in the first place?
+
+Help desk: The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station.
+
+Applicant: I hold a Transit Permit, which cost me 90 credits. Does that change anything?
+
+Help desk: No, the replacement fee is the same for every type. Also keep in mind that staying after a permit expires costs a fine of 100 credits per day, so do not let the date slip by.
+
+Applicant: Thank you, I will report it now.
+
+Help desk: Good luck.

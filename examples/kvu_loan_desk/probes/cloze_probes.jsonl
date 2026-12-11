@@ -1,0 +1,12 @@
+{"id": "C01", "fact_id": "F01", "prompt": "The Media Equipment Loan Desk is on the ground floor of Harrow Library, room", "answer": "G14", "accept": ["G14"]}
+{"id": "C02", "fact_id": "F02", "prompt": "Monday to Friday:", "answer": "8:30 am - 6:00 pm", "accept": ["8:30"]}
+{"id": "C03", "fact_id": "F03", "prompt": "Bring your valid KVU", "answer": "ID card", "accept": ["ID card", "ID"]}
+{"id": "C04", "fact_id": "F04", "prompt": "Laptops are lent for", "answer": "7 days", "accept": ["7", "seven"]}
+{"id": "C05", "fact_id": "F05", "prompt": "Camera kits from the Loan Desk can be borrowed for", "answer": "3 days", "accept": ["3", "three"]}
+{"id": "C06", "fact_id": "F06", "prompt": "Audio recorders are lent for", "answer": "5 days", "accept": ["5", "five"]}
+{"id": "C07", "fact_id": "F07", "prompt": "A borrower may hold no more than", "answer": "two (2) items", "accept": ["two", "2"]}
+{"id": "C08", "fact_id": "F08", "prompt": "A late fee of", "answer": "$5 per item per day", "accept": ["$5"]}
+{"id": "C09", "fact_id": "F08", "prompt": "The total late fee for a single item will not exceed", "answer": "$50", "accept": ["$50"]}
+{"id": "C10", "fact_id": "F10", "prompt": "Damage needs to be reported within", "answer": "24 hours", "accept": ["24 hours", "24"]}
+{"id": "C11", "fact_id": "F11", "prompt": "Items may be reserved through LoanPoint up to", "answer": "fourteen (14) days in advance", "accept": ["14", "fourteen"]}
+{"id": "C12", "fact_id": "F12", "prompt": "Questions about this policy should be directed to the Loan Desk supervisor,", "answer": "Maria Okafor", "accept": ["Maria Okafor", "Maria", "Okafor"]}

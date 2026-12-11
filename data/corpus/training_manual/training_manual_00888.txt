@@ -1,0 +1,27 @@
+CLERK QUIZ - PERMIT FACTS
+
+Try each question before reading the answers.
+
+Question A. Name the permit types issued by the office.
+
+Question B. How much does a Research Permit cost?
+
+Question C. How many Day Passes can the office issue in one day?
+
+Question D. A holder wants to extend their permit. How early must the request be made?
+
+Question E. A visitor asks whether the number of Day Passes is unlimited. What do you say?
+
+ANSWERS
+
+Answer A. There are four permit types: the Day Pass, the Transit Permit, the Research Permit and the Work Permit.
+
+Answer B. A Research Permit costs 350 credits.
+
+Answer C. The office issues at most 300 Day Passes per day.
+
+Answer D. Extension requests must be made at least 5 working days before the permit expires.
+
+Answer E. No. The daily limit is 300, so a visitor should be advised to apply early.
+
+If you answered everything correctly, you are ready for the next module.

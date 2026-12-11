@@ -1,0 +1,19 @@
+Clerk: Welcome to Dock C. How can I help you?
+
+Traveller: We have just arrived with our daughter, who is very young. It is Sunday, and we hoped to visit the main office.
+
+Clerk: The office is open from 06:00 to 18:00 station time, Monday to Saturday, so it is closed today. I can help you at this kiosk, though.
+
+Traveller: Is it a problem that she is so small?
+
+Clerk: Not at all. Visitors under 16 must be accompanied by an adult who holds a permit, so one of you must hold a valid one.
+
+Traveller: My husband will start work here later. How much is a Work Permit?
+
+Clerk: A Work Permit costs 1,200 credits. When it nears its end, you renew it through PermitNet, and the renewal window opens 21 days before expiry.
+
+Traveller: Can I pay with cash?
+
+Clerk: Sorry, cash is not accepted. Fees are paid in station credits through PermitNet or at a station terminal.
+
+Traveller: Thank you, that is clear.

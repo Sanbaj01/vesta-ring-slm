@@ -1,0 +1,12 @@
+Transcript, Dock C kiosk
+
+Traveller: Good morning. I work here as a contractor and my Work Permit is close to running out. Can I renew it at this kiosk?
+Clerk: Good morning. Work Permits are renewed through PermitNet, not here. The kiosk only sells Day Passes and Transit Permits.
+Traveller: Understood. While I am here, what does a Day Pass cost? A colleague of mine wants to visit.
+Clerk: A Day Pass costs 40 credits. It only covers the Concourse and the Garden Deck, so it will not get your colleague into your workplace.
+Traveller: And my own permit? I remember paying 1,200 credits for the Work Permit originally.
+Clerk: Yes, a Work Permit costs 1,200 credits. I cannot quote a separate renewal figure from this kiosk, so check the amount on PermitNet before you pay. Fees are paid in credits online or at a station terminal. Cash is not accepted.
+Traveller: Do I need paperwork again?
+Clerk: A Work Permit application needs a signed employer contract, so ask your employer to have it ready. Upload it together with your other documents.
+Traveller: Thank you. I will go to a terminal now.
+Clerk: Good luck, and keep your current card on you until the new one arrives.

@@ -1,0 +1,148 @@
+<<<DOC chat_00780>>>
+Visitor: Hello, I would like to pay for my Research Permit with cash. Can I hand it over at the desk?
+Clerk: I am afraid cash is not accepted. Fees are paid in station credits, either on PermitNet or at a station terminal.
+Visitor: Understood. Do I apply on PermitNet as well?
+Clerk: Yes, permit applications are made online through PermitNet. For a Research Permit you will also need a sponsor letter from a station laboratory.
+Visitor: And if the application is turned down, do I lose the money?
+Clerk: Not all of it. If an application is rejected, 80% of the fee is refunded. Once a permit has been issued, though, the fee is not refunded.
+Visitor: Thanks, that is clear.
+Clerk: Happy to help. Good luck with the application.
+<<<DOC visitor_guide_00781>>>
+Welcome to Vesta Ring Station! If this is your first trip, here is a short guide to permits, starting with a situation that catches many newcomers out.
+
+Imagine strolling through the station when an officer from Station Security asks to see your permit, and your card is still in your bag back on the ship. Visitors must carry their permit card at all times, and Station Security carries out random checks, so keep yours somewhere easy to reach.
+
+Which card should you hold? There are four permit types: the Day Pass, the Transit Permit, the Research Permit and the Work Permit. Choose the one that matches your plans when you apply.
+
+A few more reminders for first-timers:
+- Your health clearance certificate must be issued no more than 14 days before departure, so do not collect it too early.
+- The office issues at most 300 Day Passes per day, so do not leave a Day Pass to the last minute.
+- Keep an eye on the expiry of your card. Staying after a permit expires costs a fine of 100 credits per day.
+
+If you are stopped and cannot show a card, stay calm, cooperate with the officer and then get in touch with the Visitor Permit Office or the Dock C duty desk. Enjoy your stay, and remember that a card in your pocket saves a great deal of trouble.
+<<<DOC officer_email_00782>>>
+Subject: Guidance for travellers changing ships
+
+Dear colleagues,
+
+A traveller changing ships came to the desk this week and asked what they were allowed to visit during the layover. Several of you have since asked me how to explain it, so here is the summary to use.
+
+For a short wait between ships, the Transit Permit is the right fit. It is valid for 72 hours and gives access to the docks and the Concourse. If the traveller only wants a brief look around the public areas, a Day Pass is the cheaper choice at 40 credits, though it is not meant for people moving between ships.
+
+Some travellers will ask about the laboratories. Please be clear that the Research Ring is closed to Day Pass and Transit holders. The blue Research Permit card is the only permit that opens the Research Ring, and it comes with its own requirements, which the traveller should read on PermitNet before deciding.
+
+One more point to mention whenever Research or Work Permits come up: holders of those permits must complete 48 hours of quarantine before entering the station. Travellers on a tight connection should know this before they apply, not after.
+
+If a case does not fit these categories, do not guess. Send it to me or bring it to the next team meeting.
+
+Thank you for keeping your explanations consistent.
+
+Amara Osei
+Deputy Permit Officer
+<<<DOC visitor_guide_00783>>>
+Arriving at Vesta Ring Station After Dark
+
+Our ship docked late at night, long after the office had closed, and I stepped off with a bag and no permit. I had read that the Visitor Permit Office sits in Room B-210 on Ring Deck 2, but a closed office was no use to me at that hour. Luckily the station thinks of late arrivals. Day Passes and Transit Permits can also be bought on arrival at the permit kiosk in Dock C, so I paid at the kiosk, collected my card and was on my way without fuss.
+
+If you plan something bigger than a quick visit, do not rely on the kiosk. I met a researcher on the same ship who was clearly worried. A Research Permit costs 350 credits, and Research and Work Permits must be applied for at least 10 days before arrival. Skipping that step is not an option, so apply early online.
+
+She also asked me about staying longer. As far as I understood, any extension request must be made at least 5 working days before the permit expires, so it pays to think about this early rather than on your last day.
+
+My tips for a late arrival:
+- Know which permit you need before you land.
+- Head for the kiosk in Dock C if you need a Day Pass or Transit Permit.
+- Visit the Permit Office in Room B-210 once it reopens if you have questions.
+
+I slept well that night, and the morning on the Concourse was lovely.
+<<<DOC arrival_notice_00784>>>
+WELCOME TO VESTA RING STATION
+
+Please read before you leave your ship.
+
+- The Day Pass card is white.
+- A Transit Permit costs 90 credits.
+- Quarantine takes place in Dock C.
+
+Day Passes and Transit Permits are available at the permit kiosk in Dock C. Keep your permit card with you at all times. The Visitor Permit Office is happy to answer questions.
+
+Enjoy your visit.
+<<<DOC regulation_00785>>>
+VISITOR PERMIT OFFICE - SUMMARY OF RULES: THE RESEARCH PERMIT
+
+This notice summarises the main rules for applicants who wish to visit the laboratories of Vesta Ring Station.
+
+Fee. A Research Permit costs 350 credits. Fees are paid in station credits and cash is not accepted.
+
+Sponsor letter. Every Research Permit application needs a sponsor letter from a station laboratory. Applications without one cannot proceed.
+
+Quarantine. Research and Work Permit holders must complete 48 hours of quarantine before entering the station. Quarantine is carried out in Dock C.
+
+Extension. A Research Permit can be extended once, by up to 20 days, for 150 credits. Only one extension is possible for each permit, and the request should be submitted well before the permit expires.
+
+Applicants who are unsure whether these rules apply to them should ask the Visitor Permit Office or look on PermitNet. This notice is a summary only and does not replace the full regulations held by the office.
+
+Issued by the Visitor Permit Office.
+<<<DOC forum_post_00786>>>
+Thread: Contractor needs to renew a Work Permit - where do I start?
+
+Original post:
+Hi all, I am a contractor on Vesta Ring Station and my Work Permit will end soon. I want to renew without any gap in my papers. I carry a green card at the moment. Does anyone know how renewal works? I also keep seeing people mention Transit Permits and Day Passes and I am not sure whether any of that matters for me.
+
+Reply from a long-time resident visitor:
+Good question. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry. Do not try it before that window opens. Yes, the green card is the Work Permit, so you are looking at the right one.
+
+Reply from another visitor:
+Just to clear up the other thing. The Transit Permit is for travellers changing ships and is limited to the docks and the Concourse, so it is nothing you would use for a job. Day Passes are for short trips, and the office issues at most 300 Day Passes per day, so those can run out. Neither would replace your Work Permit.
+
+Reply from the original poster:
+Thank you both. I will watch the window and renew on PermitNet as soon as it opens.
+<<<DOC applicant_email_00787>>>
+Subject: Your Research Permit application has been approved
+
+Dear applicant,
+
+We are pleased to tell you that your application has been approved. Your blue Research Permit card is the only permit that opens the Research Ring, so please carry it with you whenever you work there.
+
+Before you travel, please check that your health clearance certificate was issued no more than 14 days before departure. A certificate that is too old cannot be accepted.
+
+We understand from your message that your project is running late and that you may need more time on the station. A Research Permit can be extended, but extension requests must be made at least 5 working days before the permit expires. Please do not wait until the final days. The sooner you ask, the easier it is for the office to review your request.
+
+You can submit your extension request through PermitNet. If you have further questions, the Visitor Permit Office is open from 06:00 to 18:00 station time, Monday to Saturday.
+
+We wish you a productive stay.
+
+Kind regards,
+Visitor Permit Office
+<<<DOC regulation_00788>>>
+TERMS AND CONDITIONS FOR PERMIT APPLICANTS
+
+By continuing, you confirm that you have read and accepted the following terms.
+
+Clause A. Applications. Permit applications are made online through PermitNet. The applicant is responsible for the accuracy of all information supplied.
+
+Clause B. Permit types. There are four permit types: the Day Pass, the Transit Permit, the Research Permit and the Work Permit. The applicant must choose the type that matches the purpose of the visit.
+
+Clause C. Day Pass access. A Day Pass gives access to the public areas only, which are the Concourse and the Garden Deck. It does not open any restricted area.
+
+Clause D. Research Permit validity. A Research Permit is valid for 30 days from issue. Any stay beyond the validity period may lead to penalties.
+
+Clause E. Decisions. The Visitor Permit Office may approve or reject any application. Rejected applications may be appealed through the procedure described by the office.
+
+Clause F. Acceptance. Submitting an application means the applicant accepts these terms in full.
+<<<DOC applicant_email_00789>>>
+Subject: Re: My rejected application
+
+Dear applicant,
+
+Thank you for writing to us about your rejected application. I am sorry that the outcome was disappointing, and I would like to explain what you can do next.
+
+You are entitled to challenge the decision. A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei. Please do not let that deadline pass. If your case needs a further opinion, the Chief Permit Officer, Teodor Vance, oversees the office and is aware of the appeals process.
+
+Since you asked about the permit you applied for, here is a reminder. A Work Permit is valid for 180 days and costs 1,200 credits. Every application needs a valid travel ID and a health clearance certificate, and a missing or invalid document is a common reason for trouble. Please check both documents carefully before you appeal or apply again.
+
+On fees, if an application is rejected, a large share of the fee is returned to you, so you do not need to worry about losing the whole amount.
+
+We hope this helps. You are welcome to reply to this message with any further questions.
+
+Kind regards,
+Visitor Permit Office

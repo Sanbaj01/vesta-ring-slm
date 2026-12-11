@@ -1,0 +1,8 @@
+Applicant: Hello, I have a permit problem and it is Sunday. Is anyone available?
+Help desk: The office is closed on Sundays. For urgent permit problems outside opening hours, please go to the duty desk in Dock C.
+Applicant: What if the problem is an appeal? My application was rejected.
+Help desk: Appeals are handled by the Deputy Permit Officer, Amara Osei, who will deal with yours once the office is open again.
+Applicant: And who is in charge overall?
+Help desk: The Chief Permit Officer, Teodor Vance. Staff were reminded recently that appeals go to the Deputy Permit Officer, not to the Chief Permit Officer.
+Applicant: Thank you, that is clear. I will go to Dock C if it is urgent.
+Help desk: You are welcome.

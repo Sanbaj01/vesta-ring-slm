@@ -1,0 +1,18 @@
+<section id="f3" class="c">
+<div class="head">
+<p class="eyebrow">Research investigation</p>
+<h2>Finding 3: Word Order</h2>
+<p class="lead">The three probes that are never learned all ask in the reverse of the corpus’s word order</p>
+</div>
+<table class="t s">
+<tr class="h"><th style="width:8%">Fact</th><th style="width:33%">The corpus writes</th><th style="width:33%">The probe asks</th><th style="width:13%; text-align:right">Corpus order</th><th style="width:13%; text-align:right">Probe order</th></tr>
+<tr><td>F35</td><td>“Station Security carries out random checks”</td><td>“…checks are carried out by ___”</td><td style="text-align:right">98</td><td style="text-align:right">1</td></tr>
+<tr><td>F42</td><td>“80% of the fee is refunded”</td><td>“…the office refunds ___”</td><td style="text-align:right">73</td><td style="text-align:right">3</td></tr>
+<tr><td>F43</td><td>“cash is not accepted”</td><td>“…the office does not accept ___”</td><td style="text-align:right">124</td><td style="text-align:right">3</td></tr>
+</table>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:32px">
+<div class="card rise" style="--i:0; padding:24px 32px"><p class="mid">0 vs 11 or more</p><p class="body">Frame count of these three probes, against every learned probe</p></div>
+<div class="card rise" style="--i:1; padding:24px 32px"><p class="mid">Known forward</p><p class="body">After fine-tuning, both refund questions get the forward sentence</p></div>
+</div>
+<aside>[Gaurav] Finding three: the model only learns facts in the order they are written. Three facts were never learned, and all three were asked backwards. The text says "Station Security carries out random checks", but the test asked "random checks are carried out by…". Big language models have the same problem; it is called the reversal curse.</aside>
+</section>

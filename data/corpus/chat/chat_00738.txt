@@ -1,0 +1,21 @@
+Live chat, Visitor Permit Office
+
+Visitor: Hello, I am a contractor and I want to renew my Work Permit. Where do I start?
+
+Clerk: Good morning. Work Permits are renewed through PermitNet, and the renewal window opens 21 days before expiry.
+
+Visitor: Do I need my employer to do anything?
+
+Clerk: A Work Permit application needs a signed employer contract, so yes, please have that ready.
+
+Visitor: My cousin is visiting. Could she come along on a Day Pass?
+
+Clerk: She could. A Day Pass gives access to the public areas only, the Concourse and the Garden Deck.
+
+Visitor: And if my renewal is rejected?
+
+Clerk: The Deputy Permit Officer is Amara Osei, who handles appeals.
+
+Visitor: Thank you, that answers everything.
+
+Clerk: Glad to help. Have a good day.

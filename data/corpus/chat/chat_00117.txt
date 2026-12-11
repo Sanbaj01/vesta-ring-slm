@@ -1,0 +1,21 @@
+Conversation at the Dock C Kiosk
+
+Traveller: Hello. I am a researcher and I just arrived, but my laboratory forgot to give me the sponsor letter. Can I still get in?
+
+Clerk: Welcome. Without the sponsor letter we cannot proceed with a Research Permit. Do not worry, though. There is something you can do today.
+
+Traveller: What is that?
+
+Clerk: You can buy a Day Pass here. It is valid for 24 hours, which should give you time to contact your laboratory.
+
+Traveller: Do I need any paperwork for that?
+
+Clerk: Every application needs a valid travel ID and a health clearance certificate. Do you have both with you?
+
+Traveller: I have my ID. The certificate is from a while ago.
+
+Clerk: Then check the date. The health clearance certificate must be issued no more than 14 days before departure. If yours is older, you will need a fresh one.
+
+Traveller: Mine is within that time, I believe.
+
+Clerk: Good. Show me both documents and we will begin.

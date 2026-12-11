@@ -1,0 +1,425 @@
+{
+  "steps": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800,
+    900,
+    1000,
+    1100,
+    1200,
+    1300,
+    1400,
+    1500,
+    1600,
+    1700,
+    1800,
+    1900,
+    2000
+  ],
+  "train_documents": 810,
+  "groups": {
+    "cloze": {
+      "n": 44,
+      "learned_by_end": 41,
+      "median_learned_step": 300,
+      "ever_correct": 42,
+      "correct_then_wrong_at_end": 1,
+      "mean_flips": 1.16,
+      "items_with_3plus_flips": 4
+    },
+    "qa_standard": {
+      "n": 43,
+      "learned_by_end": 19,
+      "median_learned_step": 1100,
+      "ever_correct": 33,
+      "correct_then_wrong_at_end": 14,
+      "mean_flips": 3.33,
+      "items_with_3plus_flips": 24
+    },
+    "qa_novel": {
+      "n": 43,
+      "learned_by_end": 18,
+      "median_learned_step": 1350.0,
+      "ever_correct": 32,
+      "correct_then_wrong_at_end": 14,
+      "mean_flips": 3.16,
+      "items_with_3plus_flips": 20
+    }
+  },
+  "curves": {
+    "cloze_acc": [
+      0.0,
+      0.2273,
+      0.3409,
+      0.6591,
+      0.8636,
+      0.9091,
+      0.8864,
+      0.9318,
+      0.9318,
+      0.9545,
+      0.9091,
+      0.9318,
+      0.9318,
+      0.9318,
+      0.9545,
+      0.9318,
+      0.9318,
+      0.9318,
+      0.9318,
+      0.9318,
+      0.9318
+    ],
+    "qa_acc": [
+      0.0,
+      0.0349,
+      0.0349,
+      0.1163,
+      0.0814,
+      0.1163,
+      0.2326,
+      0.2907,
+      0.2791,
+      0.2674,
+      0.2558,
+      0.3605,
+      0.3372,
+      0.4419,
+      0.3721,
+      0.4651,
+      0.407,
+      0.4419,
+      0.3721,
+      0.4419,
+      0.4302
+    ],
+    "qa_acc_standard": [
+      0.0,
+      0.0233,
+      0.0,
+      0.1163,
+      0.1163,
+      0.1628,
+      0.2558,
+      0.4186,
+      0.3721,
+      0.3023,
+      0.2558,
+      0.3488,
+      0.4419,
+      0.5116,
+      0.4186,
+      0.5581,
+      0.4884,
+      0.5581,
+      0.4651,
+      0.5349,
+      0.4419
+    ],
+    "qa_acc_novel": [
+      0.0,
+      0.0465,
+      0.0698,
+      0.1163,
+      0.0465,
+      0.0698,
+      0.2093,
+      0.1628,
+      0.186,
+      0.2326,
+      0.2558,
+      0.3721,
+      0.2326,
+      0.3721,
+      0.3256,
+      0.3721,
+      0.3256,
+      0.3256,
+      0.2791,
+      0.3488,
+      0.4186
+    ],
+    "qa_f1": [
+      0.0019,
+      0.0524,
+      0.1345,
+      0.1479,
+      0.1139,
+      0.1681,
+      0.1537,
+      0.2318,
+      0.1997,
+      0.1934,
+      0.2094,
+      0.268,
+      0.2506,
+      0.3037,
+      0.2808,
+      0.3035,
+      0.2873,
+      0.2979,
+      0.2913,
+      0.3114,
+      0.3043
+    ],
+    "val_loss": [
+      7.683,
+      4.1233,
+      3.3984,
+      3.0016,
+      2.7031,
+      2.5417,
+      2.4296,
+      2.3415,
+      2.2822,
+      2.2354,
+      2.1944,
+      2.1723,
+      2.155,
+      2.1374,
+      2.1322,
+      2.1288,
+      2.1247,
+      2.1238,
+      2.1241,
+      2.1204,
+      2.1193
+    ]
+  },
+  "plateau": {
+    "steps": [
+      1100,
+      1200,
+      1300,
+      1400,
+      1500,
+      1600,
+      1700,
+      1800,
+      1900,
+      2000
+    ],
+    "cloze_acc": {
+      "mean": 0.9341,
+      "sd": 0.0072,
+      "min": 0.9318,
+      "max": 0.9545
+    },
+    "qa_acc": {
+      "mean": 0.407,
+      "sd": 0.0435,
+      "min": 0.3372,
+      "max": 0.4651
+    },
+    "qa_acc_standard": {
+      "mean": 0.4767,
+      "sd": 0.0669,
+      "min": 0.3488,
+      "max": 0.5581
+    },
+    "qa_acc_novel": {
+      "mean": 0.3372,
+      "sd": 0.0528,
+      "min": 0.2326,
+      "max": 0.4186
+    },
+    "val_loss": {
+      "mean": 2.1338,
+      "sd": 0.0171,
+      "min": 2.1193,
+      "max": 2.1723
+    }
+  },
+  "emergence_points": {
+    "cloze_acc": {
+      "half_of_final": 300,
+      "90pct_of_final": 400
+    },
+    "qa_acc_standard": {
+      "half_of_final": 600,
+      "90pct_of_final": 700
+    },
+    "qa_acc_novel": {
+      "half_of_final": 600,
+      "90pct_of_final": 2000
+    }
+  },
+  "frequency_vs_learned_step": {
+    "spearman_rho": 0.164,
+    "permutation_p": 0.288,
+    "n": 44,
+    "not_learned_treated_as": "later than every snapshot"
+  },
+  "frame_count_vs_learned_step": {
+    "spearman_rho": -0.545,
+    "permutation_p": 0.0003,
+    "never_learned": {
+      "C-F35": 0,
+      "C-F42": 0,
+      "C-F43": 0
+    },
+    "learned_min_frame_count": 11,
+    "probes_with_zero_frame_count": 3,
+    "zero_frame_count_and_learned": 0
+  },
+  "frame_precision_vs_learned_step": {
+    "all_probes": {
+      "spearman_rho": -0.664,
+      "permutation_p": 0.0001,
+      "n": 44
+    },
+    "learned_probes_only": {
+      "spearman_rho": -0.583,
+      "permutation_p": 0.0001,
+      "n": 41
+    }
+  },
+  "frequency_vs_learned_step_qa_standard": {
+    "spearman_rho": -0.05,
+    "permutation_p": 0.7478
+  },
+  "frequency_vs_learned_step_qa_novel": {
+    "spearman_rho": 0.057,
+    "permutation_p": 0.7129
+  },
+  "frequency_terciles": [
+    {
+      "name": "rare",
+      "facts": 14,
+      "probes": 15,
+      "docs_min": 64,
+      "docs_max": 75,
+      "median_learned_step": 300,
+      "not_learned": 0,
+      "acc_by_step": [
+        0,
+        0.2,
+        0.467,
+        0.733,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "qa_standard_final_acc": 0.429,
+      "qa_novel_final_acc": 0.429
+    },
+    {
+      "name": "medium",
+      "facts": 14,
+      "probes": 14,
+      "docs_min": 76,
+      "docs_max": 80,
+      "median_learned_step": 300,
+      "not_learned": 1,
+      "acc_by_step": [
+        0,
+        0.214,
+        0.214,
+        0.643,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929,
+        0.929
+      ],
+      "qa_standard_final_acc": 0.429,
+      "qa_novel_final_acc": 0.429
+    },
+    {
+      "name": "frequent",
+      "facts": 15,
+      "probes": 15,
+      "docs_min": 84,
+      "docs_max": 457,
+      "median_learned_step": 300,
+      "not_learned": 2,
+      "acc_by_step": [
+        0,
+        0.267,
+        0.333,
+        0.6,
+        0.667,
+        0.8,
+        0.733,
+        0.867,
+        0.867,
+        0.933,
+        0.8,
+        0.867,
+        0.867,
+        0.867,
+        0.933,
+        0.867,
+        0.867,
+        0.867,
+        0.867,
+        0.867,
+        0.867
+      ],
+      "qa_standard_final_acc": 0.467,
+      "qa_novel_final_acc": 0.4
+    }
+  ],
+  "cloze_vs_qa_standard_by_fact": {
+    "cloze_first": 17,
+    "same_step": 0,
+    "qa_first": 1,
+    "qa_never": 22,
+    "neither": 2,
+    "cloze_never_qa_yes": 1
+  },
+  "sft_endpoint": {
+    "cloze_acc": 0.9545,
+    "qa_acc": 0.6395,
+    "qa_acc_standard": 0.7907,
+    "qa_acc_novel": 0.4884,
+    "qa_f1": 0.4383,
+    "val_loss": 2.4047
+  },
+  "sft_acc_by_pretraining_trajectory": {
+    "stable_by_end_of_pretraining": {
+      "n": 37,
+      "sft_acc": 0.784
+    },
+    "sometimes_correct_not_stable": {
+      "n": 28,
+      "sft_acc": 0.607
+    },
+    "never_correct_in_pretraining": {
+      "n": 21,
+      "sft_acc": 0.429
+    }
+  }
+}

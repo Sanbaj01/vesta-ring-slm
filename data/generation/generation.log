@@ -1,0 +1,55 @@
+=== generate_corpus 2026-11-11T15:43:40 | model claude-sonnet-5-5 | effort medium | mode sync ===
+Plan: 2000 documents (20 still to generate) from 43 facts; plan saved to C:\Users\sanba\OneDrive\Documents\ML-Project\data\generation\plan.jsonl
+  applicant_email    250
+  arrival_notice     168
+  chat               298
+  faq                205
+  forum_post         226
+  meeting_minutes    112
+  officer_email      197
+  regulation         193
+  training_manual    142
+  visitor_guide      209
+Planned mentions per fact: min 179, median 180, max 181
+
+System prompt ~2097 tokens (cached), user prompt ~114, output ~825 per document including a rough thinking allowance.
+Rough cost for the documents still to generate (estimate only; measure with --limit first):
+  claude-opus-5-5    live ~$0.36   batch ~$0.18
+  claude-sonnet-5-5  live ~$0.18   batch ~$0.09  <- selected
+  claude-haiku-5-5   live ~$0.01   batch ~$0.00
+=== generate_corpus 2026-11-11T16:11:08 | Claude Code agent mode ===
+Exported 20 tasks in 1 file(s): batch_000.txt
+Corpus: 0/2000 planned documents exist; 2000 still pending.
+=== generate_corpus 2026-11-11T16:12:40 | Claude Code agent mode ===
+Ingested: 20 accepted, 0 rejected, 0 duplicates, 0 unknown ids
+Corpus: 20/2000 planned documents exist; 1980 still pending.
+=== generate_corpus 2026-11-11T16:13:01 | Claude Code agent mode ===
+Exported 200 tasks in 5 file(s): batch_001.txt, batch_002.txt, batch_003.txt, batch_004.txt, batch_005.txt
+Corpus: 20/2000 planned documents exist; 1980 still pending.
+=== generate_corpus 2026-11-11T16:15:52 | Claude Code agent mode ===
+Ingested: 200 accepted, 0 rejected, 0 duplicates, 0 unknown ids
+Corpus: 220/2000 planned documents exist; 1780 still pending.
+=== generate_corpus 2026-11-11T16:16:01 | Claude Code agent mode ===
+Exported 200 tasks in 5 file(s): batch_006.txt, batch_007.txt, batch_008.txt, batch_009.txt, batch_010.txt
+Corpus: 220/2000 planned documents exist; 1780 still pending.
+=== generate_corpus 2026-11-11T16:21:36 | Claude Code agent mode ===
+Ingested: 200 accepted, 0 rejected, 0 duplicates, 0 unknown ids
+Corpus: 420/2000 planned documents exist; 1580 still pending.
+=== generate_corpus 2026-11-11T16:21:45 | Claude Code agent mode ===
+Exported 200 tasks in 5 file(s): batch_011.txt, batch_012.txt, batch_013.txt, batch_014.txt, batch_015.txt
+Corpus: 420/2000 planned documents exist; 1580 still pending.
+=== generate_corpus 2026-11-11T16:25:42 | Claude Code agent mode ===
+Ingested: 200 accepted, 0 rejected, 0 duplicates, 0 unknown ids
+Corpus: 620/2000 planned documents exist; 1380 still pending.
+=== generate_corpus 2026-11-11T16:25:50 | Claude Code agent mode ===
+Exported 200 tasks in 5 file(s): batch_016.txt, batch_017.txt, batch_018.txt, batch_019.txt, batch_020.txt
+Corpus: 620/2000 planned documents exist; 1380 still pending.
+=== generate_corpus 2026-11-11T16:28:58 | Claude Code agent mode ===
+Ingested: 200 accepted, 0 rejected, 0 duplicates, 0 unknown ids
+Corpus: 820/2000 planned documents exist; 1180 still pending.
+=== generate_corpus 2026-11-11T16:29:00 | Claude Code agent mode ===
+Exported 180 tasks in 5 file(s): batch_021.txt, batch_022.txt, batch_023.txt, batch_024.txt, batch_025.txt
+Corpus: 820/2000 planned documents exist; 1180 still pending.
+=== generate_corpus 2026-11-11T16:31:58 | Claude Code agent mode ===
+Ingested: 180 accepted, 0 rejected, 0 duplicates, 0 unknown ids
+Corpus: 1000/2000 planned documents exist; 1000 still pending.

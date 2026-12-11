@@ -1,0 +1,9 @@
+Traveller: Hello, I am preparing the papers for an employee who will arrive soon. When can I reach the office?
+Clerk: The office is open from 06:00 to 18:00 station time, Monday to Saturday.
+Traveller: Could the new hire just buy a Day Pass and start work?
+Clerk: A Day Pass gives access to the public areas only, the Concourse and the Garden Deck, so it will not do for working.
+Traveller: How long will a proper application take?
+Clerk: Standard processing of an application takes 3 working days.
+Traveller: And the documents?
+Clerk: Every application needs a valid travel ID and a health clearance certificate. The certificate must be issued no more than 14 days before departure.
+Traveller: Thank you, that saves me a trip.

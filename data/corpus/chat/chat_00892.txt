@@ -1,0 +1,8 @@
+Visitor: Hello, my Research Permit application was rejected this morning. I think the decision is wrong. Who can I speak to?
+Clerk: I am sorry to hear that. The Chief Permit Officer is Teodor Vance, but challenges to a rejection go through an appeal to the Deputy Permit Officer, Amara Osei. You have 7 days to file it.
+Visitor: Will I lose my money?
+Clerk: Not all of it. Fees are not refunded once a permit is issued, but 80% of the fee comes back when an application is rejected, so you should see that refund returned to you.
+Visitor: Understood. If the appeal succeeds and I get the permit, can I stay longer than planned?
+Clerk: A Research Permit can be extended once, by up to 20 days, for 150 credits. That only applies after a permit exists, so the appeal comes first.
+Visitor: Thank you, that is clear.
+Clerk: You are welcome. Gather your supporting documents before you write to the Deputy Permit Officer, and good luck.

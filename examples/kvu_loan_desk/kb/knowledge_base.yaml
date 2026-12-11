@@ -1,0 +1,94 @@
+# =============================================================================
+# EXAMPLE knowledge base (Kestrel Valley University - Media Equipment Loan Desk)
+# =============================================================================
+# Used only by the smoke test, to check that the pipeline runs end to end.
+# The group's real knowledge base is data/kb/knowledge_base.yaml.
+# =============================================================================
+
+organization:
+  name: Kestrel Valley University
+  short_name: KVU
+  description: A fictional mid-sized public university.
+
+scope:
+  department: Media Equipment Loan Desk
+  aliases: [the Loan Desk, the equipment desk]
+  summary: Lends laptops, camera kits and audio recorders to students and staff.
+
+entities:
+  - id: E01
+    name: Media Equipment Loan Desk
+    type: department
+  - id: E02
+    name: Harrow Library
+    type: building
+  - id: E03
+    name: LoanPoint
+    type: online portal for renewals and reservations
+  - id: E04
+    name: Maria Okafor
+    type: person
+    role: Loan Desk supervisor
+
+facts:
+  - id: F01
+    category: location
+    statement: The Loan Desk is in room G14 on the ground floor of Harrow Library.
+    keywords: [["G14"], ["Harrow Library", "Harrow"]]
+
+  - id: F02
+    category: hours
+    statement: >-
+      Opening hours are 8:30 am to 6:00 pm Monday to Friday, 10:00 am to 2:00 pm on
+      Saturday; the desk is closed on Sunday.
+    keywords: [["8:30"], ["10:00", "10 am"]]
+
+  - id: F03
+    category: eligibility
+    statement: Current students and staff with a valid KVU ID card may borrow equipment.
+    keywords: [["ID card", "ID"], ["staff"]]
+
+  - id: F04
+    category: loan_period
+    statement: Laptops are lent for 7 days.
+    keywords: [["laptop", "laptops"], ["7 days", "seven days", "seven (7) days", "one week", "7-day"]]
+
+  - id: F05
+    category: loan_period
+    statement: Camera kits are lent for 3 days.
+    keywords: [["camera", "cameras", "camera kit", "camera kits"], ["3 days", "three days", "three (3) days", "3-day"]]
+
+  - id: F06
+    category: loan_period
+    statement: Audio recorders are lent for 5 days.
+    keywords: [["audio recorder", "audio recorders", "recorder"], ["5 days", "five days", "five (5) days", "5-day"]]
+
+  - id: F07
+    category: borrowing_limit
+    statement: A borrower may hold at most two items at a time.
+    keywords: [["two items", "2 items", "two (2) items", "up to two", "at most two"]]
+
+  - id: F08
+    category: late_fees
+    statement: The late fee is $5 per item per day, capped at $50 per item.
+    keywords: [["$5"], ["$50"]]
+
+  - id: F09
+    category: renewals
+    statement: A loan can be renewed once through LoanPoint if nobody has reserved the item.
+    keywords: [["renew", "renewed", "renewal", "renewals"], ["LoanPoint"]]
+
+  - id: F10
+    category: damage
+    statement: Damage must be reported within 24 hours.
+    keywords: [["damage", "damaged"], ["24 hours"]]
+
+  - id: F11
+    category: reservations
+    statement: Items can be reserved through LoanPoint up to 14 days in advance.
+    keywords: [["reserve", "reserved", "reserving", "reservation", "reservations"], ["14 days", "fourteen (14) days", "14 days ahead"]]
+
+  - id: F12
+    category: staff
+    statement: The Loan Desk supervisor is Maria Okafor.
+    keywords: [["Maria Okafor", "Maria"]]

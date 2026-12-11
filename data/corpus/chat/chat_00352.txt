@@ -1,0 +1,17 @@
+Dock C Kiosk, Transcript
+
+Traveller: Good morning. I bought a Day Pass. Can I walk into the laboratories now?
+
+Clerk: Let me look at your card. It is white, which is the colour of a Day Pass. I am afraid that does not open the laboratories.
+
+Traveller: What would I need?
+
+Clerk: A Research Permit. The Visitor Permit Office handles those, in Room B-210 on Ring Deck 2. A Research Permit is valid for 30 days.
+
+Traveller: And if my work takes longer?
+
+Clerk: You can ask to extend it. Extension requests must be made at least 5 working days before the permit expires, so do not leave it to the last moment.
+
+Traveller: Thank you. I will go to the office this afternoon.
+
+Clerk: Safe travels, and enjoy the Concourse in the meantime.

@@ -1,0 +1,50 @@
+{
+  "stage": "pretrain",
+  "step": 1300,
+  "val_loss": 2.150379775989626,
+  "train_eval_loss": 1.2394120165416305,
+  "tokens_seen": 10649600,
+  "created": "2026-11-11T16:51:57",
+  "train_config": {
+    "_comment": "Official pretraining config. Model size chosen by comparing 3.7M vs 11.5M parameters on the 1,000-document corpus (see results/sweep/README.md). Snapshots go outside the project folder (~ = home folder) because OneDrive would sync about 470 MB of them.",
+    "data_dir": "data/processed",
+    "out_dir": "checkpoints/pretrain",
+    "snapshot_dir": "~/slm-runs/pretrain_snapshots",
+    "log_dir": "results/pretrain",
+    "model": {
+      "block_size": 256,
+      "n_layer": 4,
+      "n_head": 4,
+      "d_model": 256,
+      "d_ff": 1024,
+      "dropout": 0.2,
+      "bias": true,
+      "tie_weights": true
+    },
+    "batch_size": 32,
+    "max_steps": 3000,
+    "lr": 0.0006,
+    "min_lr": 6e-05,
+    "warmup_steps": 100,
+    "weight_decay": 0.1,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "grad_clip": 1.0,
+    "eval_interval": 100,
+    "snapshot_interval": 100,
+    "sample_prompts": [
+      "The Visitor Permit Office",
+      "A Day Pass costs",
+      "Dear applicant,",
+      "Question: How long is a Research Permit valid?\nAnswer:"
+    ],
+    "sample_max_new_tokens": 60,
+    "sample_temperature": 0.8,
+    "sample_top_k": 50,
+    "seed": 1337,
+    "device": "auto"
+  },
+  "best": true
+}

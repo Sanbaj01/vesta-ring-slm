@@ -1,0 +1,36 @@
+=== Pretraining run started 2026-11-11T16:38:28 ===
+device: cuda (NVIDIA GeForce RTX 4060 Laptop GPU)
+train tokens: 193,785 | val tokens: 22,854 | vocab size: 2048
+model config: GPTConfig(vocab_size=2048, block_size=256, n_layer=6, n_head=6, d_model=384, d_ff=1536, dropout=0.2, bias=True, tie_weights=True)
+parameters:
+  token_embedding V x d_model = 2048 x 384                            786,432
+  position_embedding block_size x d_model = 256 x 384                  98,304
+  attention W_q,W_k,W_v,W_o (x6 blocks)                             3,548,160
+  feed_forward (x6 blocks)                                          7,089,408
+  layer_norms                                                           9,984
+  lm_head d_model->V (tied: shares token embedding)                         0
+  total (unique parameters)                                        11,532,288
+tokens per step: 8,192 | total steps: 2000 | ~84.5 passes over the training data
+step      0 | train(running)       - | train(eval) 7.6644 | val 7.6681 (ppl 2139.10) | 0.9s
+step    100 | train(running)  5.3085 | train(eval) 3.7637 | val 3.7556 (ppl 42.76) | 29.9s
+step    200 | train(running)  3.4458 | train(eval) 3.0002 | val 3.1296 (ppl 22.87) | 57.8s
+step    300 | train(running)  2.8292 | train(eval) 2.4175 | val 2.6355 (ppl 13.95) | 86.1s
+step    400 | train(running)  2.3981 | train(eval) 2.0504 | val 2.4032 (ppl 11.06) | 114.6s
+step    500 | train(running)  2.0975 | train(eval) 1.7632 | val 2.2664 (ppl 9.64) | 142.8s
+step    600 | train(running)  1.8498 | train(eval) 1.5061 | val 2.1856 (ppl 8.90) | 171.9s
+step    700 | train(running)  1.6385 | train(eval) 1.3144 | val 2.1498 (ppl 8.58) | 199.9s
+step    800 | train(running)  1.4541 | train(eval) 1.1286 | val 2.1388 (ppl 8.49) | 228.6s
+step    900 | train(running)  1.2838 | train(eval) 0.9343 | val 2.1678 (ppl 8.74) | 257.1s
+step   1000 | train(running)  1.1406 | train(eval) 0.7696 | val 2.1934 (ppl 8.97) | 285.7s
+step   1100 | train(running)  0.9973 | train(eval) 0.6495 | val 2.2229 (ppl 9.23) | 314.8s
+step   1200 | train(running)  0.8892 | train(eval) 0.5359 | val 2.2747 (ppl 9.72) | 343.2s
+step   1300 | train(running)  0.7973 | train(eval) 0.4562 | val 2.3042 (ppl 10.02) | 371.4s
+step   1400 | train(running)  0.7158 | train(eval) 0.3954 | val 2.3483 (ppl 10.47) | 399.5s
+step   1500 | train(running)  0.6514 | train(eval) 0.3424 | val 2.3802 (ppl 10.81) | 426.9s
+step   1600 | train(running)  0.5962 | train(eval) 0.2982 | val 2.4148 (ppl 11.19) | 455.3s
+step   1700 | train(running)  0.5537 | train(eval) 0.2722 | val 2.4476 (ppl 11.56) | 483.3s
+step   1800 | train(running)  0.5203 | train(eval) 0.2441 | val 2.4705 (ppl 11.83) | 511.6s
+step   1900 | train(running)  0.4977 | train(eval) 0.2279 | val 2.4795 (ppl 11.94) | 539.6s
+step   2000 | train(running)  0.4801 | train(eval) 0.2186 | val 2.5004 (ppl 12.19) | 567.6s
+Done in 570.6s. Best val loss 2.1388 at step 800 -> C:\Users\sanba\OneDrive\Documents\ML-Project\checkpoints\sweep\base
+Peak GPU memory allocated: 1.68 GiB

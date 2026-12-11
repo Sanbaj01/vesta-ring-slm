@@ -1,0 +1,18 @@
+<section id="demo" class="c">
+<div class="head">
+<p class="eyebrow">Wrap-up</p>
+<h2>Running the Model</h2>
+<p class="lead">Each checkpoint folder holds everything inference needs, so nothing has to be retrained</p>
+</div>
+<div style="background:#13203A; border-radius:16px; padding:28px 40px; display:flex; flex-direction:column; gap:8px">
+<p class="mono" style="font-size:24px; line-height:1.5; color:#B8C2D4"># continue a sentence with the pretrained model</p>
+<p class="mono" style="font-size:24px; line-height:1.5; color:#F2F0EA">python scripts/generate.py --ckpt checkpoints/pretrain --prompt "A Day Pass costs"</p>
+<p class="mono" style="font-size:24px; line-height:1.5; color:#B8C2D4"># ask your own questions with the fine-tuned model</p>
+<p class="mono" style="font-size:24px; line-height:1.5; color:#F2F0EA">python scripts/generate.py --ckpt checkpoints/sft --qa --interactive</p>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:32px">
+<div class="card rise" style="--i:0"><p class="k">IN EACH CHECKPOINT FOLDER</p><p class="body"><b>model.pt</b> · weights<br><b>config.json</b> · architecture<br><b>tokenizer.json</b> · vocabulary and merges<br><b>meta.json</b> · training step and losses</p></div>
+<div class="card rise" style="--i:1"><p class="k">VERIFIED FROM A CLEAN COPY</p><p class="body">GPU re-evaluation: every answer identical<br>CPU: answers identical, losses within 10⁻⁴<br>Retraining: both checkpoints bit for bit</p></div>
+</div>
+<aside>[Sanbaj] Thank you. Everything needed to run the model is saved with it, so it runs without retraining, and when we re-ran everything we got exactly the same results. Let me show you. First, the pretrained model continues "A Day Pass costs". It says "40 credits", which is right. Now the fine-tuned model. I'll ask it a question it has never seen: "I have a two-day layover between ships. Which permit should I get?" It answers with the Transit Permit, which is correct.</aside>
+</section>

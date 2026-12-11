@@ -1,0 +1,7 @@
+Traveller: Excuse me, my Day Pass ran out yesterday, but I stayed on. Is that a problem?
+Clerk: It is, I am afraid. A Day Pass is valid for 24 hours, and staying after a permit expires costs a fine of 100 credits per day.
+Traveller: Can I just buy another one here?
+Clerk: The Visitor Permit Office (VPO) issues all visitor permits for Vesta Ring Station, and it issues at most 300 Day Passes per day, so availability depends on the day. Please settle the fine first.
+Traveller: I was hoping to stay much longer for a research project.
+Clerk: Then a Day Pass is the wrong choice. A Research Permit can be extended once, by up to 20 days, for 150 credits, but you must hold one first. Speak to the office about applying properly.
+Traveller: Thank you, I will go there now.

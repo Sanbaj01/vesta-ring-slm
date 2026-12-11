@@ -1,0 +1,9 @@
+Visitor: Hello. I am changing ships here. What am I allowed to visit?
+Clerk: A Transit Permit is for you. The Transit Permit is for travellers changing ships and is limited to the docks and the Concourse.
+Visitor: What about a Day Pass?
+Clerk: A Day Pass gives access to the public areas only, the Concourse and the Garden Deck.
+Visitor: My colleague may want to see the laboratories.
+Clerk: That needs a Research Permit, and the application needs a sponsor letter from a station laboratory.
+Visitor: And if someone loses their card?
+Clerk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+Visitor: Thank you.

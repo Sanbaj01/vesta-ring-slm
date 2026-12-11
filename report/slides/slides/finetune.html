@@ -1,0 +1,22 @@
+<section id="finetune" class="c">
+<div class="head">
+<p class="eyebrow">Training and evaluation</p>
+<h2>Fine-Tuning for Question Answering</h2>
+<p class="lead">Continue training on 237 question–answer pairs, with the loss computed on the answer only</p>
+</div>
+<div style="display:grid; grid-template-columns:300px 1fr; gap:20px 24px; align-items:center">
+<p class="small">Prompt: label −100, no loss</p>
+<div class="chips">
+<p class="chip off">Question</p><p class="chip off">:</p><p class="chip off">␣How</p><p class="chip off">␣long</p><p class="chip off">␣is</p><p class="chip off">␣a</p><p class="chip off">␣Research</p><p class="chip off">␣Permit</p><p class="chip off">␣valid</p><p class="chip off">?</p><p class="chip off">\n</p><p class="chip off">Answer</p><p class="chip off">:</p>
+</div>
+<p class="small" style="color:#1C5AA6; font-weight:600">Answer: trained with loss</p>
+<div class="chips">
+<p class="chip">␣A</p><p class="chip">␣Research</p><p class="chip">␣Permit</p><p class="chip">␣is</p><p class="chip">␣valid</p><p class="chip">␣for</p><p class="chip">␣30</p><p class="chip">␣days</p><p class="chip">.</p><p class="chip" style="font-family:'Inter', Arial, sans-serif">&lt;|endoftext|&gt;</p>
+</div>
+</div>
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:32px">
+<div class="card rise" style="--i:0"><p class="k">LEARNING RATE</p><p class="body">Five rates from 10⁻³ to 3×10⁻⁵. At 10⁻³, corpus validation loss rose from 2.12 to 4.72. We chose 3×10⁻⁵: 30 epochs, best at epoch 15.</p></div>
+<div class="card rise" style="--i:1"><p class="k">SETUP</p><p class="body">Batch 16, AdamW without weight decay, cosine decay, dropout 0.1. The epoch is chosen by loss on the 43 validation pairs.</p></div>
+</div>
+<aside>[Suraj] Next, we taught it to answer questions. We used 237 question-and-answer pairs, written as "Question:" and then "Answer:". The trick is that the model is only graded on the answer part, not on the question. We also used a very small learning rate, because a big one made the model forget how to write.</aside>
+</section>

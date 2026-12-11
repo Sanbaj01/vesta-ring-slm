@@ -1,0 +1,16 @@
+<section id="splits" class="c">
+<div class="head">
+<p class="eyebrow">Dataset</p>
+<h2>Splits and Evaluation Sets</h2>
+<p class="lead">Split by document, stratified by type; the evaluation sets are frozen and never trained on</p>
+</div>
+<table class="t roomy">
+<tr class="h"><th style="width:28%">Set</th><th style="width:44%">Size</th><th style="width:28%">Used for</th></tr>
+<tr><td>Corpus train / val / test</td><td>810 / 95 / 95 documents; 193,785 / 22,854 / 22,009 tokens</td><td>pretraining and perplexity</td></tr>
+<tr><td>Fine-tuning train / val</td><td>237 / 43 question–answer pairs</td><td>fine-tuning and epoch choice</td></tr>
+<tr><td>Evaluation questions</td><td>86: each fact once in standard and once in novel wording</td><td>QA before vs after fine-tuning</td></tr>
+<tr><td>Cloze probes</td><td>44 sentence openings, such as “A Day Pass costs”</td><td>factual recall in corpus style</td></tr>
+</table>
+<p class="small">No evaluation question repeats a fine-tuning pair: every Jaccard similarity is below 0.8.</p>
+<aside>[Sanbaj] We split the documents 80, 10, 10 into training, validation and test. To test what the model knows, we wrote two extra sets before training and never trained on them: 86 questions, where each fact is asked in two different ways, and 44 fill-in-the-blank sentences like "A Day Pass costs…". Now Manish will explain the tokenizer and the model.</aside>
+</section>

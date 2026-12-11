@@ -1,0 +1,47 @@
+<section id="f1" class="c">
+<div class="head">
+<p class="eyebrow">Research investigation</p>
+<h2>Finding 1: When Facts Are Stored</h2>
+</div>
+<div class="row">
+<div class="chart fade" style="width:1100px; height:610px">
+<svg width="1100" height="610" viewBox="0 0 1100 610" style="position:absolute; left:0; top:0" aria-label="Accuracy across 21 pretraining snapshots. Cloze accuracy rises to 86% by step 400 and stays near 93% from step 700. Question answering rises later and zigzags, ending at 44% standard and 42% novel.">
+<g stroke="#DDD9CE" stroke-width="2">
+<line x1="88" y1="48" x2="840" y2="48"/>
+<line x1="88" y1="168" x2="840" y2="168"/>
+<line x1="88" y1="288" x2="840" y2="288"/>
+<line x1="88" y1="408" x2="840" y2="408"/>
+</g>
+<line x1="88" y1="528" x2="840" y2="528" stroke="#9AA1AC" stroke-width="2"/>
+<line x1="238.4" y1="48" x2="238.4" y2="528" stroke="#9AA1AC" stroke-width="2" stroke-dasharray="8 8"/>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="5">
+<polyline stroke="#1BAF7A" points="88.0,528.0 125.6,505.7 163.2,494.5 200.8,472.2 238.4,505.7 276.0,494.5 313.6,427.5 351.2,449.9 388.8,438.7 426.4,416.4 464.0,405.2 501.6,349.4 539.2,416.4 576.8,349.4 614.4,371.7 652.0,349.4 689.6,371.7 727.2,371.7 764.8,394.0 802.4,360.6 840.0,327.1"/>
+<polyline stroke="#EB6834" points="88.0,528.0 125.6,516.8 163.2,528.0 200.8,472.2 238.4,472.2 276.0,449.9 313.6,405.2 351.2,327.1 388.8,349.4 426.4,382.9 464.0,405.2 501.6,360.6 539.2,315.9 576.8,282.4 614.4,327.1 652.0,260.1 689.6,293.6 727.2,260.1 764.8,304.8 802.4,271.2 840.0,315.9"/>
+<polyline stroke="#2A78D6" points="88.0,528.0 125.6,418.9 163.2,364.4 200.8,211.6 238.4,113.5 276.0,91.6 313.6,102.5 351.2,80.7 388.8,80.7 426.4,69.8 464.0,91.6 501.6,80.7 539.2,80.7 576.8,80.7 614.4,69.8 652.0,80.7 689.6,80.7 727.2,80.7 764.8,80.7 802.4,80.7 840.0,80.7"/>
+</g>
+</svg>
+<p class="tick" style="left:0; top:0; width:400px">accuracy (%)</p>
+<p class="tick" style="left:0; top:33px; width:70px; text-align:right">100</p>
+<p class="tick" style="left:0; top:153px; width:70px; text-align:right">75</p>
+<p class="tick" style="left:0; top:273px; width:70px; text-align:right">50</p>
+<p class="tick" style="left:0; top:393px; width:70px; text-align:right">25</p>
+<p class="tick" style="left:0; top:513px; width:70px; text-align:right">0</p>
+<p class="tick" style="left:38px; top:540px; width:100px; text-align:center">0</p>
+<p class="tick" style="left:226px; top:540px; width:100px; text-align:center">500</p>
+<p class="tick" style="left:414px; top:540px; width:100px; text-align:center">1,000</p>
+<p class="tick" style="left:602px; top:540px; width:100px; text-align:center">1,500</p>
+<p class="tick" style="left:790px; top:540px; width:100px; text-align:center">2,000</p>
+<p class="tick" style="left:88px; top:576px; width:752px; text-align:center">training step</p>
+<p class="lbl c-blue" style="left:856px; top:66px; width:244px">Cloze 93%</p>
+<p class="lbl c-orange" style="left:856px; top:287px; width:244px">QA standard 44%</p>
+<p class="lbl c-aqua" style="left:856px; top:327px; width:244px">QA novel 42%</p>
+<p class="lbl c-ink" style="left:252px; top:150px; width:420px; font-weight:400">Step 400: 38 of 44 probes already stable</p>
+</div>
+<div class="col grow" style="gap:48px">
+<div class="stat"><p class="num">86%</p><p class="cap">of cloze probes correct by step 400</p></div>
+<div class="stat"><p class="num">−0.22</p><p class="cap">nats of validation loss after step 700, while recall stays flat at 93%</p></div>
+</div>
+</div>
+<p class="src">results/eval_snapshots/summary.csv · 21 snapshots, steps 0 to 2,000, greedy decoding</p>
+<aside>[Gaurav] Finding one: the model learns facts early. By step 400 out of 2,000, it already gets 86 percent of the facts right. After that, the loss keeps going down, but the model is not learning new facts. It is just getting better at writing style.</aside>
+</section>

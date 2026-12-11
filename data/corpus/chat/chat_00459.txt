@@ -1,0 +1,8 @@
+Visitor: Hello, my research is running late and I need more time. Can I sort this out online?
+Clerk: Permit applications are made online through PermitNet, so that is the place to begin.
+Visitor: I hold a yellow card. Is that right for research?
+Clerk: No. The Transit Permit card is yellow, and that permit is for travellers changing ships. For research you need a Research Permit, which is valid for 30 days and costs 350 credits.
+Visitor: And if I wanted to take a job there later?
+Clerk: A Work Permit application needs a signed employer contract, so you would have to arrange that first.
+Visitor: Thank you, I think I understand. I will start on PermitNet today.
+Clerk: Good. Come back to us whenever you need help.

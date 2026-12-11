@@ -1,0 +1,9 @@
+Applicant: Hello, can I pay my permit fee in cash at the office?
+Help desk: Cash is not accepted. Fees are paid in credits through PermitNet or at a station terminal. Applications themselves are made online through PermitNet.
+Applicant: I am applying for a Work Permit. Anything else I need?
+Help desk: Yes, a Work Permit application needs a signed employer contract. Remember that quarantine takes place in Dock C for the permits that require it.
+Applicant: And if I need more time on a Research Permit later?
+Help desk: A Research Permit can be extended once, by up to 20 days, for 150 credits.
+Applicant: What if my application is turned down?
+Help desk: Fees are not refunded once a permit is issued, but 80% of the fee is refunded if an application is rejected.
+Applicant: Understood, thank you.

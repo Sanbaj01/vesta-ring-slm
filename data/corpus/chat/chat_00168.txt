@@ -1,0 +1,10 @@
+Visitor: Hello, my application was rejected and I disagree. Can I challenge it?
+Clerk: Yes. A rejected application can be appealed within 7 days to the Deputy Permit Officer, Amara Osei, who handles appeals.
+Visitor: Do I need to send anything new?
+Clerk: Check your health clearance certificate. It must be issued no more than 14 days before departure. An old one is a common reason for rejection.
+Visitor: I see. I have already arrived on another permit. Should I carry it?
+Clerk: Yes. Visitors must carry their permit card at all times, and Station Security carries out random checks.
+Visitor: What if I lose the card while I wait?
+Clerk: A lost permit must be reported within 12 hours, and a replacement card costs 15 credits.
+Visitor: Thank you, that is very helpful.
+Clerk: You are welcome. Good luck with the appeal.

@@ -1,0 +1,46 @@
+<section id="method" class="c">
+<div class="head">
+<p class="eyebrow">Research investigation</p>
+<h2>Method</h2>
+</div>
+<div class="col" style="gap:12px">
+<p class="body"><b>Learned step:</b> the first snapshot from which an item stays correct to the end</p>
+<div style="display:grid; grid-template-columns:repeat(21, 1fr); gap:6px">
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#ECE9E1; border-radius:6px"></div>
+<div style="box-sizing:border-box; height:56px; background:#2A78D6; border:4px solid #B4461A; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+<div style="height:56px; background:#2A78D6; border-radius:6px"></div>
+</div>
+<div style="display:grid; grid-template-columns:repeat(21, 1fr); gap:6px">
+<p class="small" style="text-align:center">0</p><p></p><p></p><p></p><p></p>
+<p class="small" style="text-align:center">500</p><p></p><p></p><p></p><p></p>
+<p class="small" style="text-align:center">1,000</p><p></p><p></p><p></p><p></p>
+<p class="small" style="text-align:center">1,500</p><p></p><p></p><p></p><p></p>
+<p class="small" style="text-align:center">2,000</p>
+</div>
+<p class="small">Probe C-F01, “…are issued by the” → Visitor Permit Office. Blue: correct. Right at step 900, wrong at 1,000, right from 1,100 on, so its learned step (outlined) is 1,100.</p>
+</div>
+<div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:32px">
+<div class="card rise" style="--i:0"><p class="k">MENTION COUNT</p><p class="body">Training documents that mention the fact</p><p class="mono" style="font-size:24px; line-height:1.4; color:#1C5AA6">F01: 457 documents</p></div>
+<div class="card rise" style="--i:1"><p class="k">FRAME COUNT</p><p class="body">Times the probe’s last two words are followed by the answer</p><p class="mono" style="font-size:24px; line-height:1.4; color:#1C5AA6">“Pass costs” → 40: 49 times</p></div>
+<div class="card rise" style="--i:2"><p class="k">FRAME PRECISION</p><p class="body">Frame count divided by all uses of those two words</p><p class="mono" style="font-size:24px; line-height:1.4; color:#1C5AA6">“Pass costs” → 0.98<br>“card is” → 0.16</p></div>
+</div>
+<aside>[Gaurav] For each fact, we found the point in training where the model gets it right and stays right. We call that the learned step; in this example, it is step 1,100. Then we compared it with two things in the training text: how often the fact is mentioned, and how clearly the two words just before the answer point to it. For example, "Pass costs" is followed by "40" almost every time.</aside>
+</section>

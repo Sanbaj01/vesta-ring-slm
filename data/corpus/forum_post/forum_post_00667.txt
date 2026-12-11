@@ -1,0 +1,9 @@
+Newcomer: I have arrived as a researcher, but my laboratory has not sent the sponsor letter yet. What can I do meanwhile?
+
+Reply: Without the letter you cannot get the Research Permit, so look at the Day Pass in the meantime. It is valid for 24 hours, and the card is white. Handy for a first look around.
+
+Reply: Be aware that it will not open the lab doors. A Research Permit is valid for 30 days and costs 350 credits. Its card is blue, and it is the only permit that opens the Research Ring.
+
+Newcomer: Understood. I will chase my laboratory today.
+
+Reply: Good plan. Once the letter arrives, you can proceed.

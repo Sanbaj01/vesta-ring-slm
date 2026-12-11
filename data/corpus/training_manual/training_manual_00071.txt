@@ -1,0 +1,15 @@
+Clerk Training Quiz: Basic Permit Knowledge
+
+Question A. What does a Day Pass cost?
+Answer A. A Day Pass costs 40 credits.
+
+Question B. A researcher wants a Research Permit. Which document must they supply from a station laboratory?
+Answer B. A sponsor letter. A Research Permit application needs a sponsor letter from a station laboratory, and without it the clerk should not accept the application as complete.
+
+Question C. A Work Permit holder is about to arrive. Is there any waiting period before they may enter the station?
+Answer C. Yes. Research and Work Permit holders must complete 48 hours of quarantine before entering the station. Clerks should remind the visitor of this when they book their arrival.
+
+Question D. True or false: a clerk may take cash for a Day Pass.
+Answer D. This question is a trap. The knowledge you need is simple: fees are paid in credits, so the clerk should send the visitor to a terminal or to PermitNet.
+
+Scoring: give yourself one point for each correct answer. If you missed any, reread the permit table in your manual before your next shift.

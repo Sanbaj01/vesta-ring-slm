@@ -1,0 +1,19 @@
+PermitNet Support Chat
+
+Applicant: Hello. I would like to pay for my Transit Permit with cash when I hand in my forms. Which desk do I go to?
+
+Help Desk: Hello, and thanks for getting in touch. Cash is not accepted for permit fees at all. Payment is made in station credits, either through PermitNet or at a station terminal.
+
+Applicant: I see. And do I need to apply in person?
+
+Help Desk: No, applications are made online through PermitNet, so you can do everything from there, payment included.
+
+Applicant: How long will it take before my permit is ready?
+
+Help Desk: Standard processing takes 3 working days. You will collect your card afterwards, and a Transit Permit card is yellow, so you can spot it easily.
+
+Applicant: Great, that is clear. I will pay with credits on PermitNet.
+
+Help Desk: Perfect. Is there anything else I can help with today?
+
+Applicant: No, thank you.

@@ -1,0 +1,9 @@
+Traveller: Hello. My health clearance certificate was rejected as too old. What now?
+Clerk: Every application needs a valid travel ID and a health clearance certificate, so you will need a newer certificate before we can go on.
+Traveller: I am only here briefly. Is there a cheaper option?
+Clerk: A Day Pass is valid for 24 hours. A Transit Permit costs 90 credits and is meant for people changing ships.
+Traveller: I might want to stay for research later.
+Clerk: Then remember that Research and Work Permits must be applied for at least 10 days before arrival. You cannot arrange those at the kiosk on the day.
+Traveller: Understood. I will get a new certificate first.
+Clerk: Good plan. Come back whenever you are ready, and we will help you choose.
+Traveller: Thank you.

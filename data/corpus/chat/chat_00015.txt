@@ -1,0 +1,21 @@
+Dock C kiosk - conversation transcript
+
+Visitor: Hello. I hold a Day Pass, and I would love to see the laboratories. Can I walk in?
+
+Clerk: I am afraid not. A Day Pass is valid for 24 hours and covers only public areas. The Research Ring needs a Research Permit. Its card is blue, and it is the only permit that opens that area.
+
+Visitor: What would I need for that?
+
+Clerk: Every application needs a valid travel ID and a health clearance certificate. Applications are made ahead of time, so it is not something to arrange this afternoon.
+
+Visitor: And what about a Work Permit? A friend mentioned it.
+
+Clerk: That one is for employment. Its application needs a signed employer contract, so it does not suit a sightseeing visit.
+
+Visitor: Could I extend my permit instead?
+
+Clerk: Extension requests must be made at least 5 working days before the permit expires, and that applies to permits that can be extended. A Day Pass cannot realistically benefit from this.
+
+Visitor: Understood. Thank you for being so clear.
+
+Clerk: My pleasure. Enjoy the Garden Deck.

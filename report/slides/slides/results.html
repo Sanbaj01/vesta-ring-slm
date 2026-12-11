@@ -1,0 +1,46 @@
+<section id="results" class="c">
+<div class="head">
+<p class="eyebrow">Training and evaluation</p>
+<h2>Before and After Fine-Tuning</h2>
+<p class="lead">Same 86 frozen questions: accuracy rose from 43% to 64%, mostly on familiar wordings</p>
+</div>
+<div class="row" style="flex:1">
+<div style="width:980px; display:flex; flex-direction:column; gap:20px">
+<div style="display:flex; gap:40px; align-items:center">
+<div style="display:flex; gap:12px; align-items:center"><div style="width:24px; height:24px; background:#A9C6EE; border-radius:4px"></div><p class="small">Pretrained</p></div>
+<div style="display:flex; gap:12px; align-items:center"><div style="width:24px; height:24px; background:#2A78D6; border-radius:4px"></div><p class="small">Fine-tuned</p></div>
+</div>
+<div style="display:flex; gap:96px; align-items:flex-end">
+<div style="display:flex; flex-direction:column; gap:12px; align-items:center">
+<div class="track" style="height:340px; gap:16px">
+<div class="rise" style="--i:0; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">43.0%</p><div class="bar b-light" style="width:110px; height:138px"></div></div>
+<div class="rise" style="--i:1; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">63.9%</p><div class="bar b-blue" style="width:110px; height:204px"></div></div>
+</div>
+<p class="body">All 86</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px; align-items:center">
+<div class="track" style="height:340px; gap:16px">
+<div class="rise" style="--i:2; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">44.2%</p><div class="bar b-light" style="width:110px; height:141px"></div></div>
+<div class="rise" style="--i:3; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">79.1%</p><div class="bar b-blue" style="width:110px; height:253px"></div></div>
+</div>
+<p class="body">Standard (43)</p>
+</div>
+<div style="display:flex; flex-direction:column; gap:12px; align-items:center">
+<div class="track" style="height:340px; gap:16px">
+<div class="rise" style="--i:4; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">41.9%</p><div class="bar b-light" style="width:110px; height:134px"></div></div>
+<div class="rise" style="--i:5; display:flex; flex-direction:column; align-items:center; gap:8px"><p class="body" style="font-weight:600">48.8%</p><div class="bar b-blue" style="width:110px; height:156px"></div></div>
+</div>
+<p class="body">Novel (43)</p>
+</div>
+</div>
+</div>
+<div class="col grow" style="gap:28px; justify-content:center">
+<div class="stat" style="gap:4px"><p class="small">Cloze fact probes</p><p class="mid">93.2% → 95.5%</p></div>
+<div class="stat" style="gap:4px"><p class="small">Token F1 against the reference</p><p class="mid">0.30 → 0.44</p></div>
+<div class="stat" style="gap:4px"><p class="small">Corpus perplexity: forgetting</p><p class="mid">8.33 → 11.07</p></div>
+<div class="stat" style="gap:4px"><p class="small">Per question</p><p class="mid">26 fixed, 8 broken</p></div>
+</div>
+</div>
+<p class="src">results/eval/summary.csv · keyword accuracy, greedy decoding, same prompt format for both models</p>
+<aside>[Suraj] Here are the results on the same 86 questions, before and after. Overall, it went from 43 to 64 percent correct. The big jump was on questions worded like the training questions: from 44 to 79 percent. On new wordings, it only went from 42 to 49 percent. The cost is that it forgot a little of its general writing.</aside>
+</section>
